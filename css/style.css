@@ -12,6 +12,7 @@
    9. Planım sayfası
    10. İletişim formu
    11. Alt bilgi
+   11b. Profil ve kişisel hedefler
    12. Kırılma noktaları
    ========================================================= */
 
@@ -667,8 +668,17 @@ a:hover {
 .card-visual {
   display: grid;
   place-items: center;
-  padding: 1.6rem 1rem 1rem;
-  background: radial-gradient(circle at 50% 60%, var(--paper-deep), var(--card) 70%);
+  padding: 2.8rem 1.4rem 0.6rem;
+  background: radial-gradient(circle at 50% 58%, var(--paper-deep), var(--card) 72%);
+}
+
+.card-visual .plate-stage {
+  width: min(100%, 230px);
+  transition: transform 0.5s var(--ease);
+}
+
+.recipe-card:hover .card-visual .plate-stage {
+  transform: rotate(-4deg) scale(1.03);
 }
 
 .card-body {
@@ -724,43 +734,79 @@ a:hover {
   pointer-events: auto;
 }
 
-/* Tabak: bölümler conic-gradient ile JS'te --plate-fill değişkenine yazılır */
-.plate {
-  --size: 170px;
+.card-top .tag {
+  background: var(--card);
+  border-color: transparent;
+  color: var(--ink);
+}
+
+/* Tabak çizimi: her tabak aynı SVG tabaktır, yalnızca içerik değişir */
+.plate-stage {
   position: relative;
-  width: var(--size);
+  width: 100%;
   aspect-ratio: 1;
-  border-radius: 50%;
-  background: #fbfaf6;
-  box-shadow:
-    inset 0 0 0 1px rgba(0, 0, 0, 0.06),
-    0 14px 30px -14px rgba(50, 35, 5, 0.45);
   animation: plate-in 0.7s var(--ease) both;
 }
 
-.theme-dark .plate {
-  background: #e9e5da;
+.plate-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
 }
 
-.plate::before {
-  content: "";
+.plate-art .food {
+  cursor: pointer;
+  outline: none;
+  transition: opacity 0.25s var(--ease), filter 0.25s var(--ease);
+}
+
+/* Bir besinin üzerine gelince diğerleri soluklaşır */
+.plate-art.is-hovering .food {
+  opacity: 0.35;
+}
+
+.plate-art .food.is-active {
+  opacity: 1;
+  filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.35));
+}
+
+.plate-art .food:focus-visible .food-area {
+  stroke: var(--accent);
+  stroke-width: 4;
+}
+
+.plate-tip {
   position: absolute;
-  inset: 13%;
-  border-radius: 50%;
-  background: var(--plate-fill, var(--paper-deep));
-  box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.18);
+  z-index: 5;
+  display: grid;
+  gap: 0.1rem;
+  min-width: 140px;
+  max-width: 220px;
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-sm);
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.8rem;
+  line-height: 1.35;
+  text-align: left;
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 14px));
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.5);
 }
 
-.plate::after {
-  content: "";
-  position: absolute;
-  inset: 9%;
-  border-radius: 50%;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+.plate-tip.is-below {
+  transform: translate(-50%, 18px);
 }
 
-.plate--large {
-  --size: min(78vw, 360px);
+.plate-tip strong {
+  font-size: 0.92rem;
+}
+
+.plate-tip .tip-macros {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  opacity: 0.8;
 }
 
 @keyframes plate-in {
@@ -770,32 +816,15 @@ a:hover {
   }
 }
 
-.legend {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 0.55rem;
-}
-
-.legend li {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.legend .swatch {
+.swatch {
+  display: inline-block;
   flex: none;
-  width: 14px;
-  height: 14px;
+  width: 12px;
+  height: 12px;
+  margin-right: 0.45rem;
   border-radius: 50%;
-}
-
-.legend .pct {
-  margin-left: auto;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  color: var(--ink-soft);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  vertical-align: -1px;
 }
 
 /* ---------- 7. Tarifler sayfası ---------- */
@@ -965,17 +994,239 @@ input[type="checkbox"] {
 
 .recipe-visual {
   display: grid;
+  gap: 1rem;
   justify-items: center;
-  gap: 1.75rem;
-  padding: 2rem 1.25rem;
+  padding: clamp(1rem, 4vw, 2rem);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  background: radial-gradient(circle at 50% 35%, var(--paper-deep), var(--card) 75%);
+  background: radial-gradient(circle at 50% 40%, var(--paper-deep), var(--card) 75%);
 }
 
-.recipe-visual .legend {
+.plate-holder {
+  width: min(100%, 440px);
+}
+
+.plate-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.food-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.food-chips li {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: border-color var(--speed) var(--ease), background-color var(--speed) var(--ease);
+}
+
+.food-chips li:hover,
+.food-chips li:focus-visible,
+.food-chips li.is-linked {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  outline: none;
+}
+
+.ingredient-list li.is-linked {
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+}
+
+/* Tabak analizi */
+/* Geniş tablo ızgara sütununu genişletmesin, kendi içinde kaysın */
+.recipe-layout > * {
+  min-width: 0;
+}
+
+.analysis {
+  margin-top: 2rem;
+  padding: clamp(1.1rem, 3vw, 1.6rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+}
+
+.analysis h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1rem;
+}
+
+.analysis-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.bar-label {
+  margin: 0.4rem 0 0.25rem;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.stack-bar {
+  display: flex;
+  height: 16px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--paper-deep);
+}
+
+.stack-bar span {
+  height: 100%;
+  transition: width 0.6s var(--ease);
+}
+
+.stack-bar[hidden] {
+  display: none;
+}
+
+.bar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.9rem;
+  margin: 0.6rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+.insight-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1.4rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.insight {
+  position: relative;
+  padding: 0.6rem 0.8rem 0.6rem 2.1rem;
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  font-size: 0.9rem;
+}
+
+.insight::before {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.6rem;
+  font-weight: 700;
+}
+
+.insight--good::before {
+  content: "✓";
+  color: var(--success);
+}
+
+.insight--tip::before {
+  content: "+";
+  color: var(--accent);
+}
+
+.insight--info::before {
+  content: "i";
+  color: var(--ink-soft);
+  font-family: var(--font-display);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.food-table {
   width: 100%;
-  max-width: 340px;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.food-table caption {
+  margin-bottom: 0.5rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.food-table th,
+.food-table td {
+  padding: 0.5rem 0.55rem;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.food-table th:first-child,
+.food-table td:first-child {
+  text-align: left;
+}
+
+.food-table thead th {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}
+
+.food-table tbody tr {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.food-table tbody tr:hover,
+.food-table tbody tr:focus-visible,
+.food-table tbody tr.is-linked {
+  background: var(--accent-soft);
+  outline: none;
+}
+
+.food-table tfoot th,
+.food-table tfoot td {
+  border-bottom: 0;
+  font-weight: 700;
+}
+
+.analysis > .hint {
+  margin: 0.8rem 0 0;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.swap-box {
+  margin-top: 2rem;
+  padding: 1.25rem 1.4rem;
+  border-radius: var(--radius-lg);
+  background: var(--accent-soft);
+}
+
+.swap-box h2 {
+  font-size: 1.3rem;
+}
+
+.swap-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.swap-list li::marker {
+  content: "↻  ";
+  color: var(--accent);
 }
 
 .recipe-actions {
@@ -1129,9 +1380,9 @@ input[type="checkbox"] {
   margin: 0;
 }
 
-.slot .plate {
-  --size: 64px;
+.plate-stage--small {
   flex: none;
+  width: 96px;
 }
 
 .slot-info {
@@ -1372,6 +1623,271 @@ input[type="checkbox"] {
   color: var(--ink);
 }
 
+/* ---------- 11b. Profil ve kişisel hedefler ---------- */
+.profile-section {
+  background: var(--paper-deep);
+}
+
+.profile-grid {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+
+.profile-intro .hint {
+  max-width: 46ch;
+}
+
+.choice-group {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.choice-group legend {
+  width: 100%;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+.choice-group .field-error {
+  flex-basis: 100%;
+}
+
+.choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  cursor: pointer;
+  transition: border-color var(--speed) var(--ease), background-color var(--speed) var(--ease);
+}
+
+.choice:hover {
+  border-color: var(--accent);
+}
+
+.choice:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.choice:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.choice input {
+  accent-color: var(--accent);
+}
+
+.field.is-invalid .choice {
+  border-color: var(--danger);
+}
+
+.result-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.result-head h3,
+.profile-result h4 {
+  margin: 0;
+}
+
+.profile-result h4 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+}
+
+.result-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.result-stats div {
+  padding: 0.8rem;
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.result-stats dt {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.result-stats dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+
+.result-stats small {
+  display: block;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+/* BKİ çubuğu: 15–40 aralığı, kategori sınırları 18,5 / 25 / 30 */
+.bmi-scale {
+  position: relative;
+  height: 10px;
+  margin-top: 1.25rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg,
+    var(--food-karb) 0 14%,
+    var(--food-sebze) 14% 40%,
+    var(--food-protein) 40% 60%,
+    var(--danger) 60% 100%);
+}
+
+.bmi-marker {
+  --bmi-pos: 0%;
+  position: absolute;
+  top: 50%;
+  left: var(--bmi-pos);
+  width: 20px;
+  height: 20px;
+  border: 3px solid var(--card);
+  border-radius: 50%;
+  background: var(--ink);
+  transform: translate(-50%, -50%);
+  transition: left 0.8s var(--ease);
+}
+
+.bmi-labels {
+  display: grid;
+  grid-template-columns: 14% 26% 20% 40%;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+
+.target-list,
+.meal-split {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.target-list {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.target-list li,
+.meal-split li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.1rem 0.5rem;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.target-list strong,
+.meal-split strong {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.target-list li {
+  grid-template-columns: 1fr;
+}
+
+.target-list strong {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.target-list small,
+.meal-split small {
+  grid-column: 1 / -1;
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+}
+
+.profile-result > .hint {
+  margin: 1.25rem 0 0;
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+
+.suggested-day {
+  margin-top: 3rem;
+}
+
+.suggested-day .hint {
+  margin-top: -0.5rem;
+  margin-bottom: 1.25rem;
+  color: var(--ink-soft);
+  max-width: 70ch;
+}
+
+.card-fit {
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Detay sayfasındaki kişisel porsiyon bilgisi */
+.portion-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0.9rem 1.1rem;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.portion-note p {
+  flex: 1 1 260px;
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.portion-note a {
+  font-weight: 600;
+}
+
+.macro small {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+.extra-note {
+  margin-top: 0.6rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
 /* ---------- 12. Kırılma noktaları ---------- */
 
 /* Tablet: 640px ve üstü */
@@ -1389,7 +1905,7 @@ input[type="checkbox"] {
   }
 
   .macro-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
   }
 
   .slot-grid {
@@ -1402,6 +1918,22 @@ input[type="checkbox"] {
 
   .form-grid .field--wide {
     grid-column: 1 / -1;
+  }
+
+  .profile-fields {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .analysis-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .target-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .meal-split {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .footer-inner {
@@ -1470,6 +2002,14 @@ input[type="checkbox"] {
 
   .contact-layout {
     grid-template-columns: 1.3fr 0.7fr;
+  }
+
+  .profile-grid {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .card-grid--four {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 

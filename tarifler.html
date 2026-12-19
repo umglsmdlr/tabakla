@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Öğüne, beslenme tarzına ve kaloriye göre filtrelenebilir diyet tabağı tarifleri.">
-  <title>Tarifler — Tabakla</title>
+  <meta name="description" content="Öğüne, beslenme tarzına ve kaloriye göre filtrelenebilir diyet tabağı fikirleri.">
+  <title>Tabaklar — Tabakla</title>
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Ana menü">
         <ul class="nav-list">
           <li><a href="index.html">Ana Sayfa</a></li>
-          <li><a href="tarifler.html" aria-current="page">Tarifler</a></li>
+          <li><a href="tarifler.html" aria-current="page">Tabaklar</a></li>
           <li><a href="planim.html">Planım</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
         </ul>
@@ -44,17 +44,17 @@
     <main id="icerik">
     <section class="page-head" aria-labelledby="sayfa-baslik">
       <div class="container">
-        <span class="eyebrow">Tarif arşivi</span>
-        <h1 id="sayfa-baslik">Tarifler</h1>
+        <span class="eyebrow">Tabak arşivi</span>
+        <h1 id="sayfa-baslik">Tabaklar</h1>
         <p class="lead">Öğüne, beslenme tarzına ve kaloriye göre süz. Kalbe dokunarak beğendiğin tabakları favorilerine ekle.</p>
       </div>
     </section>
 
-    <section class="container" aria-label="Tarif listesi">
-      <form class="filters" id="filtre-formu" role="search" aria-label="Tarif filtreleri">
+    <section class="container" aria-label="Tabak listesi">
+      <form class="filters" id="filtre-formu" role="search" aria-label="Tabak filtreleri">
         <div class="filter-field">
           <label for="arama">Ara</label>
-          <input type="search" id="arama" name="arama" placeholder="Tarif ya da malzeme: somon, yulaf, nohut…" autocomplete="off">
+          <input type="search" id="arama" name="arama" placeholder="Tabak ya da malzeme: yumurta, somon, nohut…" autocomplete="off">
         </div>
         <div class="filter-field">
           <label for="etiket">Beslenme tarzı</label>
@@ -67,8 +67,8 @@
           </select>
         </div>
         <div class="filter-field">
-          <label for="max-kalori">En fazla <output id="max-kalori-deger" for="max-kalori">600</output> kcal</label>
-          <input type="range" id="max-kalori" name="max-kalori" min="150" max="600" step="10" value="600">
+          <label for="max-kalori">En fazla <output id="max-kalori-deger" for="max-kalori">1000</output> kcal</label>
+          <input type="range" id="max-kalori" name="max-kalori" min="150" max="1000" step="10" value="1000">
         </div>
         <div class="filter-field">
           <label for="siralama">Sırala</label>
@@ -93,13 +93,13 @@
       </form>
 
       <div class="results-bar">
-        <p id="sonuc-sayisi" aria-live="polite">Tarifler yükleniyor…</p>
+        <p id="sonuc-sayisi" aria-live="polite">Tabaklar yükleniyor…</p>
         <button class="btn btn--ghost btn--small" type="button" id="filtre-sifirla">Filtreleri sıfırla</button>
       </div>
 
       <div class="status" id="liste-durum" role="status">
         <span class="spinner" aria-hidden="true"></span>
-        <p>Tarifler yükleniyor…</p>
+        <p>Tabaklar yükleniyor…</p>
       </div>
       <div class="card-grid" id="tarif-listesi"></div>
     </section>
@@ -108,9 +108,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span class="js-year">2026</span> Tabakla · Tarifler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
+      <p>© <span class="js-year">2026</span> Tabakla · Tabaklar ve değerler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
       <ul class="footer-links">
-        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="tarifler.html">Tabaklar</a></li>
         <li><a href="planim.html">Planım</a></li>
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
@@ -118,6 +118,8 @@
   </footer>
 
   <script src="js/data.js" defer></script>
+  <script src="js/nutrition.js" defer></script>
+  <script src="js/plate-art.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/recipes.js" defer></script>
 </body>

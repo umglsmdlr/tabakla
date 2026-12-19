@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tabakla: kahvaltı, öğle, akşam, ara öğün ve tatlılar için dengeli diyet tabağı önerileri ve tarifleri.">
-  <title>Tabakla — Dengeli diyet tabakları ve tarifleri</title>
+  <meta name="description" content="Tabakla: kahvaltı, öğle, akşam, ara öğün ve tatlılar için kolayca hazırlanan diyet tabağı fikirleri.">
+  <title>Tabakla — Kolay diyet tabağı fikirleri</title>
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Ana menü">
         <ul class="nav-list">
           <li><a href="index.html" aria-current="page">Ana Sayfa</a></li>
-          <li><a href="tarifler.html">Tarifler</a></li>
+          <li><a href="tarifler.html">Tabaklar</a></li>
           <li><a href="planim.html">Planım</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
         </ul>
@@ -45,15 +45,15 @@
     <section class="hero" aria-labelledby="hero-baslik">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow">Diyet tabakları ve tarifleri</span>
+          <span class="eyebrow">Diyet tabağı fikirleri</span>
           <h1 id="hero-baslik">Tabağını <em>dengeyle</em> kur.</h1>
-          <p class="lead">Her öğün için yarısı sebze, çeyreği protein, çeyreği tam tahıl olan tabak önerileri. Tarifini aç, tabağın nasıl dizileceğini gör, gününü planla.</p>
+          <p class="lead">Diyette en zor soru “bugün ne yesem?”. Tabakla her öğün için birkaç basit parçadan kurulan, on beş dakikada hazırlanan tabaklar gösterir: tabağa bak, üzerine gelip içinde ne olduğunu gör, aynısını kendi mutfağında yap.</p>
           <div class="hero-actions">
-            <a class="btn" href="tarifler.html">Tariflere göz at</a>
-            <a class="btn btn--ghost" href="planim.html">Günümü planla</a>
+            <a class="btn" href="tarifler.html">Tabaklara göz at</a>
+            <a class="btn btn--ghost" href="#profil">Bana göre hesapla</a>
           </div>
           <ul class="stats">
-            <li><strong data-stat="tarif">21</strong><span>tabak tarifi</span></li>
+            <li><strong data-stat="tarif">20</strong><span>tabak fikri</span></li>
             <li><strong data-stat="ogun">5</strong><span>öğün türü</span></li>
             <li><strong data-stat="ortalama">—</strong><span>ortalama kcal</span></li>
           </ul>
@@ -65,6 +65,113 @@
       </div>
     </section>
 
+    <section class="section profile-section" id="profil" aria-labelledby="profil-baslik">
+      <div class="container profile-grid">
+        <div class="profile-intro">
+          <span class="eyebrow">Sana göre tabak</span>
+          <h2 id="profil-baslik">Önce seni tanıyalım.</h2>
+          <p class="lead">Boyunu, kilonu ve ne kadar hareket ettiğini yaz. Günlük enerji ihtiyacını ve protein, karbonhidrat, yağ, lif hedeflerini hesaplayalım; tabakların porsiyonlarını da her öğün için sana göre ayarlayalım.</p>
+          <p class="hint">Bilgilerin yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez. Sonuçlar genel bir yol göstericidir; hamilelik, emzirme ya da bir sağlık sorunu varsa diyetisyenine danış.</p>
+        </div>
+
+        <form class="form-card profile-form" id="profil-formu" novalidate>
+          <div class="form-grid profile-fields">
+            <fieldset class="field field--wide choice-group" aria-describedby="cinsiyet-hata">
+              <legend>Cinsiyet</legend>
+              <label class="choice"><input type="radio" name="cinsiyet" value="kadin" required> Kadın</label>
+              <label class="choice"><input type="radio" name="cinsiyet" value="erkek"> Erkek</label>
+              <p class="field-error" id="cinsiyet-hata" aria-live="polite"></p>
+            </fieldset>
+            <div class="field">
+              <label for="yas">Yaş</label>
+              <input type="number" id="yas" name="yas" required min="18" max="80" step="1" inputmode="numeric" aria-describedby="yas-hata">
+              <p class="field-error" id="yas-hata" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="boy">Boy (cm)</label>
+              <input type="number" id="boy" name="boy" required min="140" max="220" step="1" inputmode="numeric" aria-describedby="boy-hata">
+              <p class="field-error" id="boy-hata" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="kilo">Kilo (kg)</label>
+              <input type="number" id="kilo" name="kilo" required min="35" max="250" step="0.1" inputmode="decimal" aria-describedby="kilo-hata">
+              <p class="field-error" id="kilo-hata" aria-live="polite"></p>
+            </div>
+            <div class="field field--wide">
+              <label for="aktivite">Hareket düzeyin</label>
+              <select id="aktivite" name="aktivite" required aria-describedby="aktivite-hata">
+                <option value="">Seç</option>
+                <option value="hareketsiz">Hareketsiz (masa başı, spor yok)</option>
+                <option value="az">Az hareketli (haftada 1–3 gün spor)</option>
+                <option value="orta">Orta hareketli (haftada 3–5 gün spor)</option>
+                <option value="cok">Çok hareketli (haftada 6–7 gün spor)</option>
+              </select>
+              <p class="field-error" id="aktivite-hata" aria-live="polite"></p>
+            </div>
+            <fieldset class="field field--wide choice-group" aria-describedby="amac-hata">
+              <legend>Amacın</legend>
+              <label class="choice"><input type="radio" name="amac" value="ver" required> Kilo vermek</label>
+              <label class="choice"><input type="radio" name="amac" value="koru"> Kilomu korumak</label>
+              <label class="choice"><input type="radio" name="amac" value="al"> Kilo almak</label>
+              <p class="field-error" id="amac-hata" aria-live="polite"></p>
+            </fieldset>
+          </div>
+          <div class="form-actions">
+            <button class="btn" type="submit">Hesapla</button>
+          </div>
+        </form>
+
+        <div class="form-card profile-result" id="profil-sonuc" hidden aria-live="polite">
+          <div class="result-head">
+            <h3>Senin günlük ihtiyacın</h3>
+            <button class="btn btn--ghost btn--small" type="button" id="profil-duzenle">Bilgilerimi düzenle</button>
+          </div>
+
+          <dl class="result-stats">
+            <div>
+              <dt>Beden kitle indeksi</dt>
+              <dd><span id="sonuc-bki">—</span> <small id="sonuc-bki-durum"></small></dd>
+            </div>
+            <div>
+              <dt>Günlük enerji</dt>
+              <dd><span id="sonuc-kalori">—</span> <small>kcal</small></dd>
+            </div>
+            <div>
+              <dt>Su</dt>
+              <dd><span id="sonuc-su">—</span> <small>litre</small></dd>
+            </div>
+          </dl>
+
+          <div class="bmi-scale" aria-hidden="true">
+            <span class="bmi-marker" id="bki-isaret"></span>
+          </div>
+          <ul class="bmi-labels" aria-hidden="true">
+            <li>Zayıf</li><li>Normal</li><li>Fazla kilolu</li><li>Obez</li>
+          </ul>
+
+          <h4>Günlük hedeflerin</h4>
+          <ul class="target-list" id="sonuc-makrolar"></ul>
+
+          <h4>Öğünlere dağılım</h4>
+          <ul class="meal-split" id="sonuc-ogunler"></ul>
+
+          <p class="hint" id="sonuc-notlar"></p>
+        </div>
+      </div>
+
+      <div class="container suggested-day" id="onerilen" hidden>
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Senin için bir gün</span>
+            <h2 id="onerilen-baslik">Hedeflerine en uygun tabaklar</h2>
+          </div>
+          <button class="btn" type="button" id="gunu-ekle">Bu günü planıma ekle</button>
+        </div>
+        <p class="hint" id="onerilen-ozet"></p>
+        <div class="card-grid card-grid--four" id="onerilen-kartlar"></div>
+      </div>
+    </section>
+
     <section class="section" aria-labelledby="ogun-baslik">
       <div class="container">
         <div class="section-head">
@@ -72,7 +179,7 @@
             <span class="eyebrow">Öğüne göre</span>
             <h2 id="ogun-baslik">Bugün ne tabaklasak?</h2>
           </div>
-          <a href="tarifler.html">Tüm tarifleri gör →</a>
+          <a href="tarifler.html">Tüm tabakları gör →</a>
         </div>
 
         <div class="meal-tabs" role="tablist" aria-label="Öğünler">
@@ -98,7 +205,7 @@
       <div class="container">
         <span class="eyebrow">Tabak modeli</span>
         <h2 id="model-baslik">Ölçü kabı yok, tabak var.</h2>
-        <p class="lead">Kalori saymak yerine tabağı üç bölgeye ayır. Tariflerdeki tabak görselleri bu oranları gösterir.</p>
+        <p class="lead">Kalori saymak yerine tabağı üç bölgeye ayır. Her tabağın sayfasındaki tabak düzeni bu oranları gösterir.</p>
         <div class="model-grid">
           <article class="model-card model-card--sebze">
             <p class="fraction">½</p>
@@ -134,9 +241,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span class="js-year">2026</span> Tabakla · Tarifler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
+      <p>© <span class="js-year">2026</span> Tabakla · Tabaklar ve değerler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
       <ul class="footer-links">
-        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="tarifler.html">Tabaklar</a></li>
         <li><a href="planim.html">Planım</a></li>
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
@@ -144,7 +251,10 @@
   </footer>
 
   <script src="js/data.js" defer></script>
+  <script src="js/nutrition.js" defer></script>
+  <script src="js/plate-art.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/home.js" defer></script>
+  <script src="js/profile.js" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-// Tarifler sayfası: arama, filtreleme, sıralama ve favoriler.
+// Tabaklar sayfası: arama, filtreleme, sıralama ve favoriler.
 (function setupRecipesPage(app) {
   const filterForm = document.getElementById("filtre-formu");
   const searchInput = document.getElementById("arama");
@@ -25,6 +25,11 @@
   };
 
   // Türkçe karakterleri doğru küçültüp aksanları sadeleştirir (ör. "Çılbır" → "cilbir")
+  // Kartta görünen değerler: profil varsa kişiye göre porsiyon, yoksa standart
+  function shownValues(recipe) {
+    return app.personalize(recipe, app.currentTargets()).totals;
+  }
+
   function normalizeText(text) {
     return text
       .toLocaleLowerCase("tr")
@@ -35,15 +40,15 @@
 
   function matchesQuery(recipe, query) {
     if (!query) return true;
-    const haystack = normalizeText([recipe.ad, recipe.ozet, ...recipe.malzemeler].join(" "));
+    const haystack = normalizeText([recipe.ad, recipe.ozet, ...recipe.icerik].join(" "));
     return query.split(/\s+/).every((word) => haystack.includes(word));
   }
 
   function sortRecipes(list) {
     const sorted = [...list];
-    if (filters.sort === "kalori-artan") sorted.sort((a, b) => a.kalori - b.kalori);
-    if (filters.sort === "kalori-azalan") sorted.sort((a, b) => b.kalori - a.kalori);
-    if (filters.sort === "protein") sorted.sort((a, b) => b.protein - a.protein);
+    if (filters.sort === "kalori-artan") sorted.sort((a, b) => shownValues(a).kalori - shownValues(b).kalori);
+    if (filters.sort === "kalori-azalan") sorted.sort((a, b) => shownValues(b).kalori - shownValues(a).kalori);
+    if (filters.sort === "protein") sorted.sort((a, b) => shownValues(b).protein - shownValues(a).protein);
     if (filters.sort === "sure") sorted.sort((a, b) => a.sure - b.sure);
     return sorted;
   }
@@ -55,7 +60,7 @@
     const filtered = recipes.filter((recipe) => {
       if (filters.meal && recipe.ogun !== filters.meal) return false;
       if (filters.tag && !recipe.etiketler.includes(filters.tag)) return false;
-      if (recipe.kalori > filters.maxCalories) return false;
+      if (shownValues(recipe).kalori > filters.maxCalories) return false;
       if (filters.favoritesOnly && !favorites.includes(recipe.id)) return false;
       return matchesQuery(recipe, query);
     });
@@ -68,12 +73,12 @@
     const cards = list.map((recipe, index) => app.createRecipeCard(recipe, { index }));
     recipeGrid.replaceChildren(...cards);
 
-    resultCount.textContent = `${list.length} / ${recipes.length} tarif gösteriliyor`;
+    resultCount.textContent = `${list.length} / ${recipes.length} tabak gösteriliyor`;
 
     if (list.length === 0) {
       const message = filters.favoritesOnly && app.getFavorites().length === 0
-        ? "Henüz favori tarifin yok. Kartlardaki kalbe dokunarak ekleyebilirsin."
-        : "Bu filtrelere uyan tarif bulunamadı. Filtreleri gevşetmeyi dene.";
+        ? "Henüz favori tabağın yok. Kartlardaki kalbe dokunarak ekleyebilirsin."
+        : "Bu filtrelere uyan tabak bulunamadı. Filtreleri gevşetmeyi dene.";
       app.showStatus(statusElement, "empty", message);
     } else {
       app.hideStatus(statusElement);
@@ -168,7 +173,7 @@
 
   // ---------- Başlangıç ----------
   async function init() {
-    app.showStatus(statusElement, "loading", "Tarifler yükleniyor…");
+    app.showStatus(statusElement, "loading", "Tabaklar yükleniyor…");
     try {
       const data = await app.loadRecipeData();
       recipes = data.tarifler;
@@ -183,8 +188,8 @@
 
       render();
     } catch (error) {
-      resultCount.textContent = "Tarifler yüklenemedi";
-      app.showStatus(statusElement, "error", `Tarifler yüklenemedi. ${error.message}`);
+      resultCount.textContent = "Tabaklar yüklenemedi";
+      app.showStatus(statusElement, "error", `Tabaklar yüklenemedi. ${error.message}`);
     }
   }
 

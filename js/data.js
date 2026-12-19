@@ -45,7 +45,8 @@ window.Tabakla = window.Tabakla || {};
         if (!data || !Array.isArray(data.tarifler)) {
           throw new Error("Veri dosyasının biçimi hatalı");
         }
-        return data;
+        // Tabakların kalori ve makrolarını besin tablosundan hesapla
+        return app.enrichPlates ? app.enrichPlates(data) : data;
       })();
 
       // Hata olursa bir sonraki denemede yeniden çekilebilsin
@@ -110,54 +111,6 @@ window.Tabakla = window.Tabakla || {};
     return mealId === "tatli" ? "ara" : mealId;
   }
 
-  // Tabak bölümlerinden conic-gradient değeri üretir
-  function buildPlateGradient(plateParts) {
-    let start = 0;
-    const stops = plateParts.map((part) => {
-      const end = start + part.oran;
-      const stop = `var(--food-${part.tur}) ${start}% ${end}%`;
-      start = end;
-      return stop;
-    });
-    return `conic-gradient(from -90deg, ${stops.join(", ")})`;
-  }
-
-  function describePlate(plateParts) {
-    return plateParts.map((part) => `${part.ad} %${part.oran}`).join(", ");
-  }
-
-  // Tabak görselini (div.plate) oluşturur
-  function createPlate(plateParts, extraClass) {
-    const plate = document.createElement("div");
-    plate.className = extraClass ? `plate ${extraClass}` : "plate";
-    plate.setAttribute("role", "img");
-    plate.setAttribute("aria-label", `Tabak düzeni: ${describePlate(plateParts)}`);
-    plate.style.setProperty("--plate-fill", buildPlateGradient(plateParts));
-    return plate;
-  }
-
-  // Tabağın renk açıklamasını (lejant) liste öğeleri olarak üretir
-  function createLegendItems(plateParts) {
-    return plateParts.map((part) => {
-      const item = document.createElement("li");
-
-      const swatch = document.createElement("span");
-      swatch.className = "swatch";
-      swatch.style.backgroundColor = `var(--food-${part.tur})`;
-
-      const label = document.createElement("span");
-      label.textContent = part.ad;
-      label.title = FOOD_TYPE_NAMES[part.tur] || "";
-
-      const percent = document.createElement("span");
-      percent.className = "pct";
-      percent.textContent = `%${part.oran}`;
-
-      item.append(swatch, label, percent);
-      return item;
-    });
-  }
-
   function createTag(text) {
     const tag = document.createElement("li");
     tag.className = "tag";
@@ -171,7 +124,7 @@ window.Tabakla = window.Tabakla || {};
     button.textContent = active ? "♥" : "♡";
   }
 
-  // Tek bir tarif kartı (article) oluşturur
+  // Tek bir tabak kartı (article) oluşturur
   function createRecipeCard(recipe, options = {}) {
     const card = document.createElement("article");
     card.className = "recipe-card";
@@ -190,14 +143,18 @@ window.Tabakla = window.Tabakla || {};
     favButton.type = "button";
     favButton.className = "icon-btn fav-btn";
     favButton.dataset.favorite = recipe.id;
-    favButton.setAttribute("aria-label", `${recipe.ad} tarifini favorilere ekle`);
+    favButton.setAttribute("aria-label", `${recipe.ad} tabağını favorilere ekle`);
     updateFavoriteButton(favButton, isFavorite(recipe.id));
 
     top.append(mealTag, favButton);
 
     const visual = document.createElement("div");
     visual.className = "card-visual";
-    visual.append(createPlate(recipe.tabak));
+    // Profil girildiyse değerler ve tabak çizimi kişinin öğün hedefine göre ölçeklenmiş porsiyonu gösterir
+    const targets = app.currentTargets ? app.currentTargets() : null;
+    const portion = app.personalize(recipe, targets);
+    const values = portion.totals;
+    visual.append(app.createPlateArt(portion.components, { label: recipe.ad }));
 
     const body = document.createElement("div");
     body.className = "card-body";
@@ -212,13 +169,19 @@ window.Tabakla = window.Tabakla || {};
     meta.className = "card-meta";
     const calories = document.createElement("span");
     const caloriesValue = document.createElement("strong");
-    caloriesValue.textContent = recipe.kalori;
+    caloriesValue.textContent = values.kalori;
     calories.append(caloriesValue, " kcal");
     const protein = document.createElement("span");
-    protein.textContent = `${recipe.protein} g protein`;
+    protein.textContent = `${values.protein} g protein`;
     const time = document.createElement("span");
     time.textContent = `${recipe.sure} dk`;
     meta.append(calories, protein, time);
+    if (targets) {
+      const personal = document.createElement("span");
+      personal.className = "card-fit";
+      personal.textContent = "sana göre";
+      meta.append(personal);
+    }
 
     const tags = document.createElement("ul");
     tags.className = "tag-list";
@@ -276,8 +239,6 @@ window.Tabakla = window.Tabakla || {};
     planSlotForMeal,
     readStorage,
     writeStorage,
-    createPlate,
-    createLegendItems,
     createTag,
     createRecipeCard,
     updateFavoriteButton,

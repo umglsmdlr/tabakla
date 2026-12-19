@@ -66,6 +66,11 @@
 
   window.addEventListener("resize", () => moveTabLight(activeTab()));
 
+  // Profil kaydedilince kartlardaki değerler kişiye göre yenilenir
+  document.addEventListener("tabakla:profil", () => {
+    if (recipes.length) renderMeal(activeTab().dataset.ogun);
+  });
+
   // Kart üzerindeki kalp düğmesi
   cardGrid.addEventListener("click", (event) => {
     const favButton = event.target.closest("[data-favorite]");
@@ -92,7 +97,7 @@
       updateStats(data);
       renderMeal(activeTab().dataset.ogun);
     } catch (error) {
-      app.showStatus(statusElement, "error", `Tarifler yüklenemedi. ${error.message}`);
+      app.showStatus(statusElement, "error", `Tabaklar yüklenemedi. ${error.message}`);
     }
   }
 

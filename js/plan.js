@@ -21,10 +21,18 @@
 
   let recipesById = new Map();
   let plan = app.getPlan();
+  const targets = app.currentTargets();
 
+  // Profil varsa hedef profilden gelir; yoksa kullanıcının yazdığı değer kullanılır
   function getTarget() {
+    if (targets) return targets.calories;
     const saved = Number(app.readStorage(TARGET_KEY, DEFAULT_TARGET));
     return saved >= 1000 && saved <= 4000 ? saved : DEFAULT_TARGET;
+  }
+
+  // Bölmedeki tabağın kişiye göre (profil yoksa standart) değerleri
+  function valuesFor(recipe) {
+    return app.personalize(recipe, targets).totals;
   }
 
   function createSelect(slot, recipes) {
@@ -45,7 +53,7 @@
         .forEach((recipe) => {
           const option = document.createElement("option");
           option.value = recipe.id;
-          option.textContent = `${recipe.ad} · ${recipe.kalori} kcal`;
+          option.textContent = `${recipe.ad} · ${valuesFor(recipe).kalori} kcal`;
           group.append(option);
         });
       select.append(group);
@@ -90,8 +98,13 @@
     const oldPlate = card.querySelector('[data-role="plate"]');
     const info = card.querySelector('[data-role="info"]');
 
-    const newPlate = recipe ? app.createPlate(recipe.tabak) : document.createElement("div");
-    if (!recipe) newPlate.className = "plate";
+    // Boş bölmede de aynı tabak görünür, yalnızca içi boştur
+    const components = recipe ? app.personalize(recipe, targets).components : [];
+    const newPlate = app.createPlateArt(components, {
+      label: recipe ? recipe.ad : "Boş tabak",
+      className: "plate-stage--small",
+      interactive: Boolean(recipe)
+    });
     newPlate.dataset.role = "plate";
     oldPlate.replaceWith(newPlate);
 
@@ -101,22 +114,23 @@
     if (recipe) {
       const link = document.createElement("a");
       link.href = `tarif.html?id=${encodeURIComponent(recipe.id)}`;
-      link.textContent = "Tarifi aç";
-      info.append(`${recipe.kalori} kcal · ${recipe.protein} g protein · `, link);
+      link.textContent = "Tabağı aç";
+      const values = valuesFor(recipe);
+      info.append(`${values.kalori} kcal · ${values.protein} g protein · ${values.lif} g lif · `, link);
     } else {
       info.textContent = "Henüz seçilmedi";
     }
   }
 
   function updateTotals() {
-    const totals = { kalori: 0, protein: 0, karbonhidrat: 0, yag: 0 };
+    const totals = { kalori: 0, protein: 0, karbonhidrat: 0, yag: 0, lif: 0 };
     SLOTS.forEach((slot) => {
       const recipe = recipesById.get(plan[slot.id]);
       if (!recipe) return;
-      totals.kalori += recipe.kalori;
-      totals.protein += recipe.protein;
-      totals.karbonhidrat += recipe.karbonhidrat;
-      totals.yag += recipe.yag;
+      const values = valuesFor(recipe);
+      Object.keys(totals).forEach((key) => {
+        totals[key] += values[key];
+      });
     });
 
     const target = getTarget();
@@ -126,6 +140,7 @@
     document.getElementById("toplam-protein").textContent = String(totals.protein);
     document.getElementById("toplam-karb").textContent = String(totals.karbonhidrat);
     document.getElementById("toplam-yag").textContent = String(totals.yag);
+    document.getElementById("toplam-lif").textContent = String(totals.lif);
 
     progressBar.style.width = `${Math.min(percent, 100)}%`;
     progressBar.classList.toggle("is-over", percent > 100);
@@ -172,7 +187,7 @@
 
   // ---------- Başlangıç ----------
   async function init() {
-    app.showStatus(statusElement, "loading", "Tarifler yükleniyor…");
+    app.showStatus(statusElement, "loading", "Tabaklar yükleniyor…");
     try {
       const data = await app.loadRecipeData();
       recipesById = new Map(data.tarifler.map((recipe) => [recipe.id, recipe]));
@@ -182,6 +197,22 @@
       slotCards.forEach(updateSlot);
 
       targetInput.value = String(getTarget());
+      const source = document.getElementById("hedef-kaynak");
+      if (targets) {
+        targetInput.disabled = true;
+        const link = document.createElement("a");
+        link.href = "index.html#profil";
+        link.textContent = "Profilini düzenle";
+        source.replaceChildren(
+          `Profilinden hesaplandı. Günlük hedefin ${targets.protein} g protein, ${targets.fiber} g lif. Porsiyonlar öğün hedeflerine göre ayarlandı. `,
+          link
+        );
+      } else {
+        const link = document.createElement("a");
+        link.href = "index.html#profil";
+        link.textContent = "Boy ve kilonu girersen";
+        source.replaceChildren(link, " hedef ve porsiyonlar sana göre hesaplanır.");
+      }
       updateTotals();
 
       app.hideStatus(statusElement);

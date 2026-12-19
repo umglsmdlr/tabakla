@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tarifin tabak düzeni, besin değerleri, malzemeleri ve hazırlanışı.">
-  <title>Tarif — Tabakla</title>
+  <meta name="description" content="Tabağın çizimi, içindekiler, hazırlanışı, besin analizi ve değişiklik önerileri.">
+  <title>Tabak — Tabakla</title>
   <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Ana menü">
         <ul class="nav-list">
           <li><a href="index.html">Ana Sayfa</a></li>
-          <li><a href="tarifler.html" aria-current="page">Tarifler</a></li>
+          <li><a href="tarifler.html" aria-current="page">Tabaklar</a></li>
           <li><a href="planim.html">Planım</a></li>
           <li><a href="iletisim.html">İletişim</a></li>
         </ul>
@@ -44,23 +44,24 @@
     <main id="icerik">
     <div class="container page-head">
       <nav class="breadcrumb" aria-label="Sayfa yolu">
-        <a href="tarifler.html">← Tüm tarifler</a>
+        <a href="tarifler.html">← Tüm tabaklar</a>
       </nav>
 
       <div class="status" id="tarif-durum" role="status">
         <span class="spinner" aria-hidden="true"></span>
-        <p>Tarif yükleniyor…</p>
+        <p>Tabak yükleniyor…</p>
       </div>
 
       <article class="recipe-layout" id="tarif" hidden>
-        <section class="recipe-visual" aria-label="Tabak düzeni">
-          <div class="plate plate--large" id="tarif-tabak"></div>
-          <ul class="legend" id="tarif-lejant"></ul>
-        </section>
+        <div class="recipe-visual">
+          <div class="plate-holder" id="tarif-tabak"></div>
+          <p class="plate-hint">Fareyi besinlerin üzerine getir ya da dokun: adı, gramı ve değerleri görünür.</p>
+          <ul class="food-chips" id="tarif-lejant" aria-label="Tabaktaki besinler"></ul>
+        </div>
 
         <div>
           <span class="eyebrow" id="tarif-ogun">Öğün</span>
-          <h1 id="tarif-baslik">Tarif</h1>
+          <h1 id="tarif-baslik">Tabak</h1>
           <p class="lead" id="tarif-ozet"></p>
           <ul class="tag-list" id="tarif-etiketler" aria-label="Etiketler"></ul>
 
@@ -69,20 +70,71 @@
             <button class="btn btn--ghost" type="button" id="favori-btn" aria-pressed="false">♡ Favorilere ekle</button>
           </div>
 
+          <div class="portion-note" id="porsiyon-notu">
+            <p id="porsiyon-metni"></p>
+            <button class="btn btn--ghost btn--small" type="button" id="porsiyon-degistir" aria-pressed="false" hidden>Standart porsiyonu göster</button>
+          </div>
+
           <section aria-labelledby="besin-baslik">
             <h2 id="besin-baslik" class="visually-hidden">Besin değerleri</h2>
             <dl class="macro-grid" id="tarif-besin"></dl>
           </section>
 
           <section aria-labelledby="malzeme-baslik">
-            <h2 id="malzeme-baslik">Malzemeler</h2>
+            <h2 id="malzeme-baslik">Tabağa neler koyacaksın?</h2>
             <p class="hint" id="tarif-porsiyon"></p>
             <ul class="ingredient-list" id="tarif-malzemeler"></ul>
+            <p class="extra-note" id="tarif-ekstra" hidden></p>
           </section>
 
           <section aria-labelledby="hazirlik-baslik">
-            <h2 id="hazirlik-baslik">Hazırlanışı</h2>
+            <h2 id="hazirlik-baslik">Nasıl hazırlanır?</h2>
             <ol class="step-list" id="tarif-adimlar"></ol>
+          </section>
+
+          <section class="analysis" aria-labelledby="analiz-baslik">
+            <h2 id="analiz-baslik">Tabak analizi</h2>
+            <div class="analysis-grid">
+              <div>
+                <h3>Tabakta kapladığı yer</h3>
+                <p class="bar-label">Bu tabak</p>
+                <div class="stack-bar" id="analiz-oran"></div>
+                <p class="bar-label" id="model-etiket">Model tabak</p>
+                <div class="stack-bar" id="analiz-model"></div>
+                <ul class="bar-legend" id="analiz-oran-lejant"></ul>
+              </div>
+              <div>
+                <h3>Enerji nereden geliyor?</h3>
+                <p class="bar-label">Kalorinin makrolara dağılımı</p>
+                <div class="stack-bar" id="analiz-enerji"></div>
+                <ul class="bar-legend" id="analiz-enerji-lejant"></ul>
+              </div>
+            </div>
+            <ul class="insight-list" id="analiz-yorumlar"></ul>
+            <div class="table-wrap">
+              <table class="food-table">
+                <caption>Besin besin döküm</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Besin</th>
+                    <th scope="col">Miktar</th>
+                    <th scope="col">Enerji</th>
+                    <th scope="col">Protein</th>
+                    <th scope="col">Karb.</th>
+                    <th scope="col">Yağ</th>
+                    <th scope="col">Lif</th>
+                  </tr>
+                </thead>
+                <tbody id="analiz-tablo"></tbody>
+                <tfoot id="analiz-toplam"></tfoot>
+              </table>
+            </div>
+            <p class="hint">Değerler 100 g için USDA FoodData Central verilerine dayanan yaklaşık değerlerden hesaplanır.</p>
+          </section>
+
+          <section class="swap-box" aria-labelledby="degisim-baslik">
+            <h2 id="degisim-baslik">Kendine göre değiştir</h2>
+            <ul class="swap-list" id="tarif-alternatifler"></ul>
           </section>
         </div>
       </article>
@@ -92,9 +144,9 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span class="js-year">2026</span> Tabakla · Tarifler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
+      <p>© <span class="js-year">2026</span> Tabakla · Tabaklar ve değerler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
       <ul class="footer-links">
-        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="tarifler.html">Tabaklar</a></li>
         <li><a href="planim.html">Planım</a></li>
         <li><a href="iletisim.html">İletişim</a></li>
       </ul>
@@ -102,6 +154,8 @@
   </footer>
 
   <script src="js/data.js" defer></script>
+  <script src="js/nutrition.js" defer></script>
+  <script src="js/plate-art.js" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/recipe.js" defer></script>
 </body>
