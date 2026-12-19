@@ -1,0 +1,515 @@
+{
+  "ogunler": [
+    { "id": "kahvalti", "ad": "Kahvaltı" },
+    { "id": "ogle", "ad": "Öğle" },
+    { "id": "aksam", "ad": "Akşam" },
+    { "id": "ara", "ad": "Ara öğün" },
+    { "id": "tatli", "ad": "Tatlı" }
+  ],
+  "tarifler": [
+    {
+      "id": "ispanakli-cilbir",
+      "ad": "Ispanaklı Çılbır Tabağı",
+      "ogun": "kahvalti",
+      "ozet": "Sarımsaklı süzme yoğurdun üstünde poşe yumurta, sotelenmiş ıspanak ve bir dilim çavdar ekmeği.",
+      "sure": 15,
+      "porsiyon": 1,
+      "kalori": 380,
+      "protein": 24,
+      "karbonhidrat": 28,
+      "yag": 18,
+      "etiketler": ["vejetaryen", "yuksek-protein"],
+      "tabak": [
+        { "ad": "Ispanak", "tur": "sebze", "oran": 45 },
+        { "ad": "Yumurta ve yoğurt", "tur": "protein", "oran": 30 },
+        { "ad": "Çavdar ekmeği", "tur": "karb", "oran": 25 }
+      ],
+      "malzemeler": ["2 yumurta", "3 yemek kaşığı süzme yoğurt", "1 diş sarımsak", "2 avuç ıspanak", "1 çay kaşığı zeytinyağı", "Pul biber", "1 dilim çavdar ekmeği"],
+      "adimlar": [
+        "Yoğurdu ezilmiş sarımsakla karıştırıp tabağın bir yarısına yay.",
+        "Kaynayan, sirkeli suda yumurtaları 3 dakika poşe et.",
+        "Ispanağı zeytinyağında 1 dakika sotele, tabağın diğer yarısına al.",
+        "Yumurtaları yoğurdun üstüne koy, pul biber serp, ekmeği kenara yerleştir."
+      ]
+    },
+    {
+      "id": "tarcinli-yulaf",
+      "ad": "Tarçınlı Yulaf ve Orman Meyveleri",
+      "ogun": "kahvalti",
+      "ozet": "Sütle pişmiş kremamsı yulaf, taze orman meyveleri, bir tutam ceviz ve tarçın.",
+      "sure": 10,
+      "porsiyon": 1,
+      "kalori": 340,
+      "protein": 13,
+      "karbonhidrat": 52,
+      "yag": 9,
+      "etiketler": ["vejetaryen"],
+      "tabak": [
+        { "ad": "Orman meyveleri", "tur": "meyve", "oran": 35 },
+        { "ad": "Yulaf", "tur": "karb", "oran": 45 },
+        { "ad": "Süt", "tur": "sut", "oran": 12 },
+        { "ad": "Ceviz", "tur": "yag", "oran": 8 }
+      ],
+      "malzemeler": ["40 g yulaf ezmesi", "200 ml yarım yağlı süt", "1 avuç orman meyvesi", "2 ceviz içi", "Tarçın"],
+      "adimlar": [
+        "Yulafı sütle kısık ateşte 5 dakika, kıvam alana kadar pişir.",
+        "Kaseye al, üstünü meyvelerle yarım ay şeklinde kapla.",
+        "Kırılmış ceviz ve tarçın serperek servis et."
+      ]
+    },
+    {
+      "id": "avokadolu-tost",
+      "ad": "Avokadolu Tam Buğday Tost",
+      "ogun": "kahvalti",
+      "ozet": "Limonlu avokado ezmesi, haşlanmış yumurta dilimleri ve bol yeşillikle kızarmış tam buğday ekmeği.",
+      "sure": 12,
+      "porsiyon": 1,
+      "kalori": 410,
+      "protein": 17,
+      "karbonhidrat": 34,
+      "yag": 23,
+      "etiketler": ["vejetaryen"],
+      "tabak": [
+        { "ad": "Roka ve domates", "tur": "sebze", "oran": 40 },
+        { "ad": "Yumurta", "tur": "protein", "oran": 20 },
+        { "ad": "Tam buğday ekmeği", "tur": "karb", "oran": 25 },
+        { "ad": "Avokado", "tur": "yag", "oran": 15 }
+      ],
+      "malzemeler": ["2 dilim tam buğday ekmeği", "Yarım avokado", "1 yumurta", "Yarım limon", "1 avuç roka", "5 çeri domates"],
+      "adimlar": [
+        "Yumurtayı 8 dakika haşla, soğuk suya al ve dilimle.",
+        "Avokadoyu limon, tuz ve karabiberle çatalla ez.",
+        "Ekmekleri kızart, avokadoyu sür, yumurtaları diz.",
+        "Roka ve ikiye bölünmüş domatesleri tabağın yarısına yerleştir."
+      ]
+    },
+    {
+      "id": "az-yagli-menemen",
+      "ad": "Az Yağlı Menemen",
+      "ogun": "kahvalti",
+      "ozet": "Bol biberli, tek çay kaşığı yağla pişen menemen; yanında beyaz peynir ve salatalık.",
+      "sure": 15,
+      "porsiyon": 1,
+      "kalori": 320,
+      "protein": 20,
+      "karbonhidrat": 14,
+      "yag": 20,
+      "etiketler": ["vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Domates, biber, salatalık", "tur": "sebze", "oran": 55 },
+        { "ad": "Yumurta ve peynir", "tur": "protein", "oran": 35 },
+        { "ad": "Zeytin", "tur": "yag", "oran": 10 }
+      ],
+      "malzemeler": ["2 yumurta", "2 domates", "2 sivri biber", "1 çay kaşığı zeytinyağı", "30 g beyaz peynir", "Yarım salatalık", "4 zeytin"],
+      "adimlar": [
+        "Biberleri yağda 3 dakika sotele, rendelenmiş domatesi ekle.",
+        "Suyu çekilince yumurtaları kır, hafifçe karıştırarak pişir.",
+        "Peynir, salatalık ve zeytinle aynı tabakta servis et."
+      ]
+    },
+    {
+      "id": "lorlu-salata",
+      "ad": "Lorlu Domates Salatası",
+      "ogun": "kahvalti",
+      "ozet": "Nane ve sumakla tatlandırılmış lor peyniri, dilim domates ve çavdar ekmeği.",
+      "sure": 8,
+      "porsiyon": 1,
+      "kalori": 300,
+      "protein": 21,
+      "karbonhidrat": 26,
+      "yag": 11,
+      "etiketler": ["vejetaryen", "yuksek-protein"],
+      "tabak": [
+        { "ad": "Domates ve yeşillik", "tur": "sebze", "oran": 50 },
+        { "ad": "Lor peyniri", "tur": "protein", "oran": 28 },
+        { "ad": "Çavdar ekmeği", "tur": "karb", "oran": 22 }
+      ],
+      "malzemeler": ["100 g lor peyniri", "2 domates", "Birkaç dal nane ve maydanoz", "Sumak", "1 çay kaşığı zeytinyağı", "1 dilim çavdar ekmeği"],
+      "adimlar": [
+        "Domatesleri halka dilimle, tabağın yarısına yelpaze gibi diz.",
+        "Loru doğranmış yeşillik, sumak ve zeytinyağıyla karıştır.",
+        "Loru domateslerin yanına, ekmeği kenara koy."
+      ]
+    },
+    {
+      "id": "tavuklu-kinoa",
+      "ad": "Izgara Tavuk ve Kinoa Salatası",
+      "ogun": "ogle",
+      "ozet": "Limonlu ızgara tavuk göğsü, kinoa ve çıtır mevsim sebzeleri.",
+      "sure": 25,
+      "porsiyon": 1,
+      "kalori": 480,
+      "protein": 40,
+      "karbonhidrat": 42,
+      "yag": 15,
+      "etiketler": ["glutensiz", "yuksek-protein"],
+      "tabak": [
+        { "ad": "Mevsim sebzeleri", "tur": "sebze", "oran": 50 },
+        { "ad": "Tavuk göğsü", "tur": "protein", "oran": 25 },
+        { "ad": "Kinoa", "tur": "karb", "oran": 25 }
+      ],
+      "malzemeler": ["120 g tavuk göğsü", "50 g kinoa", "1 salatalık", "1 kırmızı biber", "Yarım demet maydanoz", "1 limon", "1 tatlı kaşığı zeytinyağı"],
+      "adimlar": [
+        "Kinoayı yıka, iki katı suda 12 dakika haşla.",
+        "Tavuğu limon ve kekikle marine et, ızgarada iki yüzünü 5'er dakika pişir.",
+        "Sebzeleri küp doğra, kinoayla karıştırıp limon ve yağla tatlandır.",
+        "Tavuğu dilimleyip salatanın yanına yerleştir."
+      ]
+    },
+    {
+      "id": "mercimek-koftesi",
+      "ad": "Mercimek Köftesi Tabağı",
+      "ogun": "ogle",
+      "ozet": "Marul yaprakları, nar ekşili köz biber ve limonla mercimek köftesi.",
+      "sure": 35,
+      "porsiyon": 4,
+      "kalori": 420,
+      "protein": 18,
+      "karbonhidrat": 64,
+      "yag": 10,
+      "etiketler": ["vegan", "vejetaryen"],
+      "tabak": [
+        { "ad": "Marul, maydanoz, biber", "tur": "sebze", "oran": 50 },
+        { "ad": "Kırmızı mercimek", "tur": "protein", "oran": 25 },
+        { "ad": "İnce bulgur", "tur": "karb", "oran": 25 }
+      ],
+      "malzemeler": ["1 su bardağı kırmızı mercimek", "1 su bardağı ince bulgur", "1 kuru soğan", "1 yemek kaşığı salça", "Yeşil soğan ve maydanoz", "Marul yaprakları", "Nar ekşisi"],
+      "adimlar": [
+        "Mercimeği 3 su bardağı suyla dağılana kadar pişir, sıcakken bulguru ekleyip kapağını kapat.",
+        "Soğanı az yağda salçayla kavur, mercimeğe ekle ve yoğur.",
+        "Yeşillikleri ekleyip köfte şekli ver.",
+        "Marul yapraklarının yanında nar ekşisiyle servis et."
+      ]
+    },
+    {
+      "id": "ton-nohut",
+      "ad": "Ton Balıklı Nohut Salatası",
+      "ogun": "ogle",
+      "ozet": "Suyu süzülmüş ton balığı, haşlanmış nohut, kırmızı soğan ve bol yeşillik.",
+      "sure": 10,
+      "porsiyon": 1,
+      "kalori": 450,
+      "protein": 36,
+      "karbonhidrat": 38,
+      "yag": 16,
+      "etiketler": ["glutensiz", "yuksek-protein"],
+      "tabak": [
+        { "ad": "Yeşillik ve soğan", "tur": "sebze", "oran": 50 },
+        { "ad": "Ton balığı", "tur": "protein", "oran": 25 },
+        { "ad": "Nohut", "tur": "karb", "oran": 25 }
+      ],
+      "malzemeler": ["1 kutu ton balığı (suda)", "Yarım su bardağı haşlanmış nohut", "Yarım kırmızı soğan", "Kıvırcık ve roka", "1 limon", "1 tatlı kaşığı zeytinyağı"],
+      "adimlar": [
+        "Yeşillikleri yıkayıp tabağın yarısına yay.",
+        "Nohut ve ince doğranmış soğanı limon ve yağla karıştır.",
+        "Ton balığını iri parçalar hâlinde nohutun yanına koy."
+      ]
+    },
+    {
+      "id": "hindi-durum",
+      "ad": "Hindi Füme Sebzeli Dürüm",
+      "ogun": "ogle",
+      "ozet": "Tam buğday lavaşa sarılmış hindi füme, yoğurtlu sos ve çıtır sebzeler.",
+      "sure": 10,
+      "porsiyon": 1,
+      "kalori": 430,
+      "protein": 30,
+      "karbonhidrat": 44,
+      "yag": 13,
+      "etiketler": ["yuksek-protein"],
+      "tabak": [
+        { "ad": "Havuç, marul, salatalık", "tur": "sebze", "oran": 45 },
+        { "ad": "Hindi füme", "tur": "protein", "oran": 25 },
+        { "ad": "Tam buğday lavaş", "tur": "karb", "oran": 30 }
+      ],
+      "malzemeler": ["1 tam buğday lavaş", "60 g hindi füme", "2 yemek kaşığı yoğurt", "1 havuç", "Marul", "Yarım salatalık"],
+      "adimlar": [
+        "Yoğurdu tuz ve naneyle karıştırıp lavaşa sür.",
+        "Hindi füme, rendelenmiş havuç ve marulu diz, sıkıca sar.",
+        "İkiye kes, kalan sebzeleri yanına çubuk şeklinde koy."
+      ]
+    },
+    {
+      "id": "firinda-somon",
+      "ad": "Fırında Somon, Brokoli ve Bulgur",
+      "ogun": "aksam",
+      "ozet": "Limon ve dereotlu fırın somon, buharda brokoli ve domatesli bulgur pilavı.",
+      "sure": 30,
+      "porsiyon": 1,
+      "kalori": 520,
+      "protein": 36,
+      "karbonhidrat": 40,
+      "yag": 23,
+      "etiketler": ["yuksek-protein"],
+      "tabak": [
+        { "ad": "Brokoli", "tur": "sebze", "oran": 50 },
+        { "ad": "Somon", "tur": "protein", "oran": 25 },
+        { "ad": "Bulgur pilavı", "tur": "karb", "oran": 25 }
+      ],
+      "malzemeler": ["150 g somon fileto", "1 küçük brokoli", "50 g pilavlık bulgur", "1 domates", "Dereotu", "1 limon"],
+      "adimlar": [
+        "Fırını 200 °C'ye ısıt, somonu limon ve dereotuyla yağlı kâğıda koy.",
+        "Somonu 15 dakika pişir.",
+        "Bulguru rendelenmiş domatesle 12 dakika pişir; brokoliyi 5 dakika buharda haşla.",
+        "Brokoliyi tabağın yarısına, somon ve bulguru diğer iki çeyreğe yerleştir."
+      ]
+    },
+    {
+      "id": "zeytinyagli-fasulye",
+      "ad": "Zeytinyağlı Taze Fasulye",
+      "ogun": "aksam",
+      "ozet": "Domatesli zeytinyağlı taze fasulye, bir kâse yoğurt ve tam buğday ekmeği.",
+      "sure": 45,
+      "porsiyon": 4,
+      "kalori": 360,
+      "protein": 14,
+      "karbonhidrat": 40,
+      "yag": 16,
+      "etiketler": ["vejetaryen"],
+      "tabak": [
+        { "ad": "Taze fasulye", "tur": "sebze", "oran": 55 },
+        { "ad": "Yoğurt", "tur": "sut", "oran": 25 },
+        { "ad": "Tam buğday ekmeği", "tur": "karb", "oran": 20 }
+      ],
+      "malzemeler": ["500 g taze fasulye", "2 domates", "1 kuru soğan", "2 yemek kaşığı zeytinyağı", "1 kâse yoğurt", "1 dilim tam buğday ekmeği"],
+      "adimlar": [
+        "Soğanı zeytinyağında pembeleştir, ayıklanmış fasulyeyi ekle.",
+        "Doğranmış domates ve yarım su bardağı su ekleyip kısık ateşte 35 dakika pişir.",
+        "Ilık servis et; yoğurt ve ekmeği yanına koy."
+      ]
+    },
+    {
+      "id": "firin-kofte",
+      "ad": "Fırın Köfte ve Közlenmiş Sebze",
+      "ogun": "aksam",
+      "ozet": "Az yağlı kıymadan fırın köfte, közlenmiş patlıcan, biber ve bir avuç esmer pirinç.",
+      "sure": 40,
+      "porsiyon": 2,
+      "kalori": 540,
+      "protein": 34,
+      "karbonhidrat": 38,
+      "yag": 26,
+      "etiketler": ["glutensiz", "yuksek-protein"],
+      "tabak": [
+        { "ad": "Patlıcan ve biber", "tur": "sebze", "oran": 50 },
+        { "ad": "Köfte", "tur": "protein", "oran": 25 },
+        { "ad": "Esmer pirinç", "tur": "karb", "oran": 25 }
+      ],
+      "malzemeler": ["250 g az yağlı kıyma", "1 kuru soğan", "Kimyon ve karabiber", "1 patlıcan", "2 kapya biber", "80 g esmer pirinç"],
+      "adimlar": [
+        "Kıymayı rendelenmiş soğan ve baharatla yoğur, köfte şekli ver.",
+        "Köfteleri ve dilimlenmiş sebzeleri aynı tepside 200 °C'de 25 dakika pişir.",
+        "Esmer pirinci 25 dakika haşla, tabağa çeyrek olarak yerleştir."
+      ]
+    },
+    {
+      "id": "firin-mucver",
+      "ad": "Fırında Kabak Mücveri ve Cacık",
+      "ogun": "aksam",
+      "ozet": "Kızartma yerine fırında pişen kabak mücveri, naneli cacık ve yeşil salata.",
+      "sure": 35,
+      "porsiyon": 2,
+      "kalori": 380,
+      "protein": 20,
+      "karbonhidrat": 30,
+      "yag": 19,
+      "etiketler": ["vejetaryen"],
+      "tabak": [
+        { "ad": "Yeşil salata", "tur": "sebze", "oran": 45 },
+        { "ad": "Mücver", "tur": "protein", "oran": 30 },
+        { "ad": "Cacık", "tur": "sut", "oran": 25 }
+      ],
+      "malzemeler": ["2 kabak", "2 yumurta", "3 yemek kaşığı tam buğday unu", "50 g beyaz peynir", "Dereotu", "1 kâse yoğurt", "1 salatalık"],
+      "adimlar": [
+        "Kabakları rendele, suyunu iyice sık.",
+        "Yumurta, un, peynir ve dereotuyla karıştır; yağlı kâğıda kaşıkla dök.",
+        "200 °C'de 20 dakika, yüzleri kızarana kadar pişir.",
+        "Cacık ve salatayla servis et."
+      ]
+    },
+    {
+      "id": "yogurt-ceviz",
+      "ad": "Süzme Yoğurt, Ceviz ve Bal",
+      "ogun": "ara",
+      "ozet": "Proteinli bir ara öğün: süzme yoğurt, bir tatlı kaşığı bal ve ceviz.",
+      "sure": 3,
+      "porsiyon": 1,
+      "kalori": 220,
+      "protein": 14,
+      "karbonhidrat": 14,
+      "yag": 12,
+      "etiketler": ["vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Süzme yoğurt", "tur": "sut", "oran": 65 },
+        { "ad": "Ceviz", "tur": "yag", "oran": 25 },
+        { "ad": "Bal", "tur": "meyve", "oran": 10 }
+      ],
+      "malzemeler": ["150 g süzme yoğurt", "3 ceviz içi", "1 tatlı kaşığı bal"],
+      "adimlar": [
+        "Yoğurdu kaseye al, kaşığın arkasıyla dalga ver.",
+        "Cevizi iri kır, balı ince bir çizgi hâlinde gezdir."
+      ]
+    },
+    {
+      "id": "elma-fistik",
+      "ad": "Elma Dilimleri ve Fıstık Ezmesi",
+      "ogun": "ara",
+      "ozet": "Tarçınlı elma dilimleri ve şekersiz fıstık ezmesi.",
+      "sure": 3,
+      "porsiyon": 1,
+      "kalori": 200,
+      "protein": 5,
+      "karbonhidrat": 24,
+      "yag": 10,
+      "etiketler": ["vegan", "vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Elma", "tur": "meyve", "oran": 75 },
+        { "ad": "Fıstık ezmesi", "tur": "yag", "oran": 25 }
+      ],
+      "malzemeler": ["1 orta boy elma", "1 yemek kaşığı şekersiz fıstık ezmesi", "Tarçın"],
+      "adimlar": [
+        "Elmayı ince dilimle, tabağa halka şeklinde diz.",
+        "Ortasına fıstık ezmesini koy, üstüne tarçın serp."
+      ]
+    },
+    {
+      "id": "humus-sebze",
+      "ad": "Humus ve Çubuk Sebzeler",
+      "ogun": "ara",
+      "ozet": "Ev yapımı limonlu humus; havuç, salatalık ve kereviz sapı ile.",
+      "sure": 10,
+      "porsiyon": 3,
+      "kalori": 190,
+      "protein": 7,
+      "karbonhidrat": 20,
+      "yag": 9,
+      "etiketler": ["vegan", "vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Çubuk sebzeler", "tur": "sebze", "oran": 60 },
+        { "ad": "Humus", "tur": "protein", "oran": 40 }
+      ],
+      "malzemeler": ["1 su bardağı haşlanmış nohut", "1 yemek kaşığı tahin", "1 limon", "1 diş sarımsak", "2 havuç", "1 salatalık", "2 kereviz sapı"],
+      "adimlar": [
+        "Nohut, tahin, limon, sarımsak ve biraz suyu pürüzsüz olana kadar çek.",
+        "Sebzeleri parmak kalınlığında çubuklar hâlinde kes.",
+        "Humusu kasenin ortasına, sebzeleri çevresine yerleştir."
+      ]
+    },
+    {
+      "id": "kefir-smoothie",
+      "ad": "Muzlu Kefir Smoothie",
+      "ogun": "ara",
+      "ozet": "Kefir, yarım muz, bir kaşık yulaf ve tarçınla tok tutan bir içecek.",
+      "sure": 5,
+      "porsiyon": 1,
+      "kalori": 210,
+      "protein": 10,
+      "karbonhidrat": 32,
+      "yag": 5,
+      "etiketler": ["vejetaryen"],
+      "tabak": [
+        { "ad": "Kefir", "tur": "sut", "oran": 55 },
+        { "ad": "Muz", "tur": "meyve", "oran": 30 },
+        { "ad": "Yulaf", "tur": "karb", "oran": 15 }
+      ],
+      "malzemeler": ["200 ml kefir", "Yarım muz", "1 yemek kaşığı yulaf", "Tarçın"],
+      "adimlar": [
+        "Tüm malzemeleri blendera koy, 30 saniye çek.",
+        "Bardağa al, üstüne tarçın serp."
+      ]
+    },
+    {
+      "id": "chia-puding",
+      "ad": "Kakaolu Chia Puding",
+      "ogun": "tatli",
+      "ozet": "Bir gece bekleyen kakaolu chia puding, üstünde çilek dilimleri.",
+      "sure": 5,
+      "porsiyon": 1,
+      "kalori": 240,
+      "protein": 9,
+      "karbonhidrat": 24,
+      "yag": 12,
+      "etiketler": ["vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Chia ve süt", "tur": "sut", "oran": 55 },
+        { "ad": "Çilek", "tur": "meyve", "oran": 30 },
+        { "ad": "Chia tohumu", "tur": "yag", "oran": 15 }
+      ],
+      "malzemeler": ["2 yemek kaşığı chia tohumu", "150 ml süt", "1 tatlı kaşığı kakao", "1 tatlı kaşığı bal", "4 çilek"],
+      "adimlar": [
+        "Chia, süt, kakao ve balı kavanozda karıştır.",
+        "Buzdolabında en az 4 saat (tercihen bir gece) beklet.",
+        "Servisten önce dilimlenmiş çilekle süsle."
+      ]
+    },
+    {
+      "id": "firin-elma",
+      "ad": "Tarçınlı Fırın Elma",
+      "ogun": "tatli",
+      "ozet": "Ortası cevizle doldurulmuş, tarçınlı ve şekersiz fırın elma.",
+      "sure": 30,
+      "porsiyon": 2,
+      "kalori": 160,
+      "protein": 2,
+      "karbonhidrat": 28,
+      "yag": 6,
+      "etiketler": ["vegan", "vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Elma", "tur": "meyve", "oran": 80 },
+        { "ad": "Ceviz", "tur": "yag", "oran": 20 }
+      ],
+      "malzemeler": ["2 elma", "4 ceviz içi", "1 çay kaşığı tarçın", "Birkaç damla limon"],
+      "adimlar": [
+        "Elmaların çekirdek yuvasını çıkar, içine kırılmış ceviz ve tarçın doldur.",
+        "Tepsiye dizip dibine bir parmak su koy.",
+        "180 °C'de 25 dakika, elmalar yumuşayana kadar pişir."
+      ]
+    },
+    {
+      "id": "hurma-toplari",
+      "ad": "Hurmalı Cevizli Enerji Topları",
+      "ogun": "tatli",
+      "ozet": "Şeker eklenmeden hurmanın tatlılığıyla yapılan kakaolu toplar.",
+      "sure": 15,
+      "porsiyon": 8,
+      "kalori": 180,
+      "protein": 4,
+      "karbonhidrat": 22,
+      "yag": 9,
+      "etiketler": ["vegan", "vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Hurma", "tur": "meyve", "oran": 60 },
+        { "ad": "Ceviz", "tur": "yag", "oran": 30 },
+        { "ad": "Kakao", "tur": "karb", "oran": 10 }
+      ],
+      "malzemeler": ["10 çekirdeksiz hurma", "1 su bardağı ceviz", "1 yemek kaşığı kakao", "Hindistan cevizi rendesi"],
+      "adimlar": [
+        "Hurma, ceviz ve kakaoyu rondoda macun kıvamına gelene kadar çek.",
+        "Ceviz büyüklüğünde toplar yap, hindistan cevizine bula.",
+        "Buzdolabında 30 dakika dinlendir."
+      ]
+    },
+    {
+      "id": "cilekli-dondurma",
+      "ad": "Çilekli Yoğurt Dondurması",
+      "ogun": "tatli",
+      "ozet": "Dondurulmuş çilek ve süzme yoğurttan beş dakikada dondurma.",
+      "sure": 5,
+      "porsiyon": 2,
+      "kalori": 150,
+      "protein": 9,
+      "karbonhidrat": 20,
+      "yag": 3,
+      "etiketler": ["vejetaryen", "glutensiz"],
+      "tabak": [
+        { "ad": "Çilek", "tur": "meyve", "oran": 55 },
+        { "ad": "Süzme yoğurt", "tur": "sut", "oran": 45 }
+      ],
+      "malzemeler": ["1 su bardağı dondurulmuş çilek", "150 g süzme yoğurt", "1 tatlı kaşığı bal"],
+      "adimlar": [
+        "Tüm malzemeleri rondoda pürüzsüz olana kadar çek.",
+        "Hemen servis et ya da 20 dakika dondurucuda sertleştir."
+      ]
+    }
+  ]
+}

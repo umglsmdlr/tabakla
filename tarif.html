@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tarifin tabak düzeni, besin değerleri, malzemeleri ve hazırlanışı.">
+  <title>Tarif — Tabakla</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/logo.svg" alt="Üç bölümlü tabak logosu" width="34" height="34">
+        Tabakla
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+        <ul class="nav-list">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="tarifler.html" aria-current="page">Tarifler</a></li>
+          <li><a href="planim.html">Planım</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Karanlık modu aç veya kapat" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Menüyü aç">
+          <span class="bars" aria-hidden="true"><span class="bar"></span><span class="bar"></span><span class="bar"></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+    <main id="icerik">
+    <div class="container page-head">
+      <nav class="breadcrumb" aria-label="Sayfa yolu">
+        <a href="tarifler.html">← Tüm tarifler</a>
+      </nav>
+
+      <div class="status" id="tarif-durum" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <p>Tarif yükleniyor…</p>
+      </div>
+
+      <article class="recipe-layout" id="tarif" hidden>
+        <section class="recipe-visual" aria-label="Tabak düzeni">
+          <div class="plate plate--large" id="tarif-tabak"></div>
+          <ul class="legend" id="tarif-lejant"></ul>
+        </section>
+
+        <div>
+          <span class="eyebrow" id="tarif-ogun">Öğün</span>
+          <h1 id="tarif-baslik">Tarif</h1>
+          <p class="lead" id="tarif-ozet"></p>
+          <ul class="tag-list" id="tarif-etiketler" aria-label="Etiketler"></ul>
+
+          <div class="recipe-actions">
+            <button class="btn" type="button" id="plana-ekle">Planıma ekle</button>
+            <button class="btn btn--ghost" type="button" id="favori-btn" aria-pressed="false">♡ Favorilere ekle</button>
+          </div>
+
+          <section aria-labelledby="besin-baslik">
+            <h2 id="besin-baslik" class="visually-hidden">Besin değerleri</h2>
+            <dl class="macro-grid" id="tarif-besin"></dl>
+          </section>
+
+          <section aria-labelledby="malzeme-baslik">
+            <h2 id="malzeme-baslik">Malzemeler</h2>
+            <p class="hint" id="tarif-porsiyon"></p>
+            <ul class="ingredient-list" id="tarif-malzemeler"></ul>
+          </section>
+
+          <section aria-labelledby="hazirlik-baslik">
+            <h2 id="hazirlik-baslik">Hazırlanışı</h2>
+            <ol class="step-list" id="tarif-adimlar"></ol>
+          </section>
+        </div>
+      </article>
+    </div>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="js-year">2026</span> Tabakla · Tarifler genel bilgilendirme amaçlıdır, tıbbi tavsiye yerine geçmez.</p>
+      <ul class="footer-links">
+        <li><a href="tarifler.html">Tarifler</a></li>
+        <li><a href="planim.html">Planım</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/recipe.js" defer></script>
+</body>
+</html>
