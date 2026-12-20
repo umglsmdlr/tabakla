@@ -1,5 +1,8 @@
 // Sayfa çizilmeden önce kayıtlı temayı uygular; böylece açılışta beyaz bir parlama olmaz.
 (function applySavedTheme() {
+  // JavaScript çalışıyor: kaydırınca beliren bölümler başta gizlenebilir
+  document.documentElement.classList.add("js");
+
   const THEME_KEY = "tabakla-tema";
   let savedTheme = null;
 

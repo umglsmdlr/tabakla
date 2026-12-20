@@ -526,6 +526,122 @@ a:hover {
   color: var(--accent);
 }
 
+/* "dengeyle" kelimesinin arkasından soldan sağa açılan, zemin tonlarında şerit */
+.ribbon {
+  position: relative;
+  display: inline-block;
+  padding-inline: 0.08em;
+  isolation: isolate;
+}
+
+.ribbon::before,
+.ribbon::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 0.3em 0.15em 0.35em 0.2em;
+  transform-origin: left center;
+}
+
+/* Ana şerit */
+.ribbon::before {
+  left: -0.14em;
+  right: -0.18em;
+  bottom: 0.06em;
+  height: 0.5em;
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--accent) 26%, var(--paper)),
+    color-mix(in srgb, var(--food-karb) 30%, var(--paper)));
+  transform: rotate(-1.5deg);
+  animation: ribbon-in 0.9s var(--ease) 0.55s backwards,
+    ribbon-wave 6s ease-in-out 1.6s infinite;
+}
+
+/* Arkadaki ikinci, daha ince şerit: hafif kayık durur */
+.ribbon::after {
+  left: 0.2em;
+  right: -0.32em;
+  bottom: -0.04em;
+  height: 0.16em;
+  background: color-mix(in srgb, var(--food-sebze) 40%, var(--paper));
+  transform: rotate(1deg);
+  animation: ribbon-in 0.8s var(--ease) 0.85s backwards;
+}
+
+@keyframes ribbon-in {
+  from {
+    transform: scaleX(0) rotate(-1.5deg);
+  }
+}
+
+@keyframes ribbon-wave {
+  0%,
+  100% {
+    transform: rotate(-1.5deg) skewX(0deg);
+  }
+
+  50% {
+    transform: rotate(-0.5deg) skewX(-6deg) translateX(0.04em);
+  }
+}
+
+/* Düğmelerdeki canlı oklar */
+.btn-arrow {
+  display: inline-block;
+  font-weight: 400;
+  transition: transform 0.3s var(--ease);
+}
+
+.btn-arrow--right {
+  animation: nudge-right 2.4s ease-in-out 2s infinite;
+}
+
+.btn-arrow--down {
+  animation: nudge-down 2.4s ease-in-out 2.4s infinite;
+}
+
+.btn:hover .btn-arrow--right {
+  animation: none;
+  transform: translateX(5px);
+}
+
+.btn:hover .btn-arrow--down {
+  animation: none;
+  transform: translateY(4px);
+}
+
+@keyframes nudge-right {
+  0%,
+  60%,
+  100% {
+    transform: translateX(0);
+  }
+
+  20% {
+    transform: translateX(5px);
+  }
+
+  40% {
+    transform: translateX(1px);
+  }
+}
+
+@keyframes nudge-down {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+
+  20% {
+    transform: translateY(4px);
+  }
+
+  40% {
+    transform: translateY(1px);
+  }
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -536,8 +652,148 @@ a:hover {
 .hero-figure {
   margin: 0;
   position: relative;
+  isolation: isolate;
   justify-self: center;
   width: min(100%, 460px);
+}
+
+/* Tabağın arkasında yavaşça dönen kesik çizgili halka */
+.hero-ring {
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 46%;
+  width: 118%;
+  aspect-ratio: 1;
+  border: 2px dashed color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 50%;
+  translate: -50% -50%;
+  animation: ring-in 1.2s var(--ease) 0.3s backwards, spin 60s linear infinite;
+}
+
+@keyframes ring-in {
+  from {
+    opacity: 0;
+    scale: 0.85;
+  }
+}
+
+/* Yazıdan tabağa uzanan, kendini çizen el yapımı ok */
+.hero-arrow {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  left: -96px;
+  top: -34px;
+  width: 112px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: arrow-bob 3.5s ease-in-out 2.4s infinite;
+}
+
+.hero-arrow-line {
+  stroke-dasharray: 130;
+  stroke-dashoffset: 130;
+  animation: draw 1s var(--ease) 1s forwards;
+}
+
+.hero-arrow-head {
+  stroke-dasharray: 32;
+  stroke-dashoffset: 32;
+  animation: draw 0.4s var(--ease) 1.9s forwards;
+}
+
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes arrow-bob {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(4px, 5px) rotate(3deg);
+  }
+}
+
+/* Tabağın çevresinde süzülen küçük süsler */
+.hero-spark {
+  position: absolute;
+  z-index: 2;
+  animation: spark-in 0.6s var(--ease) backwards, float 5s ease-in-out infinite;
+}
+
+.hero-spark--star {
+  right: -14px;
+  top: -18px;
+  width: 34px;
+  fill: var(--food-karb);
+  animation-delay: 1.2s, 1.8s;
+}
+
+.hero-spark--leaf {
+  left: -16px;
+  bottom: 18%;
+  width: 36px;
+  fill: color-mix(in srgb, var(--food-sebze) 85%, transparent);
+  animation-delay: 1.4s, 2.4s;
+  animation-duration: 0.6s, 6s;
+}
+
+.hero-spark--leaf .leaf-vein {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.hero-spark--dot {
+  right: 8%;
+  bottom: -12px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.75;
+  animation-delay: 1.6s, 2s;
+  animation-duration: 0.6s, 4.2s;
+}
+
+.hero-spark--dot2 {
+  right: auto;
+  left: 30%;
+  top: -10px;
+  bottom: auto;
+  width: 9px;
+  height: 9px;
+  background: var(--food-protein);
+  animation-delay: 1.8s, 2.8s;
+  animation-duration: 0.6s, 5.4s;
+}
+
+@keyframes spark-in {
+  from {
+    opacity: 0;
+    scale: 0.2;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-9px) rotate(8deg);
+  }
 }
 
 /* Ana sayfa tabak fotoğrafı: üstünde tabağın bölümlerini gösteren etiketler */
@@ -564,7 +820,18 @@ a:hover {
   font-weight: 600;
   box-shadow: 0 8px 20px -10px rgba(60, 30, 35, 0.5);
   backdrop-filter: blur(4px);
-  animation: tag-in 0.6s var(--ease) both;
+  animation: tag-in 0.6s var(--ease) both, tag-float 4.5s ease-in-out infinite;
+}
+
+@keyframes tag-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
 }
 
 .hero-tag::before {
@@ -581,21 +848,21 @@ a:hover {
   --tag-color: var(--food-sebze);
   left: 6%;
   bottom: 14%;
-  animation-delay: 0.5s;
+  animation-delay: 0.5s, 1.4s;
 }
 
 .hero-tag--protein {
   --tag-color: var(--food-protein);
   left: 14%;
   top: 14%;
-  animation-delay: 0.65s;
+  animation-delay: 0.65s, 2.3s;
 }
 
 .hero-tag--tahil {
   --tag-color: var(--food-karb);
   right: 5%;
   top: 30%;
-  animation-delay: 0.8s;
+  animation-delay: 0.8s, 1.8s;
 }
 
 .hero-figure figcaption {
@@ -609,6 +876,63 @@ a:hover {
   from {
     opacity: 0;
     transform: translateY(18px);
+  }
+}
+
+/* Hero yazıları sırayla aşağıdan belirir */
+.hero-copy > * {
+  animation: hero-in 0.8s var(--ease) backwards;
+}
+
+.hero-copy > :nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.hero-copy > :nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.hero-copy > :nth-child(3) {
+  animation-delay: 0.27s;
+}
+
+.hero-copy > :nth-child(4) {
+  animation-delay: 0.39s;
+}
+
+.hero-copy > :nth-child(5) {
+  animation-delay: 0.5s;
+}
+
+/* Fotoğrafın üstüne gelince çok hafif yakınlaşma */
+.hero-photo {
+  overflow: hidden;
+}
+
+.hero-photo img {
+  transition: transform 1.2s var(--ease);
+}
+
+.hero-photo:hover img {
+  transform: scale(1.03);
+}
+
+/* Kaydırınca beliren bölümler: yalnızca JavaScript çalışıyorsa başta gizlenir.
+   Animasyon bittikten sonra öğenin kendi hover geçişleri bozulmaz (backwards). */
+.js .reveal {
+  opacity: 0;
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  animation: reveal-up 0.85s var(--ease) backwards;
+  animation-delay: calc(var(--i, 0) * 110ms);
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
   }
 }
 
@@ -825,8 +1149,25 @@ a:hover {
   transition: transform 0.6s var(--ease);
 }
 
+/* Üstüne gelince tabak hafifçe döner ve yerine oturur; işaretler dönüş bitince belirir,
+   böylece besinlerin üstünde doğru yerde dururlar */
 .recipe-card:hover .card-visual .plate-photo {
   transform: scale(1.04);
+  animation: plate-twirl 0.9s var(--ease);
+}
+
+@keyframes plate-twirl {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+
+  45% {
+    transform: scale(1.07) rotate(9deg);
+  }
+
+  100% {
+    transform: scale(1.04) rotate(0deg);
+  }
 }
 
 /* Kartta işaretler yalnızca kartın üzerine gelince görünür */
@@ -837,6 +1178,10 @@ a:hover {
 .recipe-card:hover .card-visual .plate-spot,
 .card-visual .plate-spot:focus-visible {
   opacity: 1;
+}
+
+.recipe-card:hover .card-visual .plate-spot {
+  transition-delay: 0.45s;
 }
 
 .card-body {
@@ -1058,6 +1403,176 @@ a:hover {
 /* ---------- 7. Tarifler sayfası ---------- */
 .page-head {
   padding-block: clamp(2.5rem, 6vw, 4rem) 1.5rem;
+}
+
+/* ---- Tabaklar sayfası: hareketli başlık alanı ---- */
+.page-head--fun .container {
+  position: relative;
+}
+
+.page-head--fun h1,
+.page-head--fun .eyebrow,
+.page-head--fun .lead {
+  animation: hero-in 0.8s var(--ease) backwards;
+}
+
+.page-head--fun h1 {
+  animation-delay: 0.1s;
+}
+
+.page-head--fun .lead {
+  animation-delay: 0.22s;
+}
+
+/* Başlık çevresinde süzülen süsler (dar ekranda gizli) */
+.deco,
+.deco-arrow {
+  display: none;
+  position: absolute;
+}
+
+.deco {
+  animation: spark-in 0.6s var(--ease) backwards, float 5s ease-in-out infinite;
+}
+
+.deco--star {
+  right: 22%;
+  top: 8%;
+  width: 34px;
+  fill: var(--food-karb);
+  animation-delay: 0.6s, 1.2s;
+}
+
+.deco--leaf {
+  right: 9%;
+  top: 46%;
+  width: 40px;
+  fill: color-mix(in srgb, var(--food-sebze) 85%, transparent);
+  animation-delay: 0.8s, 1.8s;
+  animation-duration: 0.6s, 6.5s;
+}
+
+.deco--leaf .leaf-vein {
+  fill: none;
+  stroke: var(--paper);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.deco--dot {
+  right: 30%;
+  bottom: 18%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.7;
+  animation-delay: 1s, 1.4s;
+  animation-duration: 0.6s, 4.2s;
+}
+
+/* Filtrelere doğru inen, ilmek atan el çizimi ok */
+.deco-arrow {
+  right: 14%;
+  bottom: -46px;
+  width: 78px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: arrow-bob 3.5s ease-in-out 2.2s infinite;
+}
+
+.deco-arrow-line {
+  stroke-dasharray: 190;
+  stroke-dashoffset: 190;
+  animation: draw 1.1s var(--ease) 0.7s forwards;
+}
+
+.deco-arrow-head {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: draw 0.4s var(--ease) 1.7s forwards;
+}
+
+/* Ekranda akan şerit: öğünler ve tabak oranları */
+.marquee {
+  overflow: hidden;
+  padding-block: 1.2rem 2.2rem;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  rotate: -1.2deg;
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--accent) 16%, var(--paper)),
+    color-mix(in srgb, var(--food-karb) 20%, var(--paper)),
+    color-mix(in srgb, var(--food-sebze) 18%, var(--paper)),
+    color-mix(in srgb, var(--accent) 16%, var(--paper)));
+  border-block: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+  animation: marquee 38s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-group {
+  display: flex;
+  flex: none;
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.marquee-item .icon {
+  color: var(--accent);
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.marquee-item::after {
+  content: "✦";
+  margin-left: 1.6rem;
+  font-size: 0.7em;
+  color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Kart: üstüne gelince tabak hafifçe döner, fotoğrafın üstünden parıltı geçer */
+.card-visual {
+  position: relative;
+}
+
+.card-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.45) 50%, transparent 65%);
+  transform: translateX(-120%);
+}
+
+.recipe-card:hover .card-visual::after {
+  transform: translateX(120%);
+  transition: transform 0.9s var(--ease);
 }
 
 .filters {
@@ -2291,6 +2806,15 @@ input[type="checkbox"] {
 
   .hero-grid {
     grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .hero-arrow {
+    display: block;
+  }
+
+  .deco,
+  .deco-arrow {
+    display: block;
   }
 
   .filters {

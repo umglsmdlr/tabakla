@@ -80,12 +80,30 @@
     app.showToast(added ? "Favorilere eklendi" : "Favorilerden çıkarıldı");
   });
 
+  // Sayıyı 0'dan hedefe doğru yavaşlayarak sayar (hareket azaltma tercihinde doğrudan yazar)
+  function countUp(element, target) {
+    const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion) {
+      element.textContent = String(target);
+      return;
+    }
+    const duration = 1200;
+    const start = performance.now();
+    function step(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      element.textContent = String(Math.round(target * eased));
+      if (progress < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+
   function updateStats(data) {
     const total = data.tarifler.length;
     const average = Math.round(data.tarifler.reduce((sum, recipe) => sum + recipe.kalori, 0) / total);
-    document.querySelector('[data-stat="tarif"]').textContent = String(total);
-    document.querySelector('[data-stat="ogun"]').textContent = String(data.ogunler.length);
-    document.querySelector('[data-stat="ortalama"]').textContent = String(average);
+    countUp(document.querySelector('[data-stat="tarif"]'), total);
+    countUp(document.querySelector('[data-stat="ogun"]'), data.ogunler.length);
+    countUp(document.querySelector('[data-stat="ortalama"]'), average);
   }
 
   async function init() {

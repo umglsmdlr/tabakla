@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261221">
-  <script src="js/theme.js?v=20261221"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612214">
+  <script src="js/theme.js?v=202612214"></script>
 </head>
 <body>
   <a class="skip-link" href="#icerik">İçeriğe geç</a>
@@ -44,13 +44,13 @@
   <main id="icerik">
     <section class="hero" aria-labelledby="hero-baslik">
       <div class="container hero-grid">
-        <div>
+        <div class="hero-copy">
           <span class="eyebrow">Diyet tabağı fikirleri</span>
-          <h1 id="hero-baslik">Tabağını <em>dengeyle</em> kur.</h1>
+          <h1 id="hero-baslik">Tabağını <em class="ribbon">dengeyle</em> kur.</h1>
           <p class="lead">Diyette en zor soru “bugün ne yesem?”. Tabakla her öğün için birkaç basit parçadan kurulan, on beş dakikada hazırlanan tabaklar gösterir: tabağa bak, üzerine gelip içinde ne olduğunu gör, aynısını kendi mutfağında yap.</p>
           <div class="hero-actions">
-            <a class="btn" href="tarifler.html">Tabaklara göz at</a>
-            <a class="btn btn--ghost" href="#profil">Bana göre hesapla</a>
+            <a class="btn" href="tarifler.html">Tabaklara göz at <span class="btn-arrow btn-arrow--right" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="#profil">Bana göre hesapla <span class="btn-arrow btn-arrow--down" aria-hidden="true">↓</span></a>
           </div>
           <ul class="stats">
             <li><strong data-stat="tarif">20</strong><span>tabak fikri</span></li>
@@ -59,6 +59,20 @@
           </ul>
         </div>
         <figure class="hero-figure">
+          <span class="hero-ring" aria-hidden="true"></span>
+          <svg class="hero-arrow" viewBox="0 0 120 90" aria-hidden="true" focusable="false">
+            <path class="hero-arrow-line" d="M6 14c22-10 52-8 70 10 12 12 16 28 14 44"/>
+            <path class="hero-arrow-head" d="M80 60l10 12 10-13"/>
+          </svg>
+          <svg class="hero-spark hero-spark--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 2c.6 5 2.9 7.4 8 8-5.1.6-7.4 3-8 8-.6-5-2.9-7.4-8-8 5.1-.6 7.4-3 8-8z"/>
+          </svg>
+          <svg class="hero-spark hero-spark--leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M4 20C4 11 10 4 20 4c0 10-7 16-16 16z"/>
+            <path class="leaf-vein" d="M4 20C8 15 12 11 16 8"/>
+          </svg>
+          <span class="hero-spark hero-spark--dot" aria-hidden="true"></span>
+          <span class="hero-spark hero-spark--dot hero-spark--dot2" aria-hidden="true"></span>
           <div class="hero-photo">
             <img src="img/tabaklar/levrek.jpg" srcset="img/tabaklar/levrek-480.jpg 480w, img/tabaklar/levrek.jpg 900w" sizes="(max-width: 760px) 90vw, 460px" alt="Yukarıdan görülen dengeli bir diyet tabağı: yarısı roka salatası ve ızgara kabak, çeyreği ızgara levrek, çeyreği bulgur pilavı" width="900" height="900">
             <span class="hero-tag hero-tag--sebze">½ sebze</span>
@@ -72,14 +86,14 @@
 
     <section class="section profile-section" id="profil" aria-labelledby="profil-baslik">
       <div class="container profile-grid">
-        <div class="profile-intro">
+        <div class="profile-intro reveal">
           <span class="eyebrow">Sana göre tabak</span>
           <h2 id="profil-baslik">Önce seni tanıyalım.</h2>
           <p class="lead">Boyunu, kilonu ve ne kadar hareket ettiğini yaz. Günlük enerji ihtiyacını ve protein, karbonhidrat, yağ, lif hedeflerini hesaplayalım; tabakların porsiyonlarını da her öğün için sana göre ayarlayalım.</p>
           <p class="hint">Bilgilerin yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez. Sonuçlar genel bir yol göstericidir; hamilelik, emzirme ya da bir sağlık sorunu varsa diyetisyenine danış.</p>
         </div>
 
-        <form class="form-card profile-form" id="profil-formu" novalidate>
+        <form class="form-card profile-form reveal" style="--i: 1" id="profil-formu" novalidate>
           <div class="form-grid profile-fields">
             <fieldset class="field field--wide choice-group" aria-describedby="cinsiyet-hata">
               <legend>Cinsiyet</legend>
@@ -179,7 +193,7 @@
 
     <section class="section" aria-labelledby="ogun-baslik">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
             <span class="eyebrow">Öğüne göre</span>
             <h2 id="ogun-baslik">Bugün ne tabaklasak?</h2>
@@ -187,7 +201,7 @@
           <a class="see-all" href="tarifler.html" data-icon="tumu">Tüm tabakları gör <span aria-hidden="true">→</span></a>
         </div>
 
-        <div class="meal-tabs" role="tablist" aria-label="Öğünler">
+        <div class="meal-tabs reveal" style="--i: 1" role="tablist" aria-label="Öğünler">
           <span class="tab-light" aria-hidden="true"></span>
           <button class="meal-tab" type="button" role="tab" id="tab-kahvalti" data-ogun="kahvalti" aria-selected="true" aria-controls="ogun-paneli">Kahvaltı</button>
           <button class="meal-tab" type="button" role="tab" id="tab-ogle" data-ogun="ogle" aria-selected="false" aria-controls="ogun-paneli" tabindex="-1">Öğle</button>
@@ -208,21 +222,23 @@
 
     <section class="section" aria-labelledby="model-baslik">
       <div class="container">
-        <span class="eyebrow">Tabak modeli</span>
-        <h2 id="model-baslik">Ölçü kabı yok, tabak var.</h2>
-        <p class="lead">Kalori saymak yerine tabağı üç bölgeye ayır. Her tabağın sayfasındaki tabak düzeni bu oranları gösterir.</p>
+        <div class="reveal">
+          <span class="eyebrow">Tabak modeli</span>
+          <h2 id="model-baslik">Ölçü kabı yok, tabak var.</h2>
+        </div>
+        <p class="lead reveal" style="--i: 1">Kalori saymak yerine tabağı üç bölgeye ayır. Her tabağın sayfasındaki tabak düzeni bu oranları gösterir.</p>
         <div class="model-grid">
-          <article class="model-card model-card--sebze">
+          <article class="model-card model-card--sebze reveal" style="--i: 1">
             <p class="fraction">½</p>
             <h3>Sebze</h3>
             <p>Tabağın yarısı yeşillik ve renkli sebzeler. Lif ve hacim verir, tok tutar.</p>
           </article>
-          <article class="model-card model-card--protein">
+          <article class="model-card model-card--protein reveal" style="--i: 2">
             <p class="fraction">¼</p>
             <h3>Protein</h3>
             <p>Yumurta, balık, tavuk, baklagil ya da yoğurt. Kas için ve uzun süre doygunluk için.</p>
           </article>
-          <article class="model-card model-card--karb">
+          <article class="model-card model-card--karb reveal" style="--i: 3">
             <p class="fraction">¼</p>
             <h3>Tam tahıl</h3>
             <p>Bulgur, kinoa, çavdar ekmeği veya esmer pirinç. Enerjiyi yavaş ve dengeli verir.</p>
@@ -233,7 +249,7 @@
 
     <section class="section" aria-labelledby="cta-baslik">
       <div class="container">
-        <div class="cta-band">
+        <div class="cta-band reveal">
           <div>
             <span class="eyebrow">Planım</span>
             <h2 id="cta-baslik">Dört tabakla bir gün kur.</h2>
@@ -258,12 +274,12 @@
     </div>
   </footer>
 
-  <script src="js/icons.js?v=20261221" defer></script>
-  <script src="js/data.js?v=20261221" defer></script>
-  <script src="js/nutrition.js?v=20261221" defer></script>
-  <script src="js/plate-photo.js?v=20261221" defer></script>
-  <script src="js/main.js?v=20261221" defer></script>
-  <script src="js/home.js?v=20261221" defer></script>
-  <script src="js/profile.js?v=20261221" defer></script>
+  <script src="js/icons.js?v=202612214" defer></script>
+  <script src="js/data.js?v=202612214" defer></script>
+  <script src="js/nutrition.js?v=202612214" defer></script>
+  <script src="js/plate-photo.js?v=202612214" defer></script>
+  <script src="js/main.js?v=202612214" defer></script>
+  <script src="js/home.js?v=202612214" defer></script>
+  <script src="js/profile.js?v=202612214" defer></script>
 </body>
 </html>

@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261221">
-  <script src="js/theme.js?v=20261221"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612214">
+  <script src="js/theme.js?v=202612214"></script>
 </head>
 <body>
   <a class="skip-link" href="#icerik">İçeriğe geç</a>
@@ -42,13 +42,50 @@
   </header>
 
     <main id="icerik">
-    <section class="page-head" aria-labelledby="sayfa-baslik">
+    <section class="page-head page-head--fun" aria-labelledby="sayfa-baslik">
       <div class="container">
         <span class="eyebrow">Tabak arşivi</span>
-        <h1 id="sayfa-baslik">Tabaklar</h1>
+        <h1 id="sayfa-baslik"><span class="ribbon">Tabaklar</span></h1>
         <p class="lead">Öğüne, beslenme tarzına ve kaloriye göre süz. Kalbe dokunarak beğendiğin tabakları favorilerine ekle.</p>
+        <svg class="deco deco--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M12 2c.6 5 2.9 7.4 8 8-5.1.6-7.4 3-8 8-.6-5-2.9-7.4-8-8 5.1-.6 7.4-3 8-8z"/>
+        </svg>
+        <svg class="deco deco--leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4 20C4 11 10 4 20 4c0 10-7 16-16 16z"/>
+          <path class="leaf-vein" d="M4 20C8 15 12 11 16 8"/>
+        </svg>
+        <span class="deco deco--dot" aria-hidden="true"></span>
+        <svg class="deco-arrow" viewBox="0 0 90 110" aria-hidden="true" focusable="false">
+          <path class="deco-arrow-line" d="M70 6C30 10 12 34 22 58c8 18 30 22 34 6 3-12-16-14-20 2-4 15 2 30 10 40"/>
+          <path class="deco-arrow-head" d="M34 96l12 10 6-15"/>
+        </svg>
       </div>
     </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+            <span class="marquee-item" data-icon="kahvalti">Kahvaltı</span>
+            <span class="marquee-item" data-icon="ogle">Öğle</span>
+            <span class="marquee-item" data-icon="aksam">Akşam</span>
+            <span class="marquee-item" data-icon="ara">Ara öğün</span>
+            <span class="marquee-item" data-icon="tatli">Tatlı</span>
+            <span class="marquee-item" data-icon="vegan">½ sebze</span>
+            <span class="marquee-item" data-icon="protein">¼ protein</span>
+            <span class="marquee-item" data-icon="glutensiz">¼ tam tahıl</span>
+        </div>
+        <div class="marquee-group">
+            <span class="marquee-item" data-icon="kahvalti">Kahvaltı</span>
+            <span class="marquee-item" data-icon="ogle">Öğle</span>
+            <span class="marquee-item" data-icon="aksam">Akşam</span>
+            <span class="marquee-item" data-icon="ara">Ara öğün</span>
+            <span class="marquee-item" data-icon="tatli">Tatlı</span>
+            <span class="marquee-item" data-icon="vegan">½ sebze</span>
+            <span class="marquee-item" data-icon="protein">¼ protein</span>
+            <span class="marquee-item" data-icon="glutensiz">¼ tam tahıl</span>
+        </div>
+      </div>
+    </div>
 
     <section class="container" aria-label="Tabak listesi">
       <form class="filters" id="filtre-formu" role="search" aria-label="Tabak filtreleri">
@@ -120,11 +157,11 @@
     </div>
   </footer>
 
-  <script src="js/icons.js?v=20261221" defer></script>
-  <script src="js/data.js?v=20261221" defer></script>
-  <script src="js/nutrition.js?v=20261221" defer></script>
-  <script src="js/plate-photo.js?v=20261221" defer></script>
-  <script src="js/main.js?v=20261221" defer></script>
-  <script src="js/recipes.js?v=20261221" defer></script>
+  <script src="js/icons.js?v=202612214" defer></script>
+  <script src="js/data.js?v=202612214" defer></script>
+  <script src="js/nutrition.js?v=202612214" defer></script>
+  <script src="js/plate-photo.js?v=202612214" defer></script>
+  <script src="js/main.js?v=202612214" defer></script>
+  <script src="js/recipes.js?v=202612214" defer></script>
 </body>
 </html>
