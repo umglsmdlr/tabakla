@@ -155,9 +155,13 @@
     document.getElementById("analiz-toplam").replaceChildren(totalRow);
   }
 
-  // Porsiyona bağlı her şeyi (tabak çizimi, gramajlar, besin değerleri, analiz) çizer
+  // Porsiyona bağlı her şeyi (tabak görseli, gramajlar, besin değerleri, analiz) çizer
   function renderPortion(recipe, portion) {
-    const stage = app.createPlateArt(portion.components, { label: recipe.ad, className: "plate-stage--large" });
+    const stage = app.createPlatePhoto(portion.components, {
+      label: recipe.ad,
+      photo: recipe.foto,
+      className: "plate-stage--large"
+    });
     document.getElementById("tarif-tabak").replaceChildren(stage);
     plateStage = stage;
 
@@ -201,17 +205,17 @@
   let plateStage = null;
   const LINKED_LISTS = ["tarif-lejant", "tarif-malzemeler", "analiz-tablo"];
 
-  function markLinked(foodId) {
+  function markLinked(foodIds) {
     LINKED_LISTS.forEach((id) => {
       document.getElementById(id).querySelectorAll("[data-food]").forEach((element) => {
-        element.classList.toggle("is-linked", element.dataset.food === foodId);
+        element.classList.toggle("is-linked", foodIds.includes(element.dataset.food));
       });
     });
   }
 
   // Tabakta bir besinin üzerine gelince listelerdeki karşılığı da vurgulanır
   document.getElementById("tarif-tabak").addEventListener("tabakla:besin", (event) => {
-    markLinked(event.detail.food);
+    markLinked(event.detail.foods);
   });
 
   LINKED_LISTS.forEach((id) => {

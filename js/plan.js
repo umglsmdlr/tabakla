@@ -100,8 +100,9 @@
 
     // Boş bölmede de aynı tabak görünür, yalnızca içi boştur
     const components = recipe ? app.personalize(recipe, targets).components : [];
-    const newPlate = app.createPlateArt(components, {
+    const newPlate = app.createPlatePhoto(components, {
       label: recipe ? recipe.ad : "Boş tabak",
+      photo: recipe ? recipe.foto : null,
       className: "plate-stage--small",
       interactive: Boolean(recipe)
     });

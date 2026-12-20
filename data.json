@@ -566,6 +566,304 @@
       "birimler": {
         "tk": 7
       }
+    },
+    "mantar": {
+      "ad": "Mantar",
+      "tur": "sebze",
+      "kalori": 22,
+      "protein": 3.1,
+      "karbonhidrat": 3.3,
+      "yag": 0.3,
+      "lif": 1.0,
+      "birimler": {}
+    },
+    "sivri-biber": {
+      "ad": "Sivri biber",
+      "tur": "sebze",
+      "kalori": 20,
+      "protein": 0.9,
+      "karbonhidrat": 4.6,
+      "yag": 0.2,
+      "lif": 1.7,
+      "birimler": {}
+    },
+    "sogan": {
+      "ad": "Soğan",
+      "tur": "sebze",
+      "kalori": 40,
+      "protein": 1.1,
+      "karbonhidrat": 9.3,
+      "yag": 0.1,
+      "lif": 1.7,
+      "birimler": {}
+    },
+    "roka": {
+      "ad": "Roka",
+      "tur": "sebze",
+      "kalori": 25,
+      "protein": 2.6,
+      "karbonhidrat": 3.7,
+      "yag": 0.7,
+      "lif": 1.6,
+      "birimler": {}
+    },
+    "kuskonmaz": {
+      "ad": "Kuşkonmaz",
+      "tur": "sebze",
+      "kalori": 20,
+      "protein": 2.2,
+      "karbonhidrat": 3.9,
+      "yag": 0.1,
+      "lif": 2.1,
+      "birimler": {}
+    },
+    "yesil-zeytin": {
+      "ad": "Yeşil zeytin",
+      "tur": "yag",
+      "kalori": 145,
+      "protein": 1.0,
+      "karbonhidrat": 3.8,
+      "yag": 15.3,
+      "lif": 3.3,
+      "birimler": {
+        "adet": 4
+      }
+    },
+    "siyah-zeytin": {
+      "ad": "Siyah zeytin",
+      "tur": "yag",
+      "kalori": 115,
+      "protein": 0.8,
+      "karbonhidrat": 6.3,
+      "yag": 10.7,
+      "lif": 3.2,
+      "birimler": {
+        "adet": 4
+      }
+    },
+    "lor": {
+      "ad": "Lor peyniri",
+      "tur": "sut",
+      "kalori": 98,
+      "protein": 11.1,
+      "karbonhidrat": 3.4,
+      "yag": 4.3,
+      "lif": 0,
+      "birimler": {}
+    },
+    "yulaf": {
+      "ad": "Yulaf ezmesi",
+      "tur": "karb",
+      "kalori": 379,
+      "protein": 13.2,
+      "karbonhidrat": 67.7,
+      "yag": 6.5,
+      "lif": 10.1,
+      "birimler": {}
+    },
+    "ton-baligi": {
+      "ad": "Ton balığı (suda, süzülmüş)",
+      "tur": "protein",
+      "kalori": 116,
+      "protein": 25.5,
+      "karbonhidrat": 0,
+      "yag": 0.8,
+      "lif": 0,
+      "birimler": {}
+    },
+    "lavas": {
+      "ad": "Tam buğday lavaş",
+      "tur": "karb",
+      "kalori": 290,
+      "protein": 9.5,
+      "karbonhidrat": 52.0,
+      "yag": 4.5,
+      "lif": 6.5,
+      "birimler": {
+        "adet": 60
+      }
+    },
+    "esmer-pirinc": {
+      "ad": "Esmer pirinç (pişmiş)",
+      "tur": "karb",
+      "kalori": 123,
+      "protein": 2.7,
+      "karbonhidrat": 25.6,
+      "yag": 1.0,
+      "lif": 1.6,
+      "birimler": {}
+    },
+    "susam": {
+      "ad": "Susam",
+      "tur": "yag",
+      "kalori": 573,
+      "protein": 17.7,
+      "karbonhidrat": 23.5,
+      "yag": 49.7,
+      "lif": 11.8,
+      "birimler": {
+        "tk": 4
+      }
+    },
+    "kiyma": {
+      "ad": "Yağsız dana kıyma (pişmiş)",
+      "tur": "protein",
+      "kalori": 217,
+      "protein": 26.1,
+      "karbonhidrat": 0,
+      "yag": 11.7,
+      "lif": 0,
+      "birimler": {}
+    },
+    "firin-patates": {
+      "ad": "Fırın patates (kabuklu)",
+      "tur": "karb",
+      "kalori": 93,
+      "protein": 2.5,
+      "karbonhidrat": 21.2,
+      "yag": 0.1,
+      "lif": 2.2,
+      "birimler": {}
+    },
+    "kirmizi-mercimek": {
+      "ad": "Kırmızı mercimek (pişmiş)",
+      "tur": "protein",
+      "kalori": 116,
+      "protein": 9.0,
+      "karbonhidrat": 20.1,
+      "yag": 0.4,
+      "lif": 7.9,
+      "birimler": {}
+    },
+    "bulgur": {
+      "ad": "Bulgur (pişmiş)",
+      "tur": "karb",
+      "kalori": 83,
+      "protein": 3.1,
+      "karbonhidrat": 18.6,
+      "yag": 0.2,
+      "lif": 4.5,
+      "birimler": {}
+    },
+    "patlican": {
+      "ad": "Patlıcan (fırın)",
+      "tur": "sebze",
+      "kalori": 35,
+      "protein": 0.8,
+      "karbonhidrat": 8.7,
+      "yag": 0.2,
+      "lif": 2.5,
+      "birimler": {}
+    },
+    "semizotu": {
+      "ad": "Semizotu",
+      "tur": "sebze",
+      "kalori": 20,
+      "protein": 2.0,
+      "karbonhidrat": 3.4,
+      "yag": 0.4,
+      "lif": 0.9,
+      "birimler": {}
+    },
+    "kereviz-sapi": {
+      "ad": "Kereviz sapı",
+      "tur": "sebze",
+      "kalori": 14,
+      "protein": 0.7,
+      "karbonhidrat": 3.0,
+      "yag": 0.2,
+      "lif": 1.6,
+      "birimler": {}
+    },
+    "balkabagi": {
+      "ad": "Fırın balkabağı",
+      "tur": "sebze",
+      "kalori": 40,
+      "protein": 0.9,
+      "karbonhidrat": 10.5,
+      "yag": 0.1,
+      "lif": 3.2,
+      "birimler": {}
+    },
+    "levrek": {
+      "ad": "Levrek (ızgara)",
+      "tur": "protein",
+      "kalori": 124,
+      "protein": 23.6,
+      "karbonhidrat": 0,
+      "yag": 2.6,
+      "lif": 0,
+      "birimler": {}
+    },
+    "tavuk-but": {
+      "ad": "Derisiz tavuk but (fırın)",
+      "tur": "protein",
+      "kalori": 179,
+      "protein": 24.8,
+      "karbonhidrat": 0,
+      "yag": 8.2,
+      "lif": 0,
+      "birimler": {}
+    },
+    "kuru-fasulye": {
+      "ad": "Kuru fasulye (haşlanmış)",
+      "tur": "protein",
+      "kalori": 139,
+      "protein": 9.7,
+      "karbonhidrat": 25.1,
+      "yag": 0.4,
+      "lif": 6.3,
+      "birimler": {}
+    },
+    "humus": {
+      "ad": "Humus",
+      "tur": "protein",
+      "kalori": 166,
+      "protein": 7.9,
+      "karbonhidrat": 14.3,
+      "yag": 9.6,
+      "lif": 6.0,
+      "birimler": {}
+    },
+    "fistik-ezmesi": {
+      "ad": "Fıstık ezmesi (şekersiz)",
+      "tur": "yag",
+      "kalori": 588,
+      "protein": 25.0,
+      "karbonhidrat": 20.0,
+      "yag": 50.0,
+      "lif": 6.0,
+      "birimler": {}
+    },
+    "kakao": {
+      "ad": "Kakao (şekersiz)",
+      "tur": "karb",
+      "kalori": 228,
+      "protein": 19.6,
+      "karbonhidrat": 57.9,
+      "yag": 13.7,
+      "lif": 37.0,
+      "birimler": {}
+    },
+    "hindistan-cevizi": {
+      "ad": "Hindistan cevizi rendesi",
+      "tur": "yag",
+      "kalori": 660,
+      "protein": 6.9,
+      "karbonhidrat": 23.7,
+      "yag": 64.5,
+      "lif": 16.3,
+      "birimler": {}
+    },
+    "tam-bugday-unu": {
+      "ad": "Tam buğday unu",
+      "tur": "karb",
+      "kalori": 340,
+      "protein": 13.2,
+      "karbonhidrat": 72.0,
+      "yag": 2.5,
+      "lif": 10.7,
+      "birimler": {}
     }
   },
   "tarifler": [
@@ -582,17 +880,29 @@
         {
           "besin": "tam-bugday-ekmegi",
           "miktar": 2,
-          "birim": "dilim"
+          "birim": "dilim",
+          "nokta": [
+            34,
+            35
+          ]
         },
         {
           "besin": "avokado",
           "miktar": 70,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            70,
+            40
+          ]
         },
         {
           "besin": "yumurta",
           "miktar": 2,
-          "birim": "adet"
+          "birim": "adet",
+          "nokta": [
+            52,
+            70
+          ]
         }
       ],
       "ekstra": "Birkaç damla limon, tuz, karabiber, pul biber",
@@ -606,7 +916,8 @@
         "Avokado yerine 1 yemek kaşığı labne ve salatalık dilimleri",
         "Tam buğday yerine çavdar ekmeği",
         "Yanına bir avuç roka ekleyerek sebze payını artır"
-      ]
+      ],
+      "foto": "avokado-yumurta-tost"
     },
     {
       "id": "yumurta-peynir-salatalik",
@@ -622,27 +933,47 @@
         {
           "besin": "yumurta",
           "miktar": 2,
-          "birim": "adet"
+          "birim": "adet",
+          "nokta": [
+            34,
+            32
+          ]
         },
         {
           "besin": "kasar",
           "miktar": 2,
-          "birim": "dilim"
+          "birim": "dilim",
+          "nokta": [
+            63,
+            32
+          ]
         },
         {
           "besin": "salatalik",
           "miktar": 150,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            35,
+            68
+          ]
         },
         {
           "besin": "domates",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            66,
+            52
+          ]
         },
         {
           "besin": "mor-lahana",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            59,
+            73
+          ]
         }
       ],
       "ekstra": "Tuz, karabiber, kekik",
@@ -655,7 +986,8 @@
         "Kaşar yerine aynı miktar beyaz peynir ya da lor",
         "Domates yerine közlenmiş biber",
         "Yanına 5–6 zeytin eklersen sağlıklı yağ payı artar"
-      ]
+      ],
+      "foto": "yumurta-peynir-salatalik"
     },
     {
       "id": "pose-yumurtali-yesil",
@@ -670,32 +1002,56 @@
         {
           "besin": "yumurta",
           "miktar": 2,
-          "birim": "adet"
+          "birim": "adet",
+          "nokta": [
+            35,
+            33
+          ]
         },
         {
           "besin": "brokoli",
           "miktar": 120,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            62,
+            32
+          ]
         },
         {
           "besin": "ispanak",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            24,
+            50
+          ]
         },
         {
           "besin": "domates",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            62,
+            52
+          ]
         },
         {
           "besin": "avokado",
           "miktar": 70,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            63,
+            75
+          ]
         },
         {
           "besin": "cavdar-ekmegi",
           "miktar": 1,
-          "birim": "dilim"
+          "birim": "dilim",
+          "nokta": [
+            35,
+            72
+          ]
         }
       ],
       "ekstra": "1 yemek kaşığı sirke (poşe suyu için), tuz",
@@ -709,7 +1065,8 @@
         "Poşe yerine 8 dakika haşlanmış yumurta",
         "Brokoli yerine buharda kabak",
         "Çavdar ekmeği yerine 2 galeta"
-      ]
+      ],
+      "foto": "pose-yumurtali-yesil"
     },
     {
       "id": "renkli-kahvalti",
@@ -724,42 +1081,76 @@
         {
           "besin": "yumurta",
           "miktar": 1,
-          "birim": "adet"
+          "birim": "adet",
+          "nokta": [
+            33,
+            56
+          ],
+          "parca": "Sahanda yumurta"
         },
         {
           "besin": "zeytinyagi",
           "miktar": 0.5,
-          "birim": "tk"
+          "birim": "tk",
+          "nokta": [
+            33,
+            56
+          ],
+          "parca": "Sahanda yumurta"
         },
         {
           "besin": "tam-bugday-ekmegi",
           "miktar": 1,
-          "birim": "dilim"
+          "birim": "dilim",
+          "nokta": [
+            38,
+            30
+          ]
         },
         {
           "besin": "elma",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            60,
+            28
+          ]
         },
         {
           "besin": "uzum",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            57,
+            49
+          ]
         },
         {
           "besin": "domates",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            71,
+            63
+          ]
         },
         {
           "besin": "misir",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            59,
+            72
+          ]
         },
         {
           "besin": "ceviz",
           "miktar": 10,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            39,
+            74
+          ]
         }
       ],
       "ekstra": "Tuz, karabiber",
@@ -772,7 +1163,534 @@
         "Üzüm yerine mevsimine göre çilek ya da mandalina",
         "Mısır yerine salatalık",
         "Ceviz yerine aynı miktar badem"
-      ]
+      ],
+      "foto": "renkli-kahvalti"
+    },
+    {
+      "id": "ispanakli-omlet",
+      "ad": "Ispanaklı Omlet Tabağı",
+      "ogun": "kahvalti",
+      "ozet": "İki yumurtalı, bol ıspanaklı yumuşak omlet; yanında kızarmış tam buğday ekmeği, domates-salatalık ve birkaç yeşil zeytin.",
+      "sure": 15,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "yumurta",
+          "miktar": 2,
+          "birim": "adet",
+          "parca": "Ispanaklı omlet",
+          "nokta": [
+            33,
+            34
+          ]
+        },
+        {
+          "besin": "ispanak",
+          "miktar": 60,
+          "birim": "g",
+          "parca": "Ispanaklı omlet",
+          "nokta": [
+            33,
+            34
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 0.5,
+          "birim": "tk",
+          "parca": "Ispanaklı omlet",
+          "nokta": [
+            33,
+            34
+          ]
+        },
+        {
+          "besin": "tam-bugday-ekmegi",
+          "miktar": 1,
+          "birim": "dilim",
+          "nokta": [
+            67,
+            32
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            29,
+            67
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            44,
+            62
+          ]
+        },
+        {
+          "besin": "yesil-zeytin",
+          "miktar": 5,
+          "birim": "adet",
+          "nokta": [
+            70,
+            60
+          ]
+        }
+      ],
+      "ekstra": "Tuz, karabiber, kuru nane",
+      "adimlar": [
+        "Ispanağı yıkayıp ince doğra, tavada yarım tatlı kaşığı zeytinyağıyla 1-2 dakika söndür.",
+        "Yumurtaları tuz ve karabiberle çırp, ıspanağın üstüne dök.",
+        "Kısık ateşte altı tutunca omleti ikiye katla, 1 dakika daha pişir.",
+        "Ekmeği kızart; domates ve salatalığı dilimleyip zeytinlerle tabağa yerleştir."
+      ],
+      "alternatifler": [
+        "Ispanak yerine mantar ya da pazı",
+        "Bir yumurta yerine iki yumurta beyazı kullanarak yağı azalt",
+        "Zeytini 3 adete indirip 20 g beyaz peynir ekle"
+      ],
+      "foto": "ispanakli-omlet"
+    },
+    {
+      "id": "menemen",
+      "ad": "Az Yağlı Menemen",
+      "ogun": "kahvalti",
+      "ozet": "Domates ve sivri biberle pişen klasik menemen, yarım tatlı kaşığı yağla. Yanında çavdar ekmeği ve salatalık çubukları.",
+      "sure": 15,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "yumurta",
+          "miktar": 2,
+          "birim": "adet",
+          "parca": "Menemen",
+          "nokta": [
+            37,
+            55
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 120,
+          "birim": "g",
+          "parca": "Menemen",
+          "nokta": [
+            37,
+            55
+          ]
+        },
+        {
+          "besin": "sivri-biber",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Menemen",
+          "nokta": [
+            37,
+            55
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 0.5,
+          "birim": "tk",
+          "parca": "Menemen",
+          "nokta": [
+            37,
+            55
+          ]
+        },
+        {
+          "besin": "cavdar-ekmegi",
+          "miktar": 1,
+          "birim": "dilim",
+          "nokta": [
+            65,
+            30
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            68,
+            62
+          ]
+        }
+      ],
+      "ekstra": "Pul biber, tuz",
+      "adimlar": [
+        "Biberleri halka halka doğra, yağı ısıtılmış tavada 2 dakika çevir.",
+        "Kabuğu soyulup küp doğranmış domatesleri ekle, suyunu çekene kadar pişir.",
+        "Yumurtaları kır, birkaç kez karıştırıp sulu kıvamdayken ocaktan al.",
+        "Üstüne pul biber serp, ekmek ve salatalıkla servis et."
+      ],
+      "alternatifler": [
+        "Çavdar yerine tam buğday ekmeği",
+        "Domatesin yarısı yerine rendelenmiş kabak",
+        "Daha az yağ için yapışmaz tava ve birkaç kaşık su kullan"
+      ],
+      "foto": "menemen"
+    },
+    {
+      "id": "cilbir",
+      "ad": "Hafif Çılbır",
+      "ogun": "kahvalti",
+      "ozet": "Sarımsaklı yoğurdun üstünde iki poşe yumurta, tereyağı yerine pul biberli zeytinyağıyla. Proteini yüksek, hazırlaması kısa.",
+      "sure": 15,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "yogurt",
+          "miktar": 120,
+          "birim": "g",
+          "parca": "Çılbır",
+          "nokta": [
+            38,
+            52
+          ]
+        },
+        {
+          "besin": "yumurta",
+          "miktar": 2,
+          "birim": "adet",
+          "parca": "Çılbır",
+          "nokta": [
+            38,
+            52
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 0.5,
+          "birim": "tk",
+          "parca": "Çılbır",
+          "nokta": [
+            38,
+            52
+          ]
+        },
+        {
+          "besin": "cavdar-ekmegi",
+          "miktar": 1,
+          "birim": "dilim",
+          "nokta": [
+            65,
+            30
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            60,
+            67
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            67,
+            58
+          ]
+        }
+      ],
+      "ekstra": "1 diş sarımsak, pul biber, dereotu, 1 yemek kaşığı sirke (poşe suyu için)",
+      "adimlar": [
+        "Yoğurdu ezilmiş sarımsak ve tuzla çırpıp tabağa yay.",
+        "Kaynayan suya sirke ekle, suyu karıştırıp yumurtaları tek tek kır, 3 dakika pişir.",
+        "Yumurtaları kevgirle alıp yoğurdun üstüne koy.",
+        "Zeytinyağını pul biberle hafifçe ısıtıp üstüne gezdir, dereotu serp; ekmek ve sebzeyle servis et."
+      ],
+      "alternatifler": [
+        "Yoğurt yerine süzme yoğurt kullanarak proteini artır",
+        "Çavdar yerine tam buğday ekmeği",
+        "Poşe yerine haşlanmış yumurta"
+      ],
+      "foto": "cilbir"
+    },
+    {
+      "id": "lorlu-tost",
+      "ad": "Lorlu Domatesli Tost",
+      "ogun": "kahvalti",
+      "ozet": "Tam buğday ekmeği arasında maydanozlu lor ve domates; yanında yeşil elma, salatalık ve ceviz. Peynirli tosta göre çok daha hafif.",
+      "sure": 10,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "tam-bugday-ekmegi",
+          "miktar": 2,
+          "birim": "dilim",
+          "parca": "Lorlu tost",
+          "nokta": [
+            32,
+            43
+          ]
+        },
+        {
+          "besin": "lor",
+          "miktar": 60,
+          "birim": "g",
+          "parca": "Lorlu tost",
+          "nokta": [
+            32,
+            43
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Lorlu tost",
+          "nokta": [
+            32,
+            43
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            58,
+            30
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            71,
+            40
+          ]
+        },
+        {
+          "besin": "elma",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            67,
+            69
+          ]
+        }
+      ],
+      "ekstra": "Maydanoz, kekik",
+      "adimlar": [
+        "Lor peynirini ince kıyılmış maydanoz ve kekikle karıştır.",
+        "Ekmeğin birine lor karışımını yay, domates dilimlerini diz, diğer ekmeği kapat.",
+        "Tost makinesinde yağ sürmeden 3-4 dakika kızart, çapraz ikiye kes.",
+        "Elmayı ince dilimle, salatalığı çubuk kes; cevizle birlikte tabağa yerleştir."
+      ],
+      "alternatifler": [
+        "Lor yerine az tuzlu beyaz peynir (yağı biraz artar)",
+        "Elma yerine bir avuç çilek",
+        "Tost yerine açık sandviç yaparak tek dilim ekmek kullan"
+      ],
+      "foto": "lorlu-tost"
+    },
+    {
+      "id": "yulafli-pankek",
+      "ad": "Yulaflı Muzlu Pankek",
+      "ogun": "kahvalti",
+      "ozet": "Un ve şeker yok: yulaf, yumurta ve olgun muzla yapılan üç küçük pankek. Yanında süzme yoğurt ve orman meyveleri.",
+      "sure": 20,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "yulaf",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Pankek",
+          "nokta": [
+            35,
+            62
+          ]
+        },
+        {
+          "besin": "yumurta",
+          "miktar": 1,
+          "birim": "adet",
+          "parca": "Pankek",
+          "nokta": [
+            35,
+            62
+          ]
+        },
+        {
+          "besin": "muz",
+          "miktar": 50,
+          "birim": "g",
+          "parca": "Pankek",
+          "nokta": [
+            35,
+            62
+          ]
+        },
+        {
+          "besin": "bal",
+          "miktar": 1,
+          "birim": "tk",
+          "nokta": [
+            31,
+            36
+          ]
+        },
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            63,
+            35
+          ]
+        },
+        {
+          "besin": "bogurtlen",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            60,
+            51
+          ]
+        },
+        {
+          "besin": "cilek",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            57,
+            69
+          ]
+        }
+      ],
+      "ekstra": "Tarçın, bir tutam kabartma tozu",
+      "adimlar": [
+        "Yulafı blenderda un haline getir; muz, yumurta, tarçın ve kabartma tozuyla pürüzsüz bir hamur yap.",
+        "Yapışmaz tavayı yağlamadan ısıt, her pankek için 2 yemek kaşığı hamur dök.",
+        "Üstünde kabarcıklar çıkınca çevir, 1 dakika daha pişir.",
+        "Pankekleri üst üste koy, ince bir çizgi bal gezdir; yoğurt ve meyvelerle servis et."
+      ],
+      "alternatifler": [
+        "Bal yerine birkaç dilim muz",
+        "Böğürtlen yerine yaban mersini",
+        "Süzme yoğurt yerine 60 g lor peyniri"
+      ],
+      "foto": "yulafli-pankek"
+    },
+    {
+      "id": "klasik-kahvalti",
+      "ad": "Klasik Diyet Kahvaltı Tabağı",
+      "ogun": "kahvalti",
+      "ozet": "Haşlanmış yumurta, beyaz peynir, zeytin, ceviz, roka ve bol domates-salatalık. Türk kahvaltısının hafif ve dengeli hâli.",
+      "sure": 10,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "yumurta",
+          "miktar": 1,
+          "birim": "adet",
+          "nokta": [
+            35,
+            32
+          ]
+        },
+        {
+          "besin": "beyaz-peynir",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            44,
+            49
+          ]
+        },
+        {
+          "besin": "siyah-zeytin",
+          "miktar": 6,
+          "birim": "adet",
+          "nokta": [
+            60,
+            32
+          ]
+        },
+        {
+          "besin": "tam-bugday-ekmegi",
+          "miktar": 1,
+          "birim": "dilim",
+          "nokta": [
+            69,
+            52
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            47,
+            59
+          ]
+        },
+        {
+          "besin": "roka",
+          "miktar": 20,
+          "birim": "g",
+          "nokta": [
+            22,
+            58
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            37,
+            77
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            60,
+            72
+          ]
+        }
+      ],
+      "ekstra": "Birkaç damla zeytinyağı, kekik",
+      "adimlar": [
+        "Yumurtayı kaynar suda 9 dakika haşla, soğuk suya al, soyup ikiye kes.",
+        "Peyniri küp doğra; domates ve salatalığı dilimle.",
+        "Rokayı yıka ve süz, ekmeği kızart.",
+        "Hepsini tabağa ayrı ayrı yerleştir, sebzelere birkaç damla zeytinyağı ve kekik ekle."
+      ],
+      "alternatifler": [
+        "Siyah zeytin yerine yeşil zeytin",
+        "Beyaz peynir yerine 60 g lor peyniri ile yağı azalt",
+        "Roka yerine maydanoz ya da tere"
+      ],
+      "foto": "klasik-kahvalti"
     },
     {
       "id": "nohutlu-avokado-salata",
@@ -789,42 +1707,74 @@
         {
           "besin": "marul",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            26,
+            40
+          ]
         },
         {
           "besin": "mor-lahana",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            48,
+            22
+          ]
         },
         {
           "besin": "domates",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            54,
+            75
+          ]
         },
         {
           "besin": "kirmizi-biber",
           "miktar": 50,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            68,
+            64
+          ]
         },
         {
           "besin": "turp",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            44,
+            48
+          ]
         },
         {
           "besin": "nohut",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            74,
+            46
+          ]
         },
         {
           "besin": "tatli-patates",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            63,
+            29
+          ]
         },
         {
           "besin": "avokado",
           "miktar": 70,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            32,
+            66
+          ]
         },
         {
           "besin": "zeytinyagi",
@@ -843,7 +1793,8 @@
         "Tatlı patates yerine haşlanmış bulgur",
         "Nohut yerine ton balığı (protein artar)",
         "Avokado yerine 1 yemek kaşığı ceviz"
-      ]
+      ],
+      "foto": "nohutlu-avokado-salata"
     },
     {
       "id": "tavuk-pilav-brokoli",
@@ -858,22 +1809,40 @@
         {
           "besin": "tavuk-gogsu",
           "miktar": 130,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            35,
+            38
+          ],
+          "parca": "Izgara tavuk"
         },
         {
           "besin": "pirinc-pilavi",
           "miktar": 120,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            52,
+            70
+          ]
         },
         {
           "besin": "brokoli",
           "miktar": 150,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            67,
+            45
+          ]
         },
         {
           "besin": "zeytinyagi",
           "miktar": 1,
-          "birim": "tk"
+          "birim": "tk",
+          "nokta": [
+            35,
+            38
+          ],
+          "parca": "Izgara tavuk"
         }
       ],
       "ekstra": "Yarım çay kaşığı zerdeçal, kekik, tuz, karabiber",
@@ -887,7 +1856,8 @@
         "Pirinç yerine bulgur ya da kinoa",
         "Tavuk yerine hindi göğsü",
         "Brokoli yerine ıspanak ya da kara lahana"
-      ]
+      ],
+      "foto": "tavuk-pilav-brokoli"
     },
     {
       "id": "yumurtali-yesil-kase",
@@ -903,37 +1873,65 @@
         {
           "besin": "yumurta",
           "miktar": 2,
-          "birim": "adet"
+          "birim": "adet",
+          "nokta": [
+            31,
+            34
+          ]
         },
         {
           "besin": "ispanak",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            51,
+            25
+          ]
         },
         {
           "besin": "kabak",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            66,
+            38
+          ]
         },
         {
           "besin": "havuc",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            73,
+            53
+          ]
         },
         {
           "besin": "domates",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            60,
+            66
+          ]
         },
         {
           "besin": "turp",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            47,
+            76
+          ]
         },
         {
           "besin": "avokado",
           "miktar": 35,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            30,
+            64
+          ]
         }
       ],
       "ekstra": "Limon, tuz, karabiber",
@@ -947,7 +1945,8 @@
         "Yumurta yerine 100 g lor peyniri",
         "Kabak yerine salatalık şeritleri",
         "Avokado yerine 1 yemek kaşığı kabak çekirdeği"
-      ]
+      ],
+      "foto": "yumurtali-yesil-kase"
     },
     {
       "id": "kinoa-nohut-kase",
@@ -964,37 +1963,67 @@
         {
           "besin": "kinoa",
           "miktar": 120,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            30,
+            45
+          ]
         },
         {
           "besin": "nohut",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            68,
+            37
+          ],
+          "parca": "Fırın nohut"
         },
         {
           "besin": "edamame",
           "miktar": 50,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            73,
+            57
+          ]
         },
         {
           "besin": "ispanak",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            45,
+            25
+          ]
         },
         {
           "besin": "seftali",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            56,
+            72
+          ]
         },
         {
           "besin": "avokado",
           "miktar": 35,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            32,
+            66
+          ]
         },
         {
           "besin": "zeytinyagi",
           "miktar": 0.5,
-          "birim": "tk"
+          "birim": "tk",
+          "nokta": [
+            68,
+            37
+          ],
+          "parca": "Fırın nohut"
         }
       ],
       "ekstra": "Kimyon, kırmızı toz biber, tuz",
@@ -1008,7 +2037,374 @@
         "Kinoa yerine bulgur (glutensiz olmaz)",
         "Edamame yerine bezelye",
         "Şeftali yerine nar taneleri"
-      ]
+      ],
+      "foto": "kinoa-nohut-kase"
+    },
+    {
+      "id": "mercimek-koftesi",
+      "ad": "Mercimek Köftesi Tabağı",
+      "ogun": "ogle",
+      "ozet": "Kırmızı mercimek ve bulgurla yoğrulan köfteler, marul yaprağı, domates, salatalık ve limonla. Etsiz ama doyurucu, lifi yüksek.",
+      "sure": 35,
+      "etiketler": [
+        "vegan"
+      ],
+      "bilesenler": [
+        {
+          "besin": "kirmizi-mercimek",
+          "miktar": 100,
+          "birim": "g",
+          "parca": "Mercimek köftesi",
+          "nokta": [
+            35,
+            45
+          ]
+        },
+        {
+          "besin": "bulgur",
+          "miktar": 80,
+          "birim": "g",
+          "parca": "Mercimek köftesi",
+          "nokta": [
+            35,
+            45
+          ]
+        },
+        {
+          "besin": "sogan",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Mercimek köftesi",
+          "nokta": [
+            35,
+            45
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Mercimek köftesi",
+          "nokta": [
+            35,
+            45
+          ]
+        },
+        {
+          "besin": "marul",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            70,
+            42
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            44,
+            75
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            59,
+            75
+          ]
+        }
+      ],
+      "ekstra": "1 tatlı kaşığı domates salçası, kimyon, pul biber, maydanoz, taze soğan, limon, nar ekşisi",
+      "adimlar": [
+        "Mercimeği iki katı suyla dağılana kadar pişir, ocaktan alıp ince bulguru ekle ve kapağını kapatıp 15 dakika demlendir.",
+        "Soğanı zeytinyağında salçayla kavur, mercimeğe ekle.",
+        "Kimyon, pul biber, kıyılmış maydanoz ve taze soğanı katıp iyice yoğur.",
+        "Elinle sıkarak köfte şekli ver; marul, domates, salatalık ve limonla servis et."
+      ],
+      "alternatifler": [
+        "Yanına bir kase yoğurt ekleyerek proteini artır",
+        "Bulgurun bir kısmı yerine ince doğranmış kabak",
+        "Nar ekşisi yerine limon suyu"
+      ],
+      "foto": "mercimek-koftesi"
+    },
+    {
+      "id": "ton-balikli-salata",
+      "ad": "Ton Balıklı Mısırlı Salata",
+      "ogun": "ogle",
+      "ozet": "Suyu süzülmüş ton balığı, marul, mısır, domates, salatalık ve haşlanmış yumurta. Pişirme gerektirmeyen, proteini yüksek bir öğle tabağı.",
+      "sure": 10,
+      "etiketler": [
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "ton-baligi",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            51,
+            34
+          ]
+        },
+        {
+          "besin": "marul",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            34,
+            29
+          ]
+        },
+        {
+          "besin": "misir",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            72,
+            59
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            57,
+            74
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            43,
+            71
+          ]
+        },
+        {
+          "besin": "kirmizi-sogan",
+          "miktar": 20,
+          "birim": "g",
+          "nokta": [
+            62,
+            51
+          ]
+        },
+        {
+          "besin": "yumurta",
+          "miktar": 1,
+          "birim": "adet",
+          "nokta": [
+            33,
+            79
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk"
+        }
+      ],
+      "ekstra": "Limon suyu, karabiber, maydanoz",
+      "adimlar": [
+        "Yumurtayı 9 dakika haşla, soyup dörde böl.",
+        "Marulu ince kıy, domatesleri ikiye böl, salatalığı dilimle, soğanı halka doğra.",
+        "Ton balığının suyunu iyice süz, salatanın ortasına yerleştir.",
+        "Mısır ve yumurtayı ekle, zeytinyağı ve limonla sosla."
+      ],
+      "alternatifler": [
+        "Ton balığı yerine 100 g haşlanmış tavuk",
+        "Mısır yerine haşlanmış nohut",
+        "Doyurmazsa yanına 1 dilim tam buğday ekmeği"
+      ],
+      "foto": "ton-balikli-salata"
+    },
+    {
+      "id": "tavuklu-durum",
+      "ad": "Tavuklu Tam Buğday Dürüm",
+      "ogun": "ogle",
+      "ozet": "Tam buğday lavaşa sarılmış ızgara tavuk, marul, domates ve yoğurt sos; yanında havuç ve salatalık çubukları. Yanında taşımaya da uygun.",
+      "sure": 20,
+      "etiketler": [],
+      "bilesenler": [
+        {
+          "besin": "lavas",
+          "miktar": 1,
+          "birim": "adet",
+          "parca": "Tavuklu dürüm",
+          "nokta": [
+            39,
+            43
+          ]
+        },
+        {
+          "besin": "tavuk-gogsu",
+          "miktar": 90,
+          "birim": "g",
+          "parca": "Tavuklu dürüm",
+          "nokta": [
+            39,
+            43
+          ]
+        },
+        {
+          "besin": "marul",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Tavuklu dürüm",
+          "nokta": [
+            39,
+            43
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 30,
+          "birim": "g",
+          "parca": "Tavuklu dürüm",
+          "nokta": [
+            39,
+            43
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 30,
+          "birim": "g",
+          "parca": "Tavuklu dürüm",
+          "nokta": [
+            39,
+            43
+          ]
+        },
+        {
+          "besin": "havuc",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            66,
+            39
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            72,
+            59
+          ]
+        }
+      ],
+      "ekstra": "Sarımsak, kekik, pul biber, tuz",
+      "adimlar": [
+        "Tavuğu kekik, pul biber ve tuzla tatlandır; ızgarada pişirip ince şeritler halinde kes.",
+        "Yoğurdu ezilmiş sarımsakla karıştır.",
+        "Lavaşı tavada ısıt, yoğurt sosu sür; marul, domates ve tavuğu dizip sıkıca sar.",
+        "Dürümü çapraz ikiye kes, havuç ve salatalık çubuklarıyla servis et."
+      ],
+      "alternatifler": [
+        "Tavuk yerine ton balığı ya da hindi",
+        "Yoğurt sos yerine 1 yemek kaşığı humus",
+        "Lavaş yerine 2 dilim tam buğday ekmeği"
+      ],
+      "foto": "tavuklu-durum"
+    },
+    {
+      "id": "kiymali-sebze-kase",
+      "ad": "Kıymalı Sebze Kasesi",
+      "ogun": "ogle",
+      "ozet": "Baharatlı yağsız kıyma, pirinç pilavı ve tavada sotelenmiş kabak, mantar, kırmızı biber, havuç. Her şey ayrı ayrı, istediğin gibi karıştır.",
+      "sure": 25,
+      "etiketler": [
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "kiyma",
+          "miktar": 90,
+          "birim": "g",
+          "parca": "Baharatlı kıyma",
+          "nokta": [
+            31,
+            30
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Baharatlı kıyma",
+          "nokta": [
+            31,
+            30
+          ]
+        },
+        {
+          "besin": "pirinc-pilavi",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            62,
+            28
+          ]
+        },
+        {
+          "besin": "kabak",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            70,
+            54
+          ]
+        },
+        {
+          "besin": "mantar",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            57,
+            73
+          ]
+        },
+        {
+          "besin": "kirmizi-biber",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            26,
+            63
+          ]
+        },
+        {
+          "besin": "havuc",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            39,
+            69
+          ]
+        }
+      ],
+      "ekstra": "Kimyon, pul biber, karabiber, maydanoz",
+      "adimlar": [
+        "Kıymayı yağsız tavada suyunu çekene kadar kavur, kimyon ve pul biberle tatlandır.",
+        "Sebzeleri ayrı ayrı doğra; yarım tatlı kaşığı zeytinyağıyla sırayla sotele.",
+        "Pirinci pilav olarak pişir (1 ölçü pirince 1,5 ölçü su).",
+        "Hepsini tabağın ayrı bölümlerine yerleştir, maydanoz serp."
+      ],
+      "alternatifler": [
+        "Pirinç yerine bulgur ya da karnabahar pirinci",
+        "Kıyma yerine mercimek (vegan)",
+        "Mantar yerine patlıcan"
+      ],
+      "foto": "kiymali-sebze-kase"
     },
     {
       "id": "somon-patates-brokoli",
@@ -1023,27 +2419,47 @@
         {
           "besin": "somon",
           "miktar": 140,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            40,
+            44
+          ]
         },
         {
           "besin": "patates",
           "miktar": 150,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            61,
+            73
+          ]
         },
         {
           "besin": "brokoli",
           "miktar": 120,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            59,
+            30
+          ]
         },
         {
           "besin": "havuc",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            71,
+            50
+          ]
         },
         {
           "besin": "yogurt",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            36,
+            72
+          ]
         }
       ],
       "ekstra": "Dereotu, limon, tuz",
@@ -1057,7 +2473,8 @@
         "Somon yerine levrek ya da çipura",
         "Patates yerine bulgur pilavı",
         "Yoğurt sos yerine limonlu zeytinyağı"
-      ]
+      ],
+      "foto": "somon-patates-brokoli"
     },
     {
       "id": "tavuk-taze-fasulye",
@@ -1072,22 +2489,40 @@
         {
           "besin": "tavuk-gogsu",
           "miktar": 150,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            37,
+            35
+          ]
         },
         {
           "besin": "taze-fasulye",
           "miktar": 200,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            66,
+            40
+          ],
+          "parca": "Zeytinyağlı fasulye"
         },
         {
           "besin": "domates",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            55,
+            69
+          ]
         },
         {
           "besin": "zeytinyagi",
           "miktar": 1,
-          "birim": "tk"
+          "birim": "tk",
+          "nokta": [
+            66,
+            40
+          ],
+          "parca": "Zeytinyağlı fasulye"
         }
       ],
       "ekstra": "Yarım limon, sarımsak tozu, tuz",
@@ -1101,7 +2536,8 @@
         "Taze fasulye yerine kuşkonmaz ya da kabak",
         "Tavuk yerine ızgara köfte (az yağlı)",
         "Doyurmazsa yanına 3 yemek kaşığı bulgur ekle"
-      ]
+      ],
+      "foto": "tavuk-taze-fasulye"
     },
     {
       "id": "etli-akdeniz-salata",
@@ -1116,32 +2552,57 @@
         {
           "besin": "dana",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            34,
+            52
+          ]
         },
         {
           "besin": "marul",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            75,
+            27
+          ]
         },
         {
           "besin": "kirmizi-biber",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            67,
+            69
+          ]
         },
         {
           "besin": "kirmizi-sogan",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            74,
+            57
+          ]
         },
         {
           "besin": "beyaz-peynir",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            70,
+            44
+          ]
         },
         {
           "besin": "zeytinyagi",
           "miktar": 1,
-          "birim": "tk"
+          "birim": "tk",
+          "nokta": [
+            48,
+            48
+          ],
+          "parca": "Sos"
         }
       ],
       "ekstra": "Maydanoz, nar ekşisi, tuz",
@@ -1155,7 +2616,8 @@
         "Dana yerine tavuk şeritleri",
         "Beyaz peynir yerine lor",
         "Doyurucu olsun istersen 3 yemek kaşığı haşlanmış nohut ekle"
-      ]
+      ],
+      "foto": "etli-akdeniz-salata"
     },
     {
       "id": "kabak-spagetti-kase",
@@ -1171,37 +2633,69 @@
         {
           "besin": "kabak",
           "miktar": 250,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            24,
+            50
+          ]
         },
         {
           "besin": "mercimek",
           "miktar": 130,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            37,
+            38
+          ],
+          "parca": "Mercimek sos"
         },
         {
           "besin": "domates-sosu",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            37,
+            38
+          ],
+          "parca": "Mercimek sos"
         },
         {
           "besin": "yogurt",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            66,
+            35
+          ]
         },
         {
           "besin": "avokado",
-          "miktar": 35,
-          "birim": "g"
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            68,
+            57
+          ]
         },
         {
           "besin": "misir",
           "miktar": 30,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            47,
+            71
+          ],
+          "parca": "Mısırlı domates"
         },
         {
           "besin": "domates",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            47,
+            71
+          ],
+          "parca": "Mısırlı domates"
         }
       ],
       "ekstra": "Maydanoz, tuz, karabiber",
@@ -1215,7 +2709,697 @@
         "Mercimek yerine az yağlı kıyma",
         "Kabak spagetti yerine yarım porsiyon tam buğday makarna",
         "Avokado yerine birkaç zeytin"
-      ]
+      ],
+      "foto": "kabak-spagetti-kase"
+    },
+    {
+      "id": "tavuk-kuskonmaz",
+      "ad": "Susamlı Tavuk ve Kuşkonmaz Sote",
+      "ogun": "aksam",
+      "ozet": "Tavada mühürlenmiş tavuk, kuşkonmaz, kırmızı biber ve soğan; üstünde susam, yanında esmer pirinç. Renkli ve hızlı bir akşam tabağı.",
+      "sure": 25,
+      "etiketler": [
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "tavuk-gogsu",
+          "miktar": 130,
+          "birim": "g",
+          "parca": "Susamlı tavuk",
+          "nokta": [
+            44,
+            40
+          ]
+        },
+        {
+          "besin": "susam",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Susamlı tavuk",
+          "nokta": [
+            44,
+            40
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Susamlı tavuk",
+          "nokta": [
+            44,
+            40
+          ]
+        },
+        {
+          "besin": "kuskonmaz",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            30,
+            62
+          ]
+        },
+        {
+          "besin": "kirmizi-biber",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            22,
+            46
+          ]
+        },
+        {
+          "besin": "sogan",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            32,
+            53
+          ]
+        },
+        {
+          "besin": "esmer-pirinc",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            67,
+            42
+          ]
+        }
+      ],
+      "ekstra": "Sarımsak, zencefil, 1 tatlı kaşığı soya sosu, taze soğan",
+      "adimlar": [
+        "Esmer pirinci bol suda 30-35 dakika haşla, süz.",
+        "Tavuğu kuşbaşı doğra, zeytinyağında yüksek ateşte mühürle.",
+        "Soğan, biber ve kuşkonmazı ekleyip sebzeler diri kalacak şekilde 4-5 dakika sotele.",
+        "Sarımsak, zencefil ve soya sosuyla tatlandır, susam serp; pirinçle servis et."
+      ],
+      "alternatifler": [
+        "Kuşkonmaz yerine taze fasulye ya da brokoli",
+        "Esmer pirinç yerine bulgur",
+        "Tavuk yerine hindi göğsü"
+      ],
+      "foto": "tavuk-kuskonmaz"
+    },
+    {
+      "id": "kofte-coban",
+      "ad": "Izgara Köfte, Fırın Patates ve Çoban Salata",
+      "ogun": "aksam",
+      "ozet": "Yağsız kıymadan ızgara köfte, kabuklu fırın patates ve bol çoban salata. Sevilen klasik, porsiyonu ayarlanmış hâliyle.",
+      "sure": 40,
+      "etiketler": [
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "kiyma",
+          "miktar": 120,
+          "birim": "g",
+          "parca": "Izgara köfte",
+          "nokta": [
+            29,
+            46
+          ]
+        },
+        {
+          "besin": "sogan",
+          "miktar": 15,
+          "birim": "g",
+          "parca": "Izgara köfte",
+          "nokta": [
+            29,
+            46
+          ]
+        },
+        {
+          "besin": "firin-patates",
+          "miktar": 120,
+          "birim": "g",
+          "parca": "Fırın patates",
+          "nokta": [
+            63,
+            37
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Fırın patates",
+          "nokta": [
+            63,
+            37
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 100,
+          "birim": "g",
+          "parca": "Çoban salata",
+          "nokta": [
+            55,
+            68
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 80,
+          "birim": "g",
+          "parca": "Çoban salata",
+          "nokta": [
+            55,
+            68
+          ]
+        },
+        {
+          "besin": "sivri-biber",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Çoban salata",
+          "nokta": [
+            55,
+            68
+          ]
+        },
+        {
+          "besin": "kirmizi-sogan",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Çoban salata",
+          "nokta": [
+            55,
+            68
+          ]
+        }
+      ],
+      "ekstra": "Kimyon, karabiber, kekik, maydanoz, limon",
+      "adimlar": [
+        "Patatesleri kabuklu elma dilim kes, zeytinyağı ve kekikle harmanla, 200 °C fırında 30 dakika pişir.",
+        "Kıymayı rendelenmiş soğan, kimyon ve karabiberle yoğur, dört köfte şekli ver.",
+        "Köfteleri ızgarada ya da yağsız tavada her yüzünü 4 dakika pişir.",
+        "Domates, salatalık, biber ve soğanı küçük doğra, maydanoz ve limonla salata yap."
+      ],
+      "alternatifler": [
+        "Fırın patates yerine 4 yemek kaşığı bulgur pilavı",
+        "Dana kıyma yerine tavuk ya da hindi kıyma",
+        "Yanına bir kase yoğurt ekle"
+      ],
+      "foto": "kofte-coban"
+    },
+    {
+      "id": "kuru-fasulye",
+      "ad": "Kuru Fasulye, Bulgur ve Yeşil Salata",
+      "ogun": "aksam",
+      "ozet": "Az yağlı, domatesli kuru fasulye; yanında bulgur pilavı, yoğurt ve turplu yeşil salata. Baklagil ve tahıl birlikte tam bir protein verir.",
+      "sure": 50,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "kuru-fasulye",
+          "miktar": 140,
+          "birim": "g",
+          "parca": "Kuru fasulye",
+          "nokta": [
+            36,
+            36
+          ]
+        },
+        {
+          "besin": "domates-sosu",
+          "miktar": 30,
+          "birim": "g",
+          "parca": "Kuru fasulye",
+          "nokta": [
+            36,
+            36
+          ]
+        },
+        {
+          "besin": "sogan",
+          "miktar": 15,
+          "birim": "g",
+          "parca": "Kuru fasulye",
+          "nokta": [
+            36,
+            36
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Kuru fasulye",
+          "nokta": [
+            36,
+            36
+          ]
+        },
+        {
+          "besin": "bulgur",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            64,
+            36
+          ]
+        },
+        {
+          "besin": "marul",
+          "miktar": 50,
+          "birim": "g",
+          "parca": "Yeşil salata",
+          "nokta": [
+            34,
+            68
+          ]
+        },
+        {
+          "besin": "roka",
+          "miktar": 15,
+          "birim": "g",
+          "parca": "Yeşil salata",
+          "nokta": [
+            34,
+            68
+          ]
+        },
+        {
+          "besin": "turp",
+          "miktar": 25,
+          "birim": "g",
+          "parca": "Yeşil salata",
+          "nokta": [
+            34,
+            68
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            67,
+            66
+          ]
+        }
+      ],
+      "ekstra": "Pul biber, tuz, limon (salata için)",
+      "adimlar": [
+        "Fasulyeyi bir gece suda beklet, suyunu dökerek yumuşayana kadar haşla.",
+        "Soğanı zeytinyağında kavur, domates sosu ya da rendelenmiş domatesi ekle.",
+        "Fasulyeyi ve biraz sıcak su ekleyip kısık ateşte 20 dakika pişir.",
+        "Bulguru pilav olarak pişir; salatayı limonla tatlandır, yoğurtla servis et."
+      ],
+      "alternatifler": [
+        "Kuru fasulye yerine nohut ya da barbunya",
+        "Bulgur yerine 1 dilim çavdar ekmeği",
+        "Yoğurt yerine cacık"
+      ],
+      "foto": "kuru-fasulye"
+    },
+    {
+      "id": "mucver",
+      "ad": "Fırında Mücver ve Mor Lahana Salatası",
+      "ogun": "aksam",
+      "ozet": "Kızartmak yerine fırında pişen kabak mücveri; yanında sarımsaklı yoğurt ve havuçlu, mısırlı mor lahana salatası.",
+      "sure": 35,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "kabak",
+          "miktar": 150,
+          "birim": "g",
+          "parca": "Fırın mücver",
+          "nokta": [
+            37,
+            40
+          ]
+        },
+        {
+          "besin": "yumurta",
+          "miktar": 1,
+          "birim": "adet",
+          "parca": "Fırın mücver",
+          "nokta": [
+            37,
+            40
+          ]
+        },
+        {
+          "besin": "beyaz-peynir",
+          "miktar": 25,
+          "birim": "g",
+          "parca": "Fırın mücver",
+          "nokta": [
+            37,
+            40
+          ]
+        },
+        {
+          "besin": "tam-bugday-unu",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Fırın mücver",
+          "nokta": [
+            37,
+            40
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Fırın mücver",
+          "nokta": [
+            37,
+            40
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            70,
+            46
+          ]
+        },
+        {
+          "besin": "mor-lahana",
+          "miktar": 60,
+          "birim": "g",
+          "parca": "Mor lahana salatası",
+          "nokta": [
+            56,
+            70
+          ]
+        },
+        {
+          "besin": "havuc",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Mor lahana salatası",
+          "nokta": [
+            56,
+            70
+          ]
+        },
+        {
+          "besin": "misir",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Mor lahana salatası",
+          "nokta": [
+            56,
+            70
+          ]
+        }
+      ],
+      "ekstra": "Dereotu, taze soğan, karabiber, sarımsak, limon",
+      "adimlar": [
+        "Kabakları rendele, tuzlayıp 10 dakika beklet ve suyunu iyice sık.",
+        "Yumurta, ufalanmış peynir, un, dereotu ve taze soğanla karıştır.",
+        "Yağlı kâğıt serili tepsiye kaşıkla yuvarlaklar yap, üstüne zeytinyağı sür; 200 °C fırında 20-25 dakika pişir.",
+        "Mor lahana ve havucu ince doğra, mısırla karıştırıp limonla tatlandır; yoğurtla servis et."
+      ],
+      "alternatifler": [
+        "Tam buğday unu yerine yulaf unu",
+        "Beyaz peynir yerine lor peyniri",
+        "Salataya bir avuç nohut ekleyerek proteini artır"
+      ],
+      "foto": "mucver"
+    },
+    {
+      "id": "tavuk-but-sebze",
+      "ad": "Fırında Tavuk But ve Közlenmiş Sebzeler",
+      "ogun": "aksam",
+      "ozet": "Kekik ve kırmızı tozbiberle fırınlanmış derisiz tavuk but; aynı tepside pişen patlıcan, kabak, biber, soğan ve cherry domates.",
+      "sure": 45,
+      "etiketler": [
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "tavuk-but",
+          "miktar": 150,
+          "birim": "g",
+          "nokta": [
+            36,
+            48
+          ]
+        },
+        {
+          "besin": "patlican",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            65,
+            33
+          ]
+        },
+        {
+          "besin": "kabak",
+          "miktar": 70,
+          "birim": "g",
+          "nokta": [
+            72,
+            57
+          ]
+        },
+        {
+          "besin": "kirmizi-biber",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            51,
+            56
+          ]
+        },
+        {
+          "besin": "kirmizi-sogan",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            33,
+            72
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 70,
+          "birim": "g",
+          "nokta": [
+            56,
+            74
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk"
+        }
+      ],
+      "ekstra": "Kekik, kırmızı tozbiber, sarımsak, tuz, karabiber",
+      "adimlar": [
+        "Tavuk butları kekik, tozbiber, ezilmiş sarımsak ve yarım tatlı kaşığı zeytinyağıyla marine et.",
+        "Sebzeleri iri doğra, kalan yağla harmanlayıp tepsiye ayrı ayrı diz.",
+        "Tavukları da tepsiye koy, 200 °C fırında 35-40 dakika pişir.",
+        "Tavuğun içi tamamen pişince sebzelerle birlikte servis et."
+      ],
+      "alternatifler": [
+        "Yanına 4 yemek kaşığı bulgur pilavı ekleyerek tabağı tamamla",
+        "Tavuk but yerine tavuk göğsü (yağ azalır)",
+        "Patlıcan yerine mantar"
+      ],
+      "foto": "tavuk-but-sebze"
+    },
+    {
+      "id": "levrek",
+      "ad": "Izgara Levrek, Roka ve Kabak",
+      "ogun": "aksam",
+      "ozet": "Derisi çıtır ızgara levrek, bulgur pilavı, ince soğanlı roka salatası ve ızgara kabak. Haftada iki balık önerisi için hafif bir tabak.",
+      "sure": 25,
+      "etiketler": [],
+      "bilesenler": [
+        {
+          "besin": "levrek",
+          "miktar": 150,
+          "birim": "g",
+          "nokta": [
+            44,
+            40
+          ]
+        },
+        {
+          "besin": "bulgur",
+          "miktar": 80,
+          "birim": "g",
+          "nokta": [
+            69,
+            41
+          ]
+        },
+        {
+          "besin": "roka",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Roka salatası",
+          "nokta": [
+            36,
+            69
+          ]
+        },
+        {
+          "besin": "kirmizi-sogan",
+          "miktar": 15,
+          "birim": "g",
+          "parca": "Roka salatası",
+          "nokta": [
+            36,
+            69
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Roka salatası",
+          "nokta": [
+            36,
+            69
+          ]
+        },
+        {
+          "besin": "kabak",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            64,
+            68
+          ]
+        }
+      ],
+      "ekstra": "Limon, tuz, karabiber, maydanoz",
+      "adimlar": [
+        "Bulguru pilav olarak pişir, demlenmeye bırak.",
+        "Kabağı halka halka kes, yağsız ızgara tavada iki yüzünü de pişir.",
+        "Levreği tuz ve karabiberle tatlandır, derisi alta gelecek şekilde 4 dakika, çevirip 2 dakika pişir.",
+        "Rokayı ince doğranmış soğan, zeytinyağı ve limonla karıştır; limon dilimiyle servis et."
+      ],
+      "alternatifler": [
+        "Levrek yerine çipura ya da somon",
+        "Bulgur yerine haşlanmış patates",
+        "Kabak yerine közlenmiş biber"
+      ],
+      "foto": "levrek"
+    },
+    {
+      "id": "et-sote-semizotu",
+      "ad": "Etli Mantar Sote ve Yoğurtlu Semizotu",
+      "ogun": "aksam",
+      "ozet": "Mantar, sivri biber ve soğanla sotelenmiş dana bonfile; yanında sarımsaklı yoğurtlu semizotu ve bir dilim tam buğday ekmeği.",
+      "sure": 25,
+      "etiketler": [],
+      "bilesenler": [
+        {
+          "besin": "dana",
+          "miktar": 110,
+          "birim": "g",
+          "parca": "Etli mantar sote",
+          "nokta": [
+            34,
+            42
+          ]
+        },
+        {
+          "besin": "mantar",
+          "miktar": 80,
+          "birim": "g",
+          "parca": "Etli mantar sote",
+          "nokta": [
+            34,
+            42
+          ]
+        },
+        {
+          "besin": "sivri-biber",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Etli mantar sote",
+          "nokta": [
+            34,
+            42
+          ]
+        },
+        {
+          "besin": "sogan",
+          "miktar": 30,
+          "birim": "g",
+          "parca": "Etli mantar sote",
+          "nokta": [
+            34,
+            42
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "parca": "Etli mantar sote",
+          "nokta": [
+            34,
+            42
+          ]
+        },
+        {
+          "besin": "semizotu",
+          "miktar": 80,
+          "birim": "g",
+          "parca": "Yoğurtlu semizotu",
+          "nokta": [
+            60,
+            70
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 60,
+          "birim": "g",
+          "parca": "Yoğurtlu semizotu",
+          "nokta": [
+            60,
+            70
+          ]
+        },
+        {
+          "besin": "tam-bugday-ekmegi",
+          "miktar": 1,
+          "birim": "dilim",
+          "nokta": [
+            68,
+            30
+          ]
+        }
+      ],
+      "ekstra": "Kekik, karabiber, pul biber, 1 diş sarımsak",
+      "adimlar": [
+        "Eti ince şeritler halinde kes, yüksek ateşte zeytinyağıyla suyunu salıp çekene kadar sotele.",
+        "Soğan, mantar ve biberi ekleyip 5 dakika daha pişir; kekik ve karabiberle tatlandır.",
+        "Semizotunu yıka, yaprak ve ince saplarını ayır.",
+        "Yoğurdu sarımsakla çırpıp semizotuyla karıştır, pul biber serp; ekmekle servis et."
+      ],
+      "alternatifler": [
+        "Dana yerine tavuk göğsü",
+        "Semizotu yerine ıspanak ya da salatalıklı cacık",
+        "Ekmek yerine 4 yemek kaşığı bulgur pilavı"
+      ],
+      "foto": "et-sote-semizotu"
     },
     {
       "id": "meyve-kuruyemis",
@@ -1232,37 +3416,65 @@
         {
           "besin": "kavun",
           "miktar": 100,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            33,
+            52
+          ]
         },
         {
           "besin": "yaban-mersini",
           "miktar": 50,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            51,
+            41
+          ]
         },
         {
           "besin": "ahududu",
           "miktar": 50,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            41,
+            36
+          ]
         },
         {
           "besin": "muz",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            43,
+            67
+          ]
         },
         {
           "besin": "badem",
           "miktar": 10,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            63,
+            38
+          ]
         },
         {
           "besin": "ceviz",
           "miktar": 8,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            68,
+            51
+          ]
         },
         {
           "besin": "kabak-cekirdegi",
           "miktar": 8,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            58,
+            61
+          ]
         }
       ],
       "ekstra": "",
@@ -1275,7 +3487,8 @@
         "Kavun yerine papaya ya da şeftali",
         "Orman meyveleri yerine nar taneleri",
         "Badem yerine fındık"
-      ]
+      ],
+      "foto": "meyve-kuruyemis"
     },
     {
       "id": "armut-uzum-hurma",
@@ -1292,22 +3505,38 @@
         {
           "besin": "armut",
           "miktar": 120,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            37,
+            40
+          ]
         },
         {
           "besin": "uzum",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            62,
+            40
+          ]
         },
         {
           "besin": "cilek",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            42,
+            64
+          ]
         },
         {
           "besin": "hurma",
           "miktar": 2,
-          "birim": "adet"
+          "birim": "adet",
+          "nokta": [
+            64,
+            62
+          ]
         }
       ],
       "ekstra": "",
@@ -1320,7 +3549,8 @@
         "Proteinli olsun istersen yanına 1 küçük kâse yoğurt",
         "Hurma yerine 2 kuru kayısı",
         "Armut yerine elma"
-      ]
+      ],
+      "foto": "armut-uzum-hurma"
     },
     {
       "id": "avokado-meyve",
@@ -1337,27 +3567,47 @@
         {
           "besin": "avokado",
           "miktar": 70,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            50,
+            49
+          ]
         },
         {
           "besin": "muz",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            38,
+            37
+          ]
         },
         {
           "besin": "bogurtlen",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            56,
+            32
+          ]
         },
         {
           "besin": "yaban-mersini",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            70,
+            53
+          ]
         },
         {
           "besin": "cilek",
           "miktar": 50,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            31,
+            55
+          ]
         }
       ],
       "ekstra": "Birkaç damla limon",
@@ -1370,7 +3620,8 @@
         "Muz yerine kivi",
         "Avokado yerine 2 yemek kaşığı süzme yoğurt",
         "Üstüne bir tutam tarçın"
-      ]
+      ],
+      "foto": "avokado-meyve"
     },
     {
       "id": "meyve-salatasi",
@@ -1418,6 +3669,124 @@
       ]
     },
     {
+      "id": "humus-sebze",
+      "ad": "Humus ve Sebze Çubukları",
+      "ogun": "ara",
+      "ozet": "Kremamsı humus ile havuç, salatalık, kırmızı biber ve kereviz çubukları. Çıtır, lifli ve doyurucu bir ara öğün.",
+      "sure": 10,
+      "etiketler": [
+        "vegan",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "humus",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            63,
+            55
+          ]
+        },
+        {
+          "besin": "havuc",
+          "miktar": 60,
+          "birim": "g",
+          "parca": "Sebze çubukları",
+          "nokta": [
+            30,
+            50
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 60,
+          "birim": "g",
+          "parca": "Sebze çubukları",
+          "nokta": [
+            30,
+            50
+          ]
+        },
+        {
+          "besin": "kirmizi-biber",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Sebze çubukları",
+          "nokta": [
+            30,
+            50
+          ]
+        },
+        {
+          "besin": "kereviz-sapi",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Sebze çubukları",
+          "nokta": [
+            30,
+            50
+          ]
+        }
+      ],
+      "ekstra": "Kırmızı tozbiber, kimyon, birkaç damla zeytinyağı, maydanoz",
+      "adimlar": [
+        "Havuç, salatalık, biber ve kereviz sapını parmak kalınlığında çubuklar halinde kes.",
+        "Humusu tabağa yayıp kaşığın arkasıyla ortasında çukur aç.",
+        "Ortasına birkaç damla zeytinyağı, tozbiber ve maydanoz ekle.",
+        "Sebzeleri humusun yanına diz."
+      ],
+      "alternatifler": [
+        "Humus yerine yoğurtlu haydari",
+        "Kereviz yerine turp ya da alabaş",
+        "Ev yapımı humusta tahini azaltarak yağı düşür"
+      ],
+      "foto": "humus-sebze"
+    },
+    {
+      "id": "elma-fistik-ezmesi",
+      "ad": "Elma ve Fıstık Ezmesi",
+      "ogun": "ara",
+      "ozet": "İnce dilimlenmiş elma, tarçın ve bir kaşık şekersiz fıstık ezmesi. Tatlı isteğini bastıran, hazırlaması bir dakikalık ara öğün.",
+      "sure": 3,
+      "etiketler": [
+        "vegan",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "elma",
+          "miktar": 130,
+          "birim": "g",
+          "nokta": [
+            40,
+            45
+          ]
+        },
+        {
+          "besin": "fistik-ezmesi",
+          "miktar": 15,
+          "birim": "g",
+          "nokta": [
+            68,
+            52
+          ]
+        }
+      ],
+      "ekstra": "Tarçın",
+      "adimlar": [
+        "Elmayı yıka, çekirdek evini çıkarıp ince dilimler halinde kes.",
+        "Dilimleri tabağa yelpaze gibi diz, üstüne tarçın serp.",
+        "Yanına bir yemek kaşığı fıstık ezmesi koy."
+      ],
+      "alternatifler": [
+        "Fıstık ezmesi yerine badem ezmesi",
+        "Elma yerine armut",
+        "Fıstık ezmesi yerine 10 g ceviz"
+      ],
+      "foto": "elma-fistik-ezmesi"
+    },
+    {
       "id": "yogurt-cilek",
       "ad": "Çilekli Yaban Mersinli Yoğurt",
       "ogun": "tatli",
@@ -1431,22 +3800,38 @@
         {
           "besin": "suzme-yogurt",
           "miktar": 150,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            64,
+            62
+          ]
         },
         {
           "besin": "cilek",
           "miktar": 80,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            40,
+            47
+          ]
         },
         {
           "besin": "yaban-mersini",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            35,
+            38
+          ]
         },
         {
           "besin": "bal",
           "miktar": 1,
-          "birim": "tk"
+          "birim": "tk",
+          "nokta": [
+            61,
+            42
+          ]
         }
       ],
       "ekstra": "",
@@ -1459,7 +3844,8 @@
         "Bal yerine tarçın",
         "Yoğurt yerine kefir (daha akışkan)",
         "Üstüne 1 yemek kaşığı granola"
-      ]
+      ],
+      "foto": "yogurt-cilek"
     },
     {
       "id": "cilek-bitter-cikolata",
@@ -1508,27 +3894,48 @@
         {
           "besin": "muz",
           "miktar": 120,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            38,
+            40
+          ]
         },
         {
           "besin": "yaban-mersini",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            47,
+            48
+          ]
         },
         {
           "besin": "cilek",
           "miktar": 40,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            55,
+            55
+          ]
         },
         {
           "besin": "yogurt",
           "miktar": 60,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            35,
+            68
+          ],
+          "parca": "Smoothie"
         },
         {
           "besin": "granola",
           "miktar": 20,
-          "birim": "g"
+          "birim": "g",
+          "nokta": [
+            61,
+            65
+          ]
         }
       ],
       "ekstra": "Gerekirse 1 yemek kaşığı süt",
@@ -1541,7 +3948,8 @@
         "Granola yerine yulaf ezmesi (daha az şeker)",
         "Yoğurt yerine kefir",
         "Üstüne chia tohumu"
-      ]
+      ],
+      "foto": "smoothie-kase"
     },
     {
       "id": "labneli-meyve",
@@ -1601,6 +4009,136 @@
         "Kiraz yerine üzüm",
         "Üstüne birkaç damla bal ya da tarçın"
       ]
+    },
+    {
+      "id": "balkabagi",
+      "ad": "Fırın Balkabağı, Ceviz ve Yoğurt",
+      "ogun": "tatli",
+      "ozet": "Şeker eklemeden fırında yumuşatılmış balkabağı dilimleri, tarçın ve kırık cevizle; yanında süzme yoğurt. Kabak tatlısının hafif hâli.",
+      "sure": 35,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "balkabagi",
+          "miktar": 150,
+          "birim": "g",
+          "parca": "Fırın balkabağı",
+          "nokta": [
+            38,
+            42
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "parca": "Fırın balkabağı",
+          "nokta": [
+            38,
+            42
+          ]
+        },
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            68,
+            53
+          ]
+        }
+      ],
+      "ekstra": "Tarçın",
+      "adimlar": [
+        "Balkabağını kabuğuyla kalın dilimler halinde kes, çekirdeklerini temizle.",
+        "Yağlı kâğıt serili tepside 190 °C fırında 25-30 dakika, yumuşayana kadar pişir.",
+        "Ilıyınca üstüne tarçın ve kırık ceviz serp.",
+        "Yanına süzme yoğurt koyarak servis et."
+      ],
+      "alternatifler": [
+        "Ceviz yerine fındık",
+        "Süzme yoğurt yerine kaymaksız yoğurt",
+        "Tatlı isteyenler için bir çay kaşığı pekmez"
+      ],
+      "foto": "balkabagi"
+    },
+    {
+      "id": "hurma-toplari",
+      "ad": "Hurma Topları ve Çilek",
+      "ogun": "tatli",
+      "ozet": "Hurma ve cevizle yapılan, kakao ve hindistan cevizine bulanmış dört küçük top; yanında taze çilek. Şeker eklenmemiş bir tatlı.",
+      "sure": 15,
+      "etiketler": [
+        "vegan",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "hurma",
+          "miktar": 40,
+          "birim": "g",
+          "parca": "Hurma topları",
+          "nokta": [
+            44,
+            49
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 12,
+          "birim": "g",
+          "parca": "Hurma topları",
+          "nokta": [
+            44,
+            49
+          ]
+        },
+        {
+          "besin": "kakao",
+          "miktar": 3,
+          "birim": "g",
+          "parca": "Hurma topları",
+          "nokta": [
+            44,
+            49
+          ]
+        },
+        {
+          "besin": "hindistan-cevizi",
+          "miktar": 4,
+          "birim": "g",
+          "parca": "Hurma topları",
+          "nokta": [
+            44,
+            49
+          ]
+        },
+        {
+          "besin": "cilek",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            66,
+            57
+          ]
+        }
+      ],
+      "ekstra": "Bir tutam tarçın",
+      "adimlar": [
+        "Hurmaların çekirdeğini çıkar; sertse 10 dakika ılık suda beklet.",
+        "Hurma, ceviz ve kakaoyu rondoda macun kıvamına gelene kadar çek.",
+        "Karışımdan dört ceviz büyüklüğünde top yuvarla; ikisini kakaoya, ikisini hindistan cevizine bula.",
+        "Buzdolabında 15 dakika dinlendir, çilekle servis et."
+      ],
+      "alternatifler": [
+        "Ceviz yerine badem ya da fındık",
+        "Çilek yerine ahududu veya mandalina",
+        "Hindistan cevizi yerine dövülmüş antep fıstığı"
+      ],
+      "foto": "hurma-toplari"
     }
   ]
 }

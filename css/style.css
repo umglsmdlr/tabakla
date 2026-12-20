@@ -666,19 +666,30 @@ a:hover {
 }
 
 .card-visual {
-  display: grid;
-  place-items: center;
-  padding: 2.8rem 1.4rem 0.6rem;
-  background: radial-gradient(circle at 50% 58%, var(--paper-deep), var(--card) 72%);
+  overflow: hidden;
+  background: #eeece8;
 }
 
 .card-visual .plate-stage {
-  width: min(100%, 230px);
-  transition: transform 0.5s var(--ease);
+  width: 100%;
 }
 
-.recipe-card:hover .card-visual .plate-stage {
-  transform: rotate(-4deg) scale(1.03);
+.card-visual .plate-photo {
+  transition: transform 0.6s var(--ease);
+}
+
+.recipe-card:hover .card-visual .plate-photo {
+  transform: scale(1.04);
+}
+
+/* Kartta işaretler yalnızca kartın üzerine gelince görünür */
+.card-visual .plate-spot {
+  opacity: 0;
+}
+
+.recipe-card:hover .card-visual .plate-spot,
+.card-visual .plate-spot:focus-visible {
+  opacity: 1;
 }
 
 .card-body {
@@ -740,40 +751,96 @@ a:hover {
   color: var(--ink);
 }
 
-/* Tabak çizimi: her tabak aynı SVG tabaktır, yalnızca içerik değişir */
+/* Tabak görseli: her tabak aynı beyaz tabak ve mermer zeminde çekilmiş gerçek fotoğraftır */
 .plate-stage {
   position: relative;
   width: 100%;
   aspect-ratio: 1;
-  animation: plate-in 0.7s var(--ease) both;
+  animation: plate-in 0.6s var(--ease) both;
 }
 
-.plate-art {
+.plate-photo {
   display: block;
   width: 100%;
   height: 100%;
-  overflow: visible;
+  object-fit: cover;
+  background: #eeece8;
 }
 
-.plate-art .food {
+/* Besin işareti: fotoğraftaki besinin üstünde duran küçük halka */
+.plate-spot {
+  position: absolute;
+  z-index: 3;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: rgba(31, 41, 32, 0.45);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
   cursor: pointer;
-  outline: none;
-  transition: opacity 0.25s var(--ease), filter 0.25s var(--ease);
+  transform: translate(-50%, -50%);
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), background 0.25s var(--ease);
 }
 
-/* Bir besinin üzerine gelince diğerleri soluklaşır */
-.plate-art.is-hovering .food {
-  opacity: 0.35;
+.plate-spot::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  background: #ffffff;
 }
 
-.plate-art .food.is-active {
-  opacity: 1;
-  filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.35));
+.plate-spot::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  animation: spot-pulse 2.4s ease-out infinite;
 }
 
-.plate-art .food:focus-visible .food-area {
-  stroke: var(--accent);
-  stroke-width: 4;
+.plate-spot:hover,
+.plate-spot.is-active {
+  background: var(--accent);
+  transform: translate(-50%, -50%) scale(1.2);
+}
+
+.plate-spot:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Bir işaret açıkken diğerleri soluklaşır */
+.plate-stage.is-hovering .plate-spot:not(.is-active) {
+  opacity: 0.45;
+}
+
+@keyframes spot-pulse {
+  from {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.9);
+  }
+}
+
+/* Henüz tabak seçilmemiş bölme */
+.plate-stage--empty {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #eeece8;
+}
+
+.plate-empty {
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  border: 2px dashed var(--line);
+  background: #fbfaf7;
 }
 
 .plate-tip {
@@ -812,8 +879,12 @@ a:hover {
 @keyframes plate-in {
   from {
     opacity: 0;
-    transform: rotate(-70deg) scale(0.85);
   }
+}
+
+.plate-tip .tip-items {
+  font-size: 0.75rem;
+  opacity: 0.9;
 }
 
 .swatch {
@@ -1383,6 +1454,17 @@ input[type="checkbox"] {
 .plate-stage--small {
   flex: none;
   width: 96px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+/* Küçük tabakta mermer kenarlar kırpılır, yalnızca tabak görünür */
+.plate-stage--small .plate-photo {
+  transform: scale(1.32);
+}
+
+.plate-stage--small .plate-spot {
+  display: none;
 }
 
 .slot-info {
@@ -2023,4 +2105,9 @@ input[type="checkbox"] {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Tarif sayfasındaki büyük tabak fotoğrafı */
+.plate-stage--large .plate-photo {
+  border-radius: 18px;
 }

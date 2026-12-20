@@ -45,6 +45,8 @@ window.Tabakla = window.Tabakla || {};
         if (!data || !Array.isArray(data.tarifler)) {
           throw new Error("Veri dosyasının biçimi hatalı");
         }
+        // Yalnızca fotoğrafı hazır olan tabaklar listelenir
+        data.tarifler = data.tarifler.filter((plate) => plate.foto);
         // Tabakların kalori ve makrolarını besin tablosundan hesapla
         return app.enrichPlates ? app.enrichPlates(data) : data;
       })();
@@ -150,11 +152,11 @@ window.Tabakla = window.Tabakla || {};
 
     const visual = document.createElement("div");
     visual.className = "card-visual";
-    // Profil girildiyse değerler ve tabak çizimi kişinin öğün hedefine göre ölçeklenmiş porsiyonu gösterir
+    // Profil girildiyse değerler ve tabaktaki gramajlar kişinin öğün hedefine göre ölçeklenmiş porsiyonu gösterir
     const targets = app.currentTargets ? app.currentTargets() : null;
     const portion = app.personalize(recipe, targets);
     const values = portion.totals;
-    visual.append(app.createPlateArt(portion.components, { label: recipe.ad }));
+    visual.append(app.createPlatePhoto(portion.components, { label: recipe.ad, photo: recipe.foto }));
 
     const body = document.createElement("div");
     body.className = "card-body";
