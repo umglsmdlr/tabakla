@@ -1743,6 +1743,23 @@ input[type="checkbox"] {
   margin: 0;
 }
 
+.footer-text {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.footer-author {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+/* Ad, "Hazırlayan" kelimesiyle aynı boyut, kalınlık ve renkte */
+.footer-author strong {
+  font: inherit;
+  color: inherit;
+}
+
 .footer-links {
   display: flex;
   flex-wrap: wrap;
