@@ -114,10 +114,30 @@ body::before {
   height: 1.15em;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.8;
+  stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
   vertical-align: -0.2em;
+}
+
+/* "Tüm tabakları gör" bağlantısı: simge + metin + ok */
+.see-all {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.see-all .icon {
+  width: 1.35em;
+  height: 1.35em;
+}
+
+.see-all span {
+  transition: transform 0.25s var(--ease);
+}
+
+.see-all:hover span {
+  transform: translateX(3px);
 }
 
 main {
@@ -668,6 +688,19 @@ a:hover {
 
 .meal-tab[aria-selected="true"] {
   color: var(--on-accent);
+}
+
+.meal-tab .icon {
+  color: var(--accent);
+  transition: color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.meal-tab:hover .icon {
+  transform: rotate(-10deg) scale(1.12);
+}
+
+.meal-tab[aria-selected="true"] .icon {
+  color: inherit;
 }
 
 .tab-light {
