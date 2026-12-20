@@ -1695,6 +1695,30 @@ input[type="checkbox"] {
   color: var(--ink-soft);
 }
 
+/* Gönderim hatası: gönder butonunun hemen altında */
+.form-error {
+  margin: 1rem 0 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--danger);
+  border-radius: var(--radius-sm);
+  color: var(--danger);
+  font-size: 0.92rem;
+}
+
+/* Bot tuzağı: ekranda ve ekran okuyucuda görünmez */
+.bot-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: progress;
+}
+
 .form-success {
   padding: 1rem 1.2rem;
   border: 1px solid var(--success);

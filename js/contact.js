@@ -1,11 +1,19 @@
 // İletişim formu: JavaScript ile doğrulama, alan yanında hata mesajları,
-// localStorage'da taslak saklama ve başarılı gönderim bildirimi.
+// localStorage'da taslak saklama ve mesajı fetch ile e-postaya gönderme.
 (function setupContactForm() {
   const DRAFT_KEY = "tabakla-iletisim-taslak";
+  // Mesajlar Web3Forms servisi aracılığıyla site sahibinin e-postasına iletilir.
+  // Bu anahtar herkese açık olacak şekilde tasarlanmıştır; yalnızca mesajın hangi
+  // adrese gideceğini belirtir.
+  const SEND_URL = "https://api.web3forms.com/submit";
+  const ACCESS_KEY = "d0da776f-aff6-4a89-8ba3-70a9b864fd14";
   const MESSAGE_MAX = 500;
 
   const form = document.getElementById("iletisim-formu");
   const successBox = document.getElementById("form-basari");
+  const sendError = document.getElementById("gonderim-hata");
+  const submitButton = document.getElementById("gonder-butonu");
+  const botField = form.querySelector(".bot-field");
   const draftNote = document.getElementById("taslak-notu");
   const messageCounter = document.getElementById("mesaj-sayac");
 
@@ -148,8 +156,61 @@
     }
   });
 
-  form.addEventListener("submit", (event) => {
+  const SUBJECT_NAMES = {
+    tabak: "Tabak önerisi",
+    hata: "Hata bildirimi",
+    soru: "Soru",
+    diger: "Diğer"
+  };
+
+  // Mesajı fetch ile gönderir; başarısız olursa hata fırlatır
+  async function sendMessage() {
+    if (!ACCESS_KEY) {
+      throw new Error("İletişim formu henüz ayarlanmadı.");
+    }
+    const topic = SUBJECT_NAMES[fields.konu.value] || fields.konu.value;
+    const response = await fetch(SEND_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        access_key: ACCESS_KEY,
+        subject: `Tabakla: ${topic}`,
+        from_name: "Tabakla iletişim formu",
+        name: fields.ad.value.trim(),
+        email: fields.eposta.value.trim(),
+        konu: topic,
+        message: fields.mesaj.value.trim(),
+        botcheck: botField.checked
+      })
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || `Sunucu yanıt vermedi (HTTP ${response.status})`);
+    }
+  }
+
+  function setSending(isSending) {
+    submitButton.disabled = isSending;
+    submitButton.textContent = isSending ? "Gönderiliyor…" : "Gönder";
+    form.setAttribute("aria-busy", String(isSending));
+  }
+
+  function resetForm() {
+    form.reset();
+    clearDraft();
+    touchedFields.clear();
+    Object.keys(fields).forEach((fieldName) => {
+      const wrapper = fields[fieldName].closest(".field");
+      wrapper.classList.remove("is-valid", "is-invalid");
+      fields[fieldName].removeAttribute("aria-invalid");
+    });
+    updateCounter();
+    draftNote.textContent = "";
+  }
+
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    sendError.hidden = true;
 
     const fieldNames = Object.keys(fields);
     fieldNames.forEach((name) => touchedFields.add(name));
@@ -164,20 +225,23 @@
 
     // Kullanıcının adı ekrana textContent ile yazılır (innerHTML kullanılmaz)
     const name = fields.ad.value.trim();
-    successBox.textContent = `Teşekkürler ${name}! Mesajını aldık, en kısa sürede ${fields.eposta.value.trim()} adresine dönüş yapacağız.`;
-    successBox.hidden = false;
+    const email = fields.eposta.value.trim();
 
-    form.reset();
-    clearDraft();
-    touchedFields.clear();
-    Object.keys(fields).forEach((fieldName) => {
-      const wrapper = fields[fieldName].closest(".field");
-      wrapper.classList.remove("is-valid", "is-invalid");
-      fields[fieldName].removeAttribute("aria-invalid");
-    });
-    updateCounter();
-    draftNote.textContent = "";
-    successBox.focus();
+    setSending(true);
+    try {
+      await sendMessage();
+      successBox.textContent = `Teşekkürler ${name}! Mesajın bize ulaştı, en kısa sürede ${email} adresine dönüş yapacağız.`;
+      successBox.hidden = false;
+      resetForm();
+      successBox.focus();
+    } catch (error) {
+      // Hata olursa yazılanlar silinmez, kullanıcı tekrar deneyebilir
+      sendError.textContent = `Mesaj gönderilemedi: ${error.message} Biraz sonra tekrar dene.`;
+      sendError.hidden = false;
+      successBox.hidden = true;
+    } finally {
+      setSending(false);
+    }
   });
 
   successBox.tabIndex = -1;

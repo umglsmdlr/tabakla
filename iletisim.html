@@ -88,15 +88,18 @@
             <div class="field field--wide">
               <label class="check-inline" for="onay">
                 <input type="checkbox" id="onay" name="onay" required aria-describedby="onay-hata">
-                Bilgilerimin yalnızca bu mesaja yanıt vermek için kullanılmasını kabul ediyorum.
+                Mesajımın e-postayla site sahibine iletilmesini ve bilgilerimin yalnızca bu mesaja yanıt vermek için kullanılmasını kabul ediyorum.
               </label>
               <p class="field-error" id="onay-hata" aria-live="polite"></p>
             </div>
           </div>
+          <!-- Botların doldurduğu gizli alan; gerçek kullanıcı görmez -->
+          <input type="checkbox" name="botcheck" class="bot-field" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-actions">
-            <button class="btn" type="submit">Gönder</button>
+            <button class="btn" type="submit" id="gonder-butonu">Gönder</button>
             <span class="draft-note" id="taslak-notu" aria-live="polite"></span>
           </div>
+          <p class="form-error" id="gonderim-hata" role="alert" hidden></p>
         </form>
         <div class="form-success" id="form-basari" role="status" hidden></div>
       </section>
