@@ -31,17 +31,41 @@ window.Tabakla = window.Tabakla || {};
     sut: "Süt ürünü"
   };
 
+  const BACKUP_URL = "js/data-yedek.js";
+
   let dataPromise = null;
+
+  // Sayfa dosyadan (file://) açıldığında tarayıcı fetch'e izin vermez.
+  // Bu durumda verinin kopyası script etiketiyle yüklenir.
+  function loadBackupData() {
+    if (app.yedekVeri) return Promise.resolve(app.yedekVeri);
+    return new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = BACKUP_URL;
+      script.addEventListener("load", () => {
+        if (app.yedekVeri) resolve(app.yedekVeri);
+        else reject(new Error("Yedek veri okunamadı"));
+      });
+      script.addEventListener("error", () => reject(new Error("Yedek veri dosyası bulunamadı")));
+      document.head.append(script);
+    });
+  }
+
+  async function fetchData() {
+    const response = await fetch(DATA_URL);
+    if (!response.ok) {
+      throw new Error(`Veri alınamadı (HTTP ${response.status})`);
+    }
+    return response.json();
+  }
 
   // data.json dosyasını bir kez çeker, sonraki çağrılarda aynı sonucu kullanır.
   async function loadRecipeData() {
     if (!dataPromise) {
       dataPromise = (async () => {
-        const response = await fetch(DATA_URL);
-        if (!response.ok) {
-          throw new Error(`Veri alınamadı (HTTP ${response.status})`);
-        }
-        const data = await response.json();
+        const fromFile = location.protocol === "file:";
+        // Yedek nesnenin kendisi değişmesin diye kopyası kullanılır
+        const data = fromFile ? structuredClone(await loadBackupData()) : await fetchData();
         if (!data || !Array.isArray(data.tarifler)) {
           throw new Error("Veri dosyasının biçimi hatalı");
         }
