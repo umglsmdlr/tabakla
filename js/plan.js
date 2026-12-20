@@ -75,6 +75,11 @@
     platePlaceholder.dataset.role = "plate";
     const title = document.createElement("h2");
     title.textContent = slot.name;
+    const slotIcon = app.icon(slot.id);
+    if (slotIcon) {
+      slotIcon.setAttribute("class", "icon slot-icon");
+      title.prepend(slotIcon);
+    }
     head.append(platePlaceholder, title);
 
     const label = document.createElement("label");

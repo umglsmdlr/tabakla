@@ -103,6 +103,7 @@
       chip.textContent = meal.ad;
       mealChips.append(chip);
     });
+    app.decorateMealButtons(mealChips);
   }
 
   // ---------- Olaylar ----------

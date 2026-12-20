@@ -273,14 +273,17 @@
   function renderRecipe(recipe) {
     document.title = `${recipe.ad} — Tabakla`;
 
-    document.getElementById("tarif-ogun").textContent = app.MEAL_NAMES[recipe.ogun] || recipe.ogun;
+    const mealLabel = document.getElementById("tarif-ogun");
+    mealLabel.textContent = app.MEAL_NAMES[recipe.ogun] || recipe.ogun;
+    const mealIcon = app.icon(recipe.ogun);
+    if (mealIcon) mealLabel.prepend(mealIcon);
     document.getElementById("tarif-baslik").textContent = recipe.ad;
     document.getElementById("tarif-ozet").textContent = recipe.ozet;
     document.getElementById("tarif-porsiyon").textContent =
       `1 kişilik · ${recipe.sure} dakikada hazır · gramajlar pişmiş/hazır hâl içindir`;
 
     const tagList = document.getElementById("tarif-etiketler");
-    tagList.replaceChildren(...recipe.etiketler.map((tagId) => app.createTag(app.TAG_NAMES[tagId] || tagId)));
+    tagList.replaceChildren(...recipe.etiketler.map((tagId) => app.createTag(app.TAG_NAMES[tagId] || tagId, tagId)));
 
 
     const swaps = recipe.alternatifler || [];

@@ -95,6 +95,31 @@ body {
   transition: background-color var(--speed) ease, color var(--speed) ease;
 }
 
+/* Sayfanın köşelerinde hafif pembe ve yeşil ışık lekeleri (süs) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(38rem 28rem at 92% -6%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%),
+    radial-gradient(30rem 24rem at -8% 38%, color-mix(in srgb, var(--food-sebze) 12%, transparent), transparent 70%);
+}
+
+/* Küçük çizgi simgeleri (js/icons.js) */
+.icon {
+  flex: none;
+  width: 1.15em;
+  height: 1.15em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -0.2em;
+}
+
 main {
   flex: 1;
 }
@@ -156,7 +181,9 @@ a:hover {
 }
 
 .eyebrow {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   font-family: var(--font-mono);
   font-size: 0.78rem;
   letter-spacing: 0.12em;
@@ -395,7 +422,9 @@ a:hover {
 }
 
 .tag {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   padding: 0.15rem 0.6rem;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -403,6 +432,32 @@ a:hover {
   font-size: 0.72rem;
   color: var(--ink-soft);
   white-space: nowrap;
+}
+
+/* Beslenme etiketleri kendi renkleriyle */
+.tag--vegan,
+.tag--vejetaryen,
+.tag--glutensiz,
+.tag--yuksek-protein {
+  border-color: color-mix(in srgb, var(--tag-color) 35%, transparent);
+  background: color-mix(in srgb, var(--tag-color) 12%, transparent);
+  color: color-mix(in srgb, var(--tag-color) 70%, var(--ink));
+}
+
+.tag--vegan {
+  --tag-color: #3f8a3a;
+}
+
+.tag--vejetaryen {
+  --tag-color: #7a9a2e;
+}
+
+.tag--glutensiz {
+  --tag-color: #b7791f;
+}
+
+.tag--yuksek-protein {
+  --tag-color: #c2553a;
 }
 
 .tag-list {
@@ -592,6 +647,10 @@ a:hover {
 .meal-tab {
   position: relative;
   z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
   flex: 1 0 auto;
   padding: 0.6rem 1.1rem;
   border: 0;
@@ -774,7 +833,7 @@ a:hover {
 .card-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.9rem;
+  gap: 0.35rem 0.8rem;
   font-family: var(--font-mono);
   font-size: 0.8rem;
   color: var(--ink-soft);
@@ -782,6 +841,16 @@ a:hover {
 
 .card-meta strong {
   color: var(--ink);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.meta-item .icon {
+  color: var(--accent);
 }
 
 .card-top {
@@ -1034,6 +1103,9 @@ input[type="checkbox"] {
 }
 
 .chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
   padding: 0.45rem 0.95rem;
   border: 1px solid var(--line);
   border-radius: 999px;
@@ -1045,13 +1117,28 @@ input[type="checkbox"] {
 }
 
 .chip:hover {
-  border-color: var(--ink);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.chip .icon {
+  color: var(--accent);
+  transition: transform 0.25s var(--ease), color 0.2s ease;
+}
+
+.chip:hover .icon {
+  transform: rotate(-10deg) scale(1.12);
 }
 
 .chip.is-active {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 6px 16px -8px var(--accent);
+}
+
+.chip.is-active .icon {
+  color: inherit;
 }
 
 .check-inline {
@@ -1502,8 +1589,15 @@ input[type="checkbox"] {
 }
 
 .slot-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
   font-size: 1.3rem;
   margin: 0;
+}
+
+.slot-icon {
+  color: var(--accent);
 }
 
 .plate-stage--small {
@@ -1543,6 +1637,13 @@ input[type="checkbox"] {
 .summary h2 {
   font-size: 1.5rem;
   margin: 0;
+}
+
+/* Koyu özet kutusunda bağlantı, kutunun yazı rengini kullanır (okunabilirlik) */
+.summary a {
+  color: inherit;
+  text-decoration-color: color-mix(in srgb, var(--accent) 60%, currentColor);
+  text-decoration-thickness: 2px;
 }
 
 .summary .total {

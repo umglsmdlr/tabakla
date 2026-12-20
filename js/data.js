@@ -137,11 +137,24 @@ window.Tabakla = window.Tabakla || {};
     return mealId === "tatli" ? "ara" : mealId;
   }
 
-  function createTag(text) {
+  // Etiket; simgesi varsa (vegan, glutensiz...) başına eklenir ve kendi rengini alır
+  function createTag(text, tagId) {
     const tag = document.createElement("li");
-    tag.className = "tag";
+    tag.className = tagId ? `tag tag--${tagId}` : "tag";
     tag.textContent = text;
+    const svg = tagId && app.icon ? app.icon(tagId) : null;
+    if (svg) tag.prepend(svg);
     return tag;
+  }
+
+  // Simge + metin içeren küçük bilgi parçası (kalori, protein, süre)
+  function createMetaItem(iconName, ...content) {
+    const item = document.createElement("span");
+    item.className = "meta-item";
+    const svg = app.icon ? app.icon(iconName) : null;
+    if (svg) item.append(svg);
+    item.append(...content);
+    return item;
   }
 
   function updateFavoriteButton(button, active) {
@@ -164,6 +177,8 @@ window.Tabakla = window.Tabakla || {};
     const mealTag = document.createElement("span");
     mealTag.className = "tag";
     mealTag.textContent = MEAL_NAMES[recipe.ogun] || recipe.ogun;
+    const mealIcon = app.icon ? app.icon(recipe.ogun) : null;
+    if (mealIcon) mealTag.prepend(mealIcon);
 
     const favButton = document.createElement("button");
     favButton.type = "button";
@@ -193,14 +208,11 @@ window.Tabakla = window.Tabakla || {};
 
     const meta = document.createElement("p");
     meta.className = "card-meta";
-    const calories = document.createElement("span");
     const caloriesValue = document.createElement("strong");
     caloriesValue.textContent = values.kalori;
-    calories.append(caloriesValue, " kcal");
-    const protein = document.createElement("span");
-    protein.textContent = `${values.protein} g protein`;
-    const time = document.createElement("span");
-    time.textContent = `${recipe.sure} dk`;
+    const calories = createMetaItem("kalori", caloriesValue, " kcal");
+    const protein = createMetaItem("protein", `${values.protein} g protein`);
+    const time = createMetaItem("sure", `${recipe.sure} dk`);
     meta.append(calories, protein, time);
     if (targets) {
       const personal = document.createElement("span");
@@ -212,7 +224,7 @@ window.Tabakla = window.Tabakla || {};
     const tags = document.createElement("ul");
     tags.className = "tag-list";
     tags.setAttribute("aria-label", "Etiketler");
-    recipe.etiketler.forEach((tagId) => tags.append(createTag(TAG_NAMES[tagId] || tagId)));
+    recipe.etiketler.forEach((tagId) => tags.append(createTag(TAG_NAMES[tagId] || tagId, tagId)));
 
     body.append(title, meta, tags);
     card.append(top, visual, body);
