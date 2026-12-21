@@ -978,6 +978,124 @@
       "yag": 0.2,
       "lif": 1.5,
       "birimler": {}
+    },
+    "findik": {
+      "ad": "Fındık",
+      "tur": "yag",
+      "kalori": 628,
+      "protein": 15.0,
+      "karbonhidrat": 16.7,
+      "yag": 60.8,
+      "lif": 9.7,
+      "birimler": {}
+    },
+    "cavdar-kraker": {
+      "ad": "Çavdar kraker",
+      "tur": "karb",
+      "kalori": 350,
+      "protein": 9.5,
+      "karbonhidrat": 66.0,
+      "yag": 2.0,
+      "lif": 15.0,
+      "birimler": {
+        "adet": 10
+      }
+    },
+    "ayva": {
+      "ad": "Fırın ayva",
+      "tur": "meyve",
+      "kalori": 57,
+      "protein": 0.4,
+      "karbonhidrat": 15.3,
+      "yag": 0.1,
+      "lif": 1.9,
+      "birimler": {}
+    },
+    "kuru-kayisi": {
+      "ad": "Kuru kayısı",
+      "tur": "meyve",
+      "kalori": 241,
+      "protein": 3.4,
+      "karbonhidrat": 62.6,
+      "yag": 0.5,
+      "lif": 7.3,
+      "birimler": {
+        "adet": 8
+      }
+    },
+    "antep-fistigi": {
+      "ad": "Antep fıstığı",
+      "tur": "yag",
+      "kalori": 560,
+      "protein": 20.0,
+      "karbonhidrat": 27.5,
+      "yag": 45.0,
+      "lif": 10.6,
+      "birimler": {}
+    },
+    "tereyagi": {
+      "ad": "Tereyağı",
+      "tur": "yag",
+      "kalori": 717,
+      "protein": 0.9,
+      "karbonhidrat": 0.1,
+      "yag": 81.0,
+      "lif": 0,
+      "birimler": {}
+    },
+    "biber-ezmesi": {
+      "ad": "Cevizli biber ezmesi",
+      "tur": "yag",
+      "kalori": 230,
+      "protein": 4.5,
+      "karbonhidrat": 15.0,
+      "yag": 17.0,
+      "lif": 4.0,
+      "birimler": {}
+    },
+    "labne": {
+      "ad": "Labne",
+      "tur": "sut",
+      "kalori": 175,
+      "protein": 7.5,
+      "karbonhidrat": 4.0,
+      "yag": 14.0,
+      "lif": 0,
+      "birimler": {}
+    },
+    "havuclu-kek": {
+      "ad": "Havuçlu cevizli yulaf keki",
+      "tur": "karb",
+      "kalori": 290,
+      "protein": 6.5,
+      "karbonhidrat": 38.0,
+      "yag": 12.0,
+      "lif": 3.5,
+      "birimler": {
+        "dilim": 60
+      }
+    },
+    "pirinc": {
+      "ad": "Pirinç (çiğ)",
+      "tur": "karb",
+      "kalori": 360,
+      "protein": 6.7,
+      "karbonhidrat": 79.0,
+      "yag": 0.6,
+      "lif": 1.3,
+      "birimler": {}
+    },
+    "mandalina": {
+      "ad": "Mandalina",
+      "tur": "meyve",
+      "kalori": 53,
+      "protein": 0.8,
+      "karbonhidrat": 13.3,
+      "yag": 0.3,
+      "lif": 1.8,
+      "birimler": {
+        "adet": 70
+      }
     }
   },
   "tarifler": [
@@ -4893,6 +5011,365 @@
       "foto": "incir-peynir"
     },
     {
+      "id": "mantar-dolmasi",
+      "ad": "Lorlu Fırın Mantar Dolması",
+      "ogun": "ara",
+      "ozet": "Lor peyniri ve maydanozla doldurulup fırında kızartılan kültür mantarları. Sıcak, tuzlu ve proteinli bir ara öğün.",
+      "sure": 20,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "mantar",
+          "miktar": 120,
+          "birim": "g",
+          "nokta": [
+            70,
+            62
+          ]
+        },
+        {
+          "besin": "lor",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            40,
+            28
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "nokta": [
+            33,
+            65
+          ]
+        }
+      ],
+      "ekstra": "Maydanoz, pul biber, karabiber",
+      "adimlar": [
+        "Fırını 200 °C'ye ısıt; mantarların saplarını çıkarıp şapkalarını nemli bezle sil.",
+        "Saplarını ince doğra; lor, kıyılmış maydanoz ve karabiberle karıştır.",
+        "Karışımı mantar şapkalarına doldur, üstüne zeytinyağı gezdir ve pul biber serp.",
+        "15 dakika, üstü hafif kızarana kadar pişir; ılık servis et."
+      ],
+      "alternatifler": [
+        "Lor yerine beyaz peynir (daha tuzlu)",
+        "İç harcına bir kaşık ıspanak ekle",
+        "Fırın yerine airfryer'da 10 dakika"
+      ],
+      "foto": "mantar-dolmasi"
+    },
+    {
+      "id": "salatalik-kayik",
+      "ad": "Ton Balıklı Salatalık Kayıkları",
+      "ogun": "ara",
+      "ozet": "Ortası oyulan salatalıkların içine yoğurtlu ton balığı ve mısır. Pişirmeden, beş dakikada hazır serin bir ara öğün.",
+      "sure": 5,
+      "etiketler": [
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "salatalik",
+          "miktar": 150,
+          "birim": "g",
+          "nokta": [
+            30,
+            68
+          ]
+        },
+        {
+          "besin": "ton-baligi",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            40,
+            30
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            68,
+            38
+          ]
+        },
+        {
+          "besin": "misir",
+          "miktar": 15,
+          "birim": "g",
+          "nokta": [
+            57,
+            64
+          ]
+        }
+      ],
+      "ekstra": "Dereotu, limon suyu, karabiber",
+      "adimlar": [
+        "Salatalıkları uzunlamasına ikiye kes, ortalarını çay kaşığıyla oy.",
+        "Ton balığını süzüp yoğurt, limon suyu ve karabiberle ez.",
+        "Karışımı salatalık kayıklarına doldur.",
+        "Üstüne mısır taneleri ve kıyılmış dereotu serpip hemen servis et."
+      ],
+      "alternatifler": [
+        "Ton balığı yerine haşlanmış tavuk göğsü",
+        "Yoğurt yerine lor (daha koyu dolgu)",
+        "Mısır yerine nar taneleri"
+      ],
+      "foto": "salatalik-kayik"
+    },
+    {
+      "id": "biber-ezmesi",
+      "ad": "Cevizli Biber Ezmesi ve Sebze",
+      "ogun": "ara",
+      "ozet": "Közlenmiş kırmızı biber ve cevizle hazırlanan biber ezmesi; yanında salatalık, havuç çubukları ve bir çavdar kraker.",
+      "sure": 10,
+      "etiketler": [
+        "vegan"
+      ],
+      "bilesenler": [
+        {
+          "besin": "biber-ezmesi",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            55,
+            45
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            23,
+            42
+          ]
+        },
+        {
+          "besin": "havuc",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            62,
+            70
+          ]
+        },
+        {
+          "besin": "cavdar-kraker",
+          "miktar": 1,
+          "birim": "adet",
+          "nokta": [
+            24,
+            65
+          ]
+        }
+      ],
+      "ekstra": "Kimyon, pul biber, birkaç damla nar ekşisi",
+      "adimlar": [
+        "Közlenmiş biberlerin kabuğunu soyup çekirdeklerini ayıkla.",
+        "Biberi ceviz, kimyon, pul biber ve nar ekşisiyle rondoda iri dokulu çek.",
+        "Salatalık ve havucu parmak boyunda çubuklar hâlinde kes.",
+        "Ezmeyi tabağa al, sebzeler ve krakerle birlikte servis et."
+      ],
+      "alternatifler": [
+        "Kraker yerine yarım dilim tam buğday ekmeği",
+        "Biber ezmesi yerine humus",
+        "Havuç yerine kereviz sapı"
+      ],
+      "foto": "biber-ezmesi"
+    },
+    {
+      "id": "lavas-rulo",
+      "ad": "Ispanaklı Labneli Lavaş Rulo",
+      "ogun": "ara",
+      "ozet": "Tam buğday lavaşa sürülen labne, taze ıspanak, rendelenmiş havuç ve kırmızı biberle sarılıp dilimlenen renkli rulolar.",
+      "sure": 10,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "lavas",
+          "miktar": 0.5,
+          "birim": "adet",
+          "nokta": [
+            40,
+            78
+          ]
+        },
+        {
+          "besin": "labne",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            50,
+            55
+          ]
+        },
+        {
+          "besin": "ispanak",
+          "miktar": 20,
+          "birim": "g",
+          "nokta": [
+            29,
+            62
+          ]
+        },
+        {
+          "besin": "havuc",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            70,
+            36
+          ]
+        },
+        {
+          "besin": "kirmizi-biber",
+          "miktar": 20,
+          "birim": "g",
+          "nokta": [
+            72,
+            58
+          ]
+        }
+      ],
+      "ekstra": "Bir tutam kekik",
+      "adimlar": [
+        "Lavaşın yarısını düz bir zemine ser, labneyi ince bir kat hâlinde sür.",
+        "Ispanak yapraklarını, rendelenmiş havucu ve ince doğranmış kırmızı biberi diz.",
+        "Lavaşı sıkıca rulo yap, streç filme sarıp 10 dakika buzdolabında beklet.",
+        "Keskin bir bıçakla 2 cm'lik dilimler hâlinde kesip servis et."
+      ],
+      "alternatifler": [
+        "Labne yerine humus (vegan)",
+        "Lavaş yerine tam buğday tortilla",
+        "İçine birkaç dilim hindi füme ekleyerek proteini artır"
+      ],
+      "foto": "lavas-rulo"
+    },
+    {
+      "id": "tatli-patates-cips",
+      "ad": "Fırın Tatlı Patates Cipsi ve Yoğurtlu Dip",
+      "ogun": "ara",
+      "ozet": "İnce dilimlenip fırında çıtırlaşan tatlı patatesler; yanında dereotlu süzme yoğurt. Cips isteğine hafif bir cevap.",
+      "sure": 30,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "tatli-patates",
+          "miktar": 100,
+          "birim": "g",
+          "nokta": [
+            40,
+            55
+          ]
+        },
+        {
+          "besin": "zeytinyagi",
+          "miktar": 1,
+          "birim": "tk",
+          "nokta": [
+            68,
+            39
+          ]
+        },
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            74,
+            45
+          ]
+        }
+      ],
+      "ekstra": "Kırmızı toz biber, dereotu, tuz",
+      "adimlar": [
+        "Fırını 180 °C'ye ısıt; tatlı patatesi kabuğuyla birlikte çok ince dilimle.",
+        "Dilimleri zeytinyağı, tuz ve toz biberle harmanla, yağlı kâğıda tek kat diz.",
+        "20-25 dakika, kenarları kızarıp çıtırlaşana kadar pişir; arada bir çevir.",
+        "Süzme yoğurdu kıyılmış dereotuyla karıştırıp cipslerin yanında servis et."
+      ],
+      "alternatifler": [
+        "Tatlı patates yerine pancar dilimleri",
+        "Yoğurt dip yerine humus",
+        "Toz biber yerine tarçın (tatlı versiyon)"
+      ],
+      "foto": "tatli-patates-cips"
+    },
+    {
+      "id": "kraker-lor",
+      "ad": "Lorlu Çavdar Kraker ve Sebze",
+      "ogun": "ara",
+      "ozet": "İki çavdar krakerin üstünde kekikli lor peyniri; yanında çeri domates ve salatalık. Lifli, proteinli ve çıtır.",
+      "sure": 5,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "cavdar-kraker",
+          "miktar": 2,
+          "birim": "adet",
+          "nokta": [
+            25,
+            70
+          ]
+        },
+        {
+          "besin": "lor",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            48,
+            40
+          ]
+        },
+        {
+          "besin": "domates",
+          "miktar": 70,
+          "birim": "g",
+          "nokta": [
+            75,
+            34
+          ]
+        },
+        {
+          "besin": "salatalik",
+          "miktar": 70,
+          "birim": "g",
+          "nokta": [
+            70,
+            68
+          ]
+        }
+      ],
+      "ekstra": "Kuru kekik, karabiber",
+      "adimlar": [
+        "Lor peynirini çatalla ezip kekik ve karabiberle karıştır.",
+        "Karışımı iki çavdar krakerin üstüne bolca yay.",
+        "Çeri domatesleri ikiye, salatalığı halka halka kes.",
+        "Krakerleri sebzelerle birlikte hemen servis et ki yumuşamasın."
+      ],
+      "alternatifler": [
+        "Lor yerine labne",
+        "Çavdar kraker yerine 1 dilim tam buğday ekmeği",
+        "Üstüne birkaç dilim zeytin ekle"
+      ],
+      "foto": "kraker-lor"
+    },
+    {
       "id": "yogurt-cilek",
       "ad": "Çilekli Yaban Mersinli Yoğurt",
       "ogun": "tatli",
@@ -5318,6 +5795,649 @@
         "Hamura bir kaşık fıstık ezmesi ekleyerek proteini artır"
       ],
       "foto": "yulaf-kurabiye"
+    },
+    {
+      "id": "muz-dondurma",
+      "ad": "Muzlu Fındıklı Dondurma",
+      "ogun": "tatli",
+      "ozet": "Sadece dondurulmuş muzdan yapılan kremamsı dondurma; üstünde kavrulmuş fındık ve kakao çekirdeği. Şeker eklenmez.",
+      "sure": 5,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "muz",
+          "miktar": 120,
+          "birim": "g",
+          "nokta": [
+            32,
+            55
+          ]
+        },
+        {
+          "besin": "sut",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            68,
+            68
+          ]
+        },
+        {
+          "besin": "findik",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            63,
+            33
+          ]
+        },
+        {
+          "besin": "kakao-cekirdegi",
+          "miktar": 5,
+          "birim": "g",
+          "nokta": [
+            59,
+            62
+          ]
+        }
+      ],
+      "adimlar": [
+        "Olgun muzları halka halka doğrayıp en az 4 saat dondur.",
+        "Donmuş muzları sütle birlikte rondoda pürüzsüz kıvama gelene kadar çek.",
+        "Dondurma kaşığıyla iki top yapıp kaseye al.",
+        "Üstüne iri kırılmış fındık ve kakao çekirdeği serpip hemen servis et."
+      ],
+      "alternatifler": [
+        "Süt yerine badem sütü (vegan)",
+        "Fındık yerine ceviz",
+        "Çekerken bir tatlı kaşığı kakao ekleyerek çikolatalı yap"
+      ],
+      "foto": "muz-dondurma"
+    },
+    {
+      "id": "havuclu-kek",
+      "ad": "Havuçlu Cevizli Yulaf Keki",
+      "ogun": "tatli",
+      "ozet": "Rendelenmiş havuç, ceviz ve yulafla yapılan nemli bir dilim ev keki; yanında tarçınlı süzme yoğurt.",
+      "sure": 45,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "havuclu-kek",
+          "miktar": 1,
+          "birim": "dilim",
+          "nokta": [
+            38,
+            58
+          ]
+        },
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            68,
+            30
+          ]
+        }
+      ],
+      "ekstra": "Tarçın",
+      "adimlar": [
+        "Fırını 175 °C'ye ısıt; havucu ince rendele.",
+        "Yulaf unu, yumurta, az bal, tarçın, kabartma tozu ve havucu karıştır; kırılmış cevizi ekle.",
+        "Kek kalıbına dök, 35-40 dakika kürdan kuru çıkana kadar pişir.",
+        "Soğuyunca bir dilim kes, yanına süzme yoğurt koyup tarçın serp."
+      ],
+      "alternatifler": [
+        "Ceviz yerine fındık",
+        "Süzme yoğurt yerine labne",
+        "Hamura bir avuç kuru üzüm ekle"
+      ],
+      "foto": "havuclu-kek"
+    },
+    {
+      "id": "kayisi-tatlisi",
+      "ad": "Cevizli Kuru Kayısı Tatlısı",
+      "ogun": "tatli",
+      "ozet": "Haşlanıp yumuşayan kuru kayısıların içine kaymak yerine süzme yoğurt ve ceviz; üstünde toz antep fıstığı.",
+      "sure": 20,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "kuru-kayisi",
+          "miktar": 5,
+          "birim": "adet",
+          "nokta": [
+            25,
+            37
+          ]
+        },
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            33,
+            68
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            34,
+            40
+          ]
+        },
+        {
+          "besin": "antep-fistigi",
+          "miktar": 3,
+          "birim": "g",
+          "nokta": [
+            22,
+            52
+          ]
+        }
+      ],
+      "ekstra": "Birkaç damla limon suyu",
+      "adimlar": [
+        "Kuru kayısıları bir gece suda beklet, ertesi gün aynı suyla 10 dakika haşla.",
+        "Süzüp soğumaya bırak, her birini yandan açarak cep oluştur.",
+        "Ceplere birer çay kaşığı süzme yoğurt ve bir parça ceviz koy.",
+        "Üstüne toz antep fıstığı serpip soğuk servis et."
+      ],
+      "alternatifler": [
+        "Süzme yoğurt yerine lor",
+        "Ceviz yerine badem",
+        "Haşlama suyuna bir çubuk tarçın ekle"
+      ],
+      "foto": "kayisi-tatlisi"
+    },
+    {
+      "id": "yogurt-kabugu",
+      "ad": "Çilekli Donuk Yoğurt Kabuğu",
+      "ogun": "tatli",
+      "ozet": "Tepsiye yayılıp çilek, yaban mersini ve bademle dondurulan süzme yoğurt; parçalara kırılarak servis edilir.",
+      "sure": 10,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 120,
+          "birim": "g",
+          "nokta": [
+            28,
+            62
+          ]
+        },
+        {
+          "besin": "cilek",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            33,
+            32
+          ]
+        },
+        {
+          "besin": "yaban-mersini",
+          "miktar": 30,
+          "birim": "g",
+          "nokta": [
+            70,
+            32
+          ]
+        },
+        {
+          "besin": "bal",
+          "miktar": 1,
+          "birim": "tk",
+          "nokta": [
+            50,
+            45
+          ]
+        },
+        {
+          "besin": "badem",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            42,
+            24
+          ]
+        }
+      ],
+      "adimlar": [
+        "Süzme yoğurdu balla karıştırıp yağlı kâğıt serili tepsiye 1 cm kalınlığında yay.",
+        "Üstüne dilimlenmiş çilek, yaban mersini ve şerit bademi bastırarak diz.",
+        "En az 3 saat, tamamen donana kadar dondurucuda beklet.",
+        "Elle ya da bıçakla parçalara kır; erimeden hemen servis et."
+      ],
+      "alternatifler": [
+        "Bal yerine birkaç damla vanilya",
+        "Badem yerine kabak çekirdeği",
+        "Çilek yerine nar taneleri"
+      ],
+      "foto": "yogurt-kabugu"
+    },
+    {
+      "id": "hurma-dolmasi",
+      "ad": "Cevizli Hurma Dolması",
+      "ogun": "tatli",
+      "ozet": "Fıstık ezmesi ve cevizle doldurulan hurmalar, üstünde ince bitter çikolata çizgileri; yanında mandalina dilimleri.",
+      "sure": 10,
+      "etiketler": [
+        "vegan",
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "hurma",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            30,
+            38
+          ]
+        },
+        {
+          "besin": "fistik-ezmesi",
+          "miktar": 5,
+          "birim": "g",
+          "nokta": [
+            50,
+            52
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            27,
+            60
+          ]
+        },
+        {
+          "besin": "bitter-cikolata",
+          "miktar": 5,
+          "birim": "g",
+          "nokta": [
+            43,
+            73
+          ]
+        },
+        {
+          "besin": "mandalina",
+          "miktar": 1,
+          "birim": "adet",
+          "nokta": [
+            75,
+            45
+          ]
+        }
+      ],
+      "adimlar": [
+        "Hurmaları uzunlamasına yarıp çekirdeklerini çıkar.",
+        "İçlerine birer çay kaşığı fıstık ezmesi ve birer parça ceviz yerleştir.",
+        "Bitter çikolatayı benmari usulü erit, hurmaların üstüne ince çizgiler hâlinde gezdir.",
+        "Çikolata donunca mandalina dilimleriyle servis et."
+      ],
+      "alternatifler": [
+        "Fıstık ezmesi yerine tahin",
+        "Ceviz yerine badem",
+        "Mandalina yerine portakal dilimleri"
+      ],
+      "foto": "hurma-dolmasi"
+    },
+    {
+      "id": "elma-crumble",
+      "ad": "Elmalı Yulaf Crumble",
+      "ogun": "tatli",
+      "ozet": "Tarçınlı yumuşak elma parçalarının üstünde çıtır yulaf ve ceviz kırıntısı; yanında bir kaşık yoğurt.",
+      "sure": 35,
+      "etiketler": [
+        "vejetaryen"
+      ],
+      "bilesenler": [
+        {
+          "besin": "elma",
+          "miktar": 150,
+          "birim": "g",
+          "nokta": [
+            28,
+            58
+          ]
+        },
+        {
+          "besin": "yulaf",
+          "miktar": 25,
+          "birim": "g",
+          "parca": "Crumble",
+          "nokta": [
+            48,
+            50
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "parca": "Crumble",
+          "nokta": [
+            48,
+            50
+          ]
+        },
+        {
+          "besin": "tereyagi",
+          "miktar": 5,
+          "birim": "g",
+          "parca": "Crumble",
+          "nokta": [
+            48,
+            50
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            68,
+            32
+          ]
+        }
+      ],
+      "ekstra": "Tarçın, birkaç damla limon suyu",
+      "adimlar": [
+        "Fırını 180 °C'ye ısıt; elmayı küp doğrayıp tarçın ve limon suyuyla karıştır.",
+        "Elmaları küçük bir fırın kabına yay.",
+        "Yulafı, kırılmış cevizi ve tereyağını parmak uçlarınla ufalayıp elmaların üstüne serp.",
+        "25 dakika, üstü altın rengi olana kadar pişir; ılık hâlde yoğurtla servis et."
+      ],
+      "alternatifler": [
+        "Elma yerine armut",
+        "Tereyağı yerine hindistan cevizi yağı (vegan)",
+        "Yoğurt yerine süzme yoğurt"
+      ],
+      "foto": "elma-crumble"
+    },
+    {
+      "id": "chia-orman-meyvesi",
+      "ad": "Orman Meyveli Chia Puding",
+      "ogun": "tatli",
+      "ozet": "Sütte bir gece bekleyip koyulaşan chia tohumu; üstünde ahududu, yaban mersini ve ince bir bal çizgisi.",
+      "sure": 5,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "chia",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Chia puding",
+          "nokta": [
+            50,
+            72
+          ]
+        },
+        {
+          "besin": "sut",
+          "miktar": 150,
+          "birim": "g",
+          "parca": "Chia puding",
+          "nokta": [
+            50,
+            72
+          ]
+        },
+        {
+          "besin": "yogurt",
+          "miktar": 50,
+          "birim": "g",
+          "parca": "Chia puding",
+          "nokta": [
+            50,
+            72
+          ]
+        },
+        {
+          "besin": "ahududu",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            30,
+            40
+          ]
+        },
+        {
+          "besin": "yaban-mersini",
+          "miktar": 40,
+          "birim": "g",
+          "nokta": [
+            62,
+            42
+          ]
+        },
+        {
+          "besin": "bal",
+          "miktar": 1,
+          "birim": "tk",
+          "nokta": [
+            36,
+            62
+          ]
+        }
+      ],
+      "ekstra": "Birkaç damla vanilya",
+      "adimlar": [
+        "Chia tohumunu süt, yoğurt ve vanilyayla bir kavanozda karıştır.",
+        "10 dakika sonra tekrar karıştır ki topaklanmasın.",
+        "Kapağını kapatıp en az 4 saat ya da bir gece buzdolabında beklet.",
+        "Kaseye al; ahududu, yaban mersini ve balla süsleyip servis et."
+      ],
+      "alternatifler": [
+        "Süt yerine badem sütü",
+        "Bal yerine yarım ezilmiş muz",
+        "Orman meyveleri yerine kivi ve nar"
+      ],
+      "foto": "chia-orman-meyvesi"
+    },
+    {
+      "id": "ayva",
+      "ad": "Fırında Ayva ve Süzme Yoğurt",
+      "ogun": "tatli",
+      "ozet": "Karanfille fırında yumuşayıp kehribar rengine dönen ayva yarımları; üstünde ceviz, yanında süzme yoğurt.",
+      "sure": 50,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "ayva",
+          "miktar": 150,
+          "birim": "g",
+          "nokta": [
+            28,
+            50
+          ]
+        },
+        {
+          "besin": "ceviz",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            33,
+            64
+          ]
+        },
+        {
+          "besin": "suzme-yogurt",
+          "miktar": 50,
+          "birim": "g",
+          "nokta": [
+            68,
+            36
+          ]
+        }
+      ],
+      "ekstra": "Karanfil, tarçın",
+      "adimlar": [
+        "Fırını 180 °C'ye ısıt; ayvayı ikiye bölüp çekirdek yatağını oy.",
+        "Her yarıma bir karanfil batır, üstüne tarçın serp; kabın dibine yarım su bardağı su koy.",
+        "Üstünü folyoyla kapatıp 40 dakika, ayva yumuşayıp renk alana kadar pişir.",
+        "Ilınınca kırılmış ceviz serp, süzme yoğurtla servis et."
+      ],
+      "alternatifler": [
+        "Ayva yerine elma (daha kısa pişer)",
+        "Ceviz yerine antep fıstığı",
+        "Süzme yoğurt yerine lor"
+      ],
+      "foto": "ayva"
+    },
+    {
+      "id": "sutlac",
+      "ad": "Az Şekerli Fırın Sütlaç",
+      "ogun": "tatli",
+      "ozet": "Sütte ağır ağır pişen pirinç; şeker yerine bir kaşık bal, fırında kızaran üstünde tarçın.",
+      "sure": 50,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "sut",
+          "miktar": 200,
+          "birim": "g",
+          "nokta": [
+            35,
+            35
+          ]
+        },
+        {
+          "besin": "pirinc",
+          "miktar": 20,
+          "birim": "g",
+          "nokta": [
+            20,
+            62
+          ]
+        },
+        {
+          "besin": "bal",
+          "miktar": 1,
+          "birim": "tk",
+          "nokta": [
+            60,
+            55
+          ]
+        }
+      ],
+      "ekstra": "Tarçın, bir tutam tuz",
+      "adimlar": [
+        "Pirinci yıkayıp az suyla 10 dakika, suyunu çekene kadar haşla.",
+        "Sütü ekleyip kısık ateşte karıştırarak 20 dakika koyulaşana kadar pişir; balı ekle.",
+        "Fırına dayanıklı kaseye dök; kasenin dibine biraz su koyduğun tepsiye yerleştir.",
+        "Fırının üst ızgarasında üstü kızarana kadar pişir, soğuyunca tarçın serp."
+      ],
+      "alternatifler": [
+        "Bal yerine birkaç damla vanilya",
+        "Süt yerine yarısı badem sütü",
+        "Üstüne bir avuç fındık kırığı"
+      ],
+      "foto": "sutlac"
+    },
+    {
+      "id": "chia-kakao-muz",
+      "ad": "Kakaolu Chia Puding ve Muz",
+      "ogun": "tatli",
+      "ozet": "Kakaolu sütte koyulaşan chia puding; üstünde muz dilimleri ve kavrulmuş fındık. Çikolatalı tatlı isteğine lifli bir cevap.",
+      "sure": 5,
+      "etiketler": [
+        "vejetaryen",
+        "glutensiz"
+      ],
+      "bilesenler": [
+        {
+          "besin": "chia",
+          "miktar": 20,
+          "birim": "g",
+          "parca": "Kakaolu chia",
+          "nokta": [
+            50,
+            75
+          ]
+        },
+        {
+          "besin": "sut",
+          "miktar": 150,
+          "birim": "g",
+          "parca": "Kakaolu chia",
+          "nokta": [
+            50,
+            75
+          ]
+        },
+        {
+          "besin": "kakao",
+          "miktar": 5,
+          "birim": "g",
+          "parca": "Kakaolu chia",
+          "nokta": [
+            50,
+            75
+          ]
+        },
+        {
+          "besin": "muz",
+          "miktar": 60,
+          "birim": "g",
+          "nokta": [
+            30,
+            40
+          ]
+        },
+        {
+          "besin": "findik",
+          "miktar": 10,
+          "birim": "g",
+          "nokta": [
+            58,
+            50
+          ]
+        }
+      ],
+      "ekstra": "Bir tutam tarçın",
+      "adimlar": [
+        "Sütü kakaoyla pürüzsüz olana kadar çırp, chia tohumunu ekle.",
+        "10 dakika sonra bir kez daha karıştır.",
+        "En az 4 saat ya da bir gece buzdolabında beklet.",
+        "Kaseye al; muz dilimleri ve iri kırılmış fındıkla süsleyip servis et."
+      ],
+      "alternatifler": [
+        "Süt yerine badem sütü (vegan)",
+        "Fındık yerine ceviz",
+        "Muz yerine çilek"
+      ],
+      "foto": "chia-kakao-muz"
     }
   ]
 }
