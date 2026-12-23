@@ -92,14 +92,13 @@ img/                 logo ve tabak fotoğrafları
 
 Bu projede iki yapay zekâ aracı kullanılmıştır: Claude (Anthropic, Claude Code) ve Google Gemini.
 
-- **Nerede:** HTML, CSS ve JavaScript dosyalarının yazımı; tabak tariflerinin, besin değerlerinin ve besin işaretlerinin `data.json` dosyasına eklenmesi; simgeler ve animasyonlar; tarayıcı testleri, ekran görüntüleri ve bu README'nin taslağı Claude Code ile yapıldı. Tabak fotoğrafları Google Gemini'nin görsel üretme özelliğiyle üretildi.
-- **Nasıl:** Ödev belgesindeki gereksinimleri ve kendi isteklerimi vererek siteyi adım adım oluşturttum. Her değişikliği tarayıcıda deneyip kontrol ettim, beğenmediğim yerleri değiştirttim; commit'leri inceleyip onaylayarak attım.
+- **Nerede:** HTML, CSS ve JavaScript dosyalarının yazımı; tabak tariflerinin, besin değerlerinin ve besin işaretlerinin `data.json` dosyasına eklenmesi; simgeler ve animasyonlar; tarayıcı testleri, ekran görüntüleri ve bu README'nin taslağı Claude Code ile yapıldı. Besin değerleri USDA FoodData Central kayıtlarından alındı. Tabak fotoğrafları Google Gemini'nin görsel üretme özelliğiyle üretildi.
+- **Nasıl:** Ödev belgesindeki gereksinimleri ve kendi isteklerimi vererek siteyi adım adım oluşturttum. Her değişikliği tarayıcıda deneyip kontrol ettim, beğenmediğim yerleri değiştirttim; commit'leri inceleyip onaylayarak attırdım.
 - **Bana ait olanlar:**
   - Sitenin konusu (diyet tabağı fikirleri), adının seçimi ve sayfaların neler içereceği.
   - Tasarım yönü: toz pembe tema, gerçek tabak fotoğrafları, fareyle besinleri gösterme, kişiye özel kalori hesaplama.
   - Tabak fotoğraflarının oluşturulması: Her tabağı Gemini'de kendim ürettim. Tüm tabakların aynı tabak ve zeminde görünmesi için ortak bir başlangıç metni kullandım. Beğenmediğim görselleri yeniden ürettim ve her tabak için en iyi sürümü seçtim.
-  - Tariflerin araştırılması: Siteye eklenen tarifleri, malzemelerini ve besin değerlerini ayrıntılı olarak araştırıp kontrol ettim. Hangi tarifin ekleneceğine ben karar verdim ve gerektiğinde düzelttirdim.
+  - Tariflerin araştırılması: Siteye eklenen tarifleri araştırdım. Hangi tarifin ekleneceğine ben karar verdim ve gerektiğinde düzelttirdim.
   - Sitenin yayına alınması: Cloudflare Pages projesini oluşturup GitHub deposuna bağladım.
-  - Bu beyanın son hâli.
 
 Hazır şablon ya da başka bir projeden kopyalanmış kod kullanılmamıştır.

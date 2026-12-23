@@ -33,7 +33,8 @@
       "lif": 0,
       "birimler": {
         "adet": 50
-      }
+      },
+      "usda": 173424
     },
     "avokado": {
       "ad": "Avokado",
@@ -43,7 +44,8 @@
       "karbonhidrat": 8.5,
       "yag": 14.7,
       "lif": 6.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171705
     },
     "tam-bugday-ekmegi": {
       "ad": "Tam buğday ekmeği",
@@ -55,7 +57,8 @@
       "lif": 6.0,
       "birimler": {
         "dilim": 30
-      }
+      },
+      "usda": 172688
     },
     "cavdar-ekmegi": {
       "ad": "Çavdar ekmeği",
@@ -67,29 +70,32 @@
       "lif": 5.8,
       "birimler": {
         "dilim": 32
-      }
+      },
+      "usda": 172684
     },
     "kasar": {
       "ad": "Kaşar peyniri",
       "tur": "sut",
-      "kalori": 330,
-      "protein": 25.0,
+      "kalori": 403,
+      "protein": 27.0,
       "karbonhidrat": 1.5,
-      "yag": 25.0,
+      "yag": 32.0,
       "lif": 0,
       "birimler": {
         "dilim": 15
-      }
+      },
+      "usda": 581385
     },
     "beyaz-peynir": {
       "ad": "Beyaz peynir",
       "tur": "sut",
-      "kalori": 264,
+      "kalori": 265,
       "protein": 14.2,
-      "karbonhidrat": 4.1,
-      "yag": 21.3,
+      "karbonhidrat": 3.9,
+      "yag": 21.5,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173420
     },
     "salatalik": {
       "ad": "Salatalık",
@@ -99,7 +105,8 @@
       "karbonhidrat": 3.6,
       "yag": 0.1,
       "lif": 0.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168409
     },
     "domates": {
       "ad": "Domates",
@@ -109,17 +116,19 @@
       "karbonhidrat": 3.9,
       "yag": 0.2,
       "lif": 1.2,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170457
     },
     "kirmizi-biber": {
       "ad": "Kırmızı biber",
       "tur": "sebze",
-      "kalori": 31,
+      "kalori": 26,
       "protein": 1.0,
       "karbonhidrat": 6.0,
       "yag": 0.3,
       "lif": 2.1,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170108
     },
     "mor-lahana": {
       "ad": "Mor lahana",
@@ -129,7 +138,8 @@
       "karbonhidrat": 7.4,
       "yag": 0.2,
       "lif": 2.1,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169977
     },
     "brokoli": {
       "ad": "Brokoli",
@@ -139,7 +149,8 @@
       "karbonhidrat": 7.2,
       "yag": 0.4,
       "lif": 3.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169967
     },
     "ispanak": {
       "ad": "Ispanak",
@@ -149,7 +160,8 @@
       "karbonhidrat": 3.6,
       "yag": 0.4,
       "lif": 2.2,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168462
     },
     "marul": {
       "ad": "Marul ve yeşillik",
@@ -157,9 +169,10 @@
       "kalori": 15,
       "protein": 1.4,
       "karbonhidrat": 2.9,
-      "yag": 0.2,
+      "yag": 0.1,
       "lif": 1.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169249
     },
     "turp": {
       "ad": "Turp",
@@ -169,7 +182,8 @@
       "karbonhidrat": 3.4,
       "yag": 0.1,
       "lif": 1.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169276
     },
     "havuc": {
       "ad": "Havuç",
@@ -179,7 +193,8 @@
       "karbonhidrat": 9.6,
       "yag": 0.2,
       "lif": 2.8,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170393
     },
     "kabak": {
       "ad": "Kabak",
@@ -189,7 +204,8 @@
       "karbonhidrat": 3.1,
       "yag": 0.3,
       "lif": 1.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169291
     },
     "taze-fasulye": {
       "ad": "Taze fasulye",
@@ -199,7 +215,8 @@
       "karbonhidrat": 7.9,
       "yag": 0.3,
       "lif": 3.2,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169141
     },
     "kirmizi-sogan": {
       "ad": "Kırmızı soğan",
@@ -209,7 +226,8 @@
       "karbonhidrat": 9.3,
       "yag": 0.1,
       "lif": 1.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170000
     },
     "misir": {
       "ad": "Haşlanmış mısır",
@@ -219,17 +237,19 @@
       "karbonhidrat": 21.0,
       "yag": 1.5,
       "lif": 2.4,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169999
     },
     "domates-sosu": {
       "ad": "Domates sosu",
       "tur": "sebze",
-      "kalori": 29,
-      "protein": 1.3,
-      "karbonhidrat": 6.7,
-      "yag": 0.2,
+      "kalori": 24,
+      "protein": 1.2,
+      "karbonhidrat": 5.3,
+      "yag": 0.3,
       "lif": 1.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170054
     },
     "elma": {
       "ad": "Elma",
@@ -239,7 +259,8 @@
       "karbonhidrat": 13.8,
       "yag": 0.2,
       "lif": 2.4,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171688
     },
     "armut": {
       "ad": "Armut",
@@ -249,7 +270,8 @@
       "karbonhidrat": 15.2,
       "yag": 0.1,
       "lif": 3.1,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169118
     },
     "uzum": {
       "ad": "Üzüm",
@@ -259,7 +281,8 @@
       "karbonhidrat": 18.1,
       "yag": 0.2,
       "lif": 0.9,
-      "birimler": {}
+      "birimler": {},
+      "usda": 174683
     },
     "muz": {
       "ad": "Muz",
@@ -269,7 +292,8 @@
       "karbonhidrat": 22.8,
       "yag": 0.3,
       "lif": 2.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173944
     },
     "cilek": {
       "ad": "Çilek",
@@ -279,7 +303,8 @@
       "karbonhidrat": 7.7,
       "yag": 0.3,
       "lif": 2.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 167762
     },
     "yaban-mersini": {
       "ad": "Yaban mersini",
@@ -289,7 +314,8 @@
       "karbonhidrat": 14.5,
       "yag": 0.3,
       "lif": 2.4,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171711
     },
     "ahududu": {
       "ad": "Ahududu",
@@ -299,7 +325,8 @@
       "karbonhidrat": 11.9,
       "yag": 0.7,
       "lif": 6.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 167755
     },
     "bogurtlen": {
       "ad": "Böğürtlen",
@@ -309,7 +336,8 @@
       "karbonhidrat": 9.6,
       "yag": 0.5,
       "lif": 5.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173946
     },
     "portakal": {
       "ad": "Portakal",
@@ -319,7 +347,8 @@
       "karbonhidrat": 11.8,
       "yag": 0.1,
       "lif": 2.4,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169097
     },
     "kivi": {
       "ad": "Kivi",
@@ -329,7 +358,8 @@
       "karbonhidrat": 14.7,
       "yag": 0.5,
       "lif": 3.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168153
     },
     "kiraz": {
       "ad": "Kiraz",
@@ -339,7 +369,8 @@
       "karbonhidrat": 16.0,
       "yag": 0.2,
       "lif": 2.1,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171719
     },
     "seftali": {
       "ad": "Şeftali",
@@ -347,9 +378,10 @@
       "kalori": 39,
       "protein": 0.9,
       "karbonhidrat": 9.5,
-      "yag": 0.3,
+      "yag": 0.2,
       "lif": 1.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169928
     },
     "kavun": {
       "ad": "Kavun",
@@ -359,7 +391,8 @@
       "karbonhidrat": 8.2,
       "yag": 0.2,
       "lif": 0.9,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169092
     },
     "hurma": {
       "ad": "Hurma",
@@ -367,11 +400,12 @@
       "kalori": 277,
       "protein": 1.8,
       "karbonhidrat": 75.0,
-      "yag": 0.2,
+      "yag": 0.1,
       "lif": 6.7,
       "birimler": {
         "adet": 24
-      }
+      },
+      "usda": 168191
     },
     "ceviz": {
       "ad": "Ceviz",
@@ -381,7 +415,8 @@
       "karbonhidrat": 13.7,
       "yag": 65.2,
       "lif": 6.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170187
     },
     "badem": {
       "ad": "Badem",
@@ -391,7 +426,8 @@
       "karbonhidrat": 21.6,
       "yag": 49.9,
       "lif": 12.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170567
     },
     "kabak-cekirdegi": {
       "ad": "Kabak çekirdeği",
@@ -401,7 +437,8 @@
       "karbonhidrat": 10.7,
       "yag": 49.0,
       "lif": 6.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170556
     },
     "zeytinyagi": {
       "ad": "Zeytinyağı",
@@ -413,7 +450,8 @@
       "lif": 0,
       "birimler": {
         "tk": 5
-      }
+      },
+      "usda": 171413
     },
     "bitter-cikolata": {
       "ad": "Bitter çikolata (%70)",
@@ -423,7 +461,8 @@
       "karbonhidrat": 45.9,
       "yag": 42.6,
       "lif": 10.9,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170273
     },
     "nohut": {
       "ad": "Haşlanmış nohut",
@@ -433,7 +472,8 @@
       "karbonhidrat": 27.4,
       "yag": 2.6,
       "lif": 7.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173757
     },
     "mercimek": {
       "ad": "Haşlanmış yeşil mercimek",
@@ -443,7 +483,8 @@
       "karbonhidrat": 20.1,
       "yag": 0.4,
       "lif": 7.9,
-      "birimler": {}
+      "birimler": {},
+      "usda": 172421
     },
     "edamame": {
       "ad": "Edamame",
@@ -453,7 +494,8 @@
       "karbonhidrat": 8.9,
       "yag": 5.2,
       "lif": 5.2,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168411
     },
     "tavuk-gogsu": {
       "ad": "Izgara tavuk göğsü",
@@ -463,7 +505,8 @@
       "karbonhidrat": 0,
       "yag": 3.6,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171477
     },
     "somon": {
       "ad": "Izgara somon",
@@ -473,17 +516,19 @@
       "karbonhidrat": 0,
       "yag": 12.4,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 175168
     },
     "dana": {
       "ad": "Izgara dana (yağsız)",
       "tur": "protein",
-      "kalori": 200,
-      "protein": 28.0,
+      "kalori": 188,
+      "protein": 30.3,
       "karbonhidrat": 0,
-      "yag": 9.0,
+      "yag": 6.5,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168635
     },
     "tatli-patates": {
       "ad": "Fırın tatlı patates",
@@ -491,19 +536,21 @@
       "kalori": 90,
       "protein": 2.0,
       "karbonhidrat": 20.7,
-      "yag": 0.2,
+      "yag": 0.1,
       "lif": 3.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168483
     },
     "patates": {
       "ad": "Haşlanmış patates",
       "tur": "karb",
-      "kalori": 87,
-      "protein": 1.9,
-      "karbonhidrat": 20.1,
+      "kalori": 86,
+      "protein": 1.7,
+      "karbonhidrat": 20.0,
       "yag": 0.1,
       "lif": 1.8,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170440
     },
     "pirinc-pilavi": {
       "ad": "Pirinç pilavı (pişmiş)",
@@ -513,7 +560,8 @@
       "karbonhidrat": 28.2,
       "yag": 0.3,
       "lif": 0.4,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168878
     },
     "kinoa": {
       "ad": "Kinoa (pişmiş)",
@@ -523,17 +571,19 @@
       "karbonhidrat": 21.3,
       "yag": 1.9,
       "lif": 2.8,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168917
     },
     "granola": {
       "ad": "Granola",
       "tur": "karb",
-      "kalori": 471,
-      "protein": 10.0,
-      "karbonhidrat": 64.0,
-      "yag": 20.0,
-      "lif": 7.0,
-      "birimler": {}
+      "kalori": 489,
+      "protein": 13.7,
+      "karbonhidrat": 53.9,
+      "yag": 24.3,
+      "lif": 8.9,
+      "birimler": {},
+      "usda": 171646
     },
     "yogurt": {
       "ad": "Yoğurt",
@@ -541,9 +591,10 @@
       "kalori": 61,
       "protein": 3.5,
       "karbonhidrat": 4.7,
-      "yag": 3.3,
+      "yag": 3.2,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171284
     },
     "suzme-yogurt": {
       "ad": "Süzme yoğurt",
@@ -551,9 +602,10 @@
       "kalori": 73,
       "protein": 9.9,
       "karbonhidrat": 3.9,
-      "yag": 2.0,
+      "yag": 1.9,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170903
     },
     "bal": {
       "ad": "Bal",
@@ -565,7 +617,8 @@
       "lif": 0.2,
       "birimler": {
         "tk": 7
-      }
+      },
+      "usda": 169640
     },
     "mantar": {
       "ad": "Mantar",
@@ -575,7 +628,8 @@
       "karbonhidrat": 3.3,
       "yag": 0.3,
       "lif": 1.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169251
     },
     "sivri-biber": {
       "ad": "Sivri biber",
@@ -585,7 +639,8 @@
       "karbonhidrat": 4.6,
       "yag": 0.2,
       "lif": 1.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170427
     },
     "sogan": {
       "ad": "Soğan",
@@ -595,27 +650,30 @@
       "karbonhidrat": 9.3,
       "yag": 0.1,
       "lif": 1.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170000
     },
     "roka": {
       "ad": "Roka",
       "tur": "sebze",
       "kalori": 25,
       "protein": 2.6,
-      "karbonhidrat": 3.7,
+      "karbonhidrat": 3.6,
       "yag": 0.7,
       "lif": 1.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169387
     },
     "kuskonmaz": {
       "ad": "Kuşkonmaz",
       "tur": "sebze",
-      "kalori": 20,
-      "protein": 2.2,
-      "karbonhidrat": 3.9,
-      "yag": 0.1,
-      "lif": 2.1,
-      "birimler": {}
+      "kalori": 22,
+      "protein": 2.4,
+      "karbonhidrat": 4.1,
+      "yag": 0.2,
+      "lif": 2.0,
+      "birimler": {},
+      "usda": 168390
     },
     "yesil-zeytin": {
       "ad": "Yeşil zeytin",
@@ -627,19 +685,21 @@
       "lif": 3.3,
       "birimler": {
         "adet": 4
-      }
+      },
+      "usda": 169096
     },
     "siyah-zeytin": {
       "ad": "Siyah zeytin",
       "tur": "yag",
-      "kalori": 115,
+      "kalori": 116,
       "protein": 0.8,
-      "karbonhidrat": 6.3,
-      "yag": 10.7,
-      "lif": 3.2,
+      "karbonhidrat": 6.0,
+      "yag": 10.9,
+      "lif": 1.6,
       "birimler": {
         "adet": 4
-      }
+      },
+      "usda": 169094
     },
     "lor": {
       "ad": "Lor peyniri",
@@ -649,7 +709,8 @@
       "karbonhidrat": 3.4,
       "yag": 4.3,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 172179
     },
     "yulaf": {
       "ad": "Yulaf ezmesi",
@@ -659,7 +720,8 @@
       "karbonhidrat": 67.7,
       "yag": 6.5,
       "lif": 10.1,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173904
     },
     "ton-baligi": {
       "ad": "Ton balığı (suda, süzülmüş)",
@@ -669,19 +731,21 @@
       "karbonhidrat": 0,
       "yag": 0.8,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171986
     },
     "lavas": {
       "ad": "Tam buğday lavaş",
       "tur": "karb",
-      "kalori": 290,
-      "protein": 9.5,
-      "karbonhidrat": 52.0,
-      "yag": 4.5,
-      "lif": 6.5,
+      "kalori": 256,
+      "protein": 7.0,
+      "karbonhidrat": 39.5,
+      "yag": 7.0,
+      "lif": 4.7,
       "birimler": {
         "adet": 60
-      }
+      },
+      "usda": 2395175
     },
     "esmer-pirinc": {
       "ad": "Esmer pirinç (pişmiş)",
@@ -691,19 +755,21 @@
       "karbonhidrat": 25.6,
       "yag": 1.0,
       "lif": 1.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169704
     },
     "susam": {
       "ad": "Susam",
       "tur": "yag",
       "kalori": 573,
       "protein": 17.7,
-      "karbonhidrat": 23.5,
+      "karbonhidrat": 23.4,
       "yag": 49.7,
       "lif": 11.8,
       "birimler": {
         "tk": 4
-      }
+      },
+      "usda": 170150
     },
     "kiyma": {
       "ad": "Yağsız dana kıyma (pişmiş)",
@@ -711,9 +777,10 @@
       "kalori": 217,
       "protein": 26.1,
       "karbonhidrat": 0,
-      "yag": 11.7,
+      "yag": 11.8,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 174031
     },
     "firin-patates": {
       "ad": "Fırın patates (kabuklu)",
@@ -723,7 +790,8 @@
       "karbonhidrat": 21.2,
       "yag": 0.1,
       "lif": 2.2,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170093
     },
     "kirmizi-mercimek": {
       "ad": "Kırmızı mercimek (pişmiş)",
@@ -733,7 +801,8 @@
       "karbonhidrat": 20.1,
       "yag": 0.4,
       "lif": 7.9,
-      "birimler": {}
+      "birimler": {},
+      "usda": 172421
     },
     "bulgur": {
       "ad": "Bulgur (pişmiş)",
@@ -743,7 +812,8 @@
       "karbonhidrat": 18.6,
       "yag": 0.2,
       "lif": 4.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170287
     },
     "patlican": {
       "ad": "Patlıcan (fırın)",
@@ -753,7 +823,8 @@
       "karbonhidrat": 8.7,
       "yag": 0.2,
       "lif": 2.5,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169229
     },
     "semizotu": {
       "ad": "Semizotu",
@@ -762,8 +833,9 @@
       "protein": 2.0,
       "karbonhidrat": 3.4,
       "yag": 0.4,
-      "lif": 0.9,
-      "birimler": {}
+      "lif": 0,
+      "birimler": {},
+      "usda": 169274
     },
     "kereviz-sapi": {
       "ad": "Kereviz sapı",
@@ -773,7 +845,8 @@
       "karbonhidrat": 3.0,
       "yag": 0.2,
       "lif": 1.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169988
     },
     "balkabagi": {
       "ad": "Fırın balkabağı",
@@ -783,7 +856,8 @@
       "karbonhidrat": 10.5,
       "yag": 0.1,
       "lif": 3.2,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169296
     },
     "levrek": {
       "ad": "Levrek (ızgara)",
@@ -793,7 +867,8 @@
       "karbonhidrat": 0,
       "yag": 2.6,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173694
     },
     "tavuk-but": {
       "ad": "Derisiz tavuk but (fırın)",
@@ -803,7 +878,8 @@
       "karbonhidrat": 0,
       "yag": 8.2,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 172388
     },
     "kuru-fasulye": {
       "ad": "Kuru fasulye (haşlanmış)",
@@ -811,29 +887,32 @@
       "kalori": 139,
       "protein": 9.7,
       "karbonhidrat": 25.1,
-      "yag": 0.4,
+      "yag": 0.3,
       "lif": 6.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 175203
     },
     "humus": {
       "ad": "Humus",
       "tur": "protein",
-      "kalori": 166,
-      "protein": 7.9,
-      "karbonhidrat": 14.3,
-      "yag": 9.6,
-      "lif": 6.0,
-      "birimler": {}
+      "kalori": 237,
+      "protein": 7.8,
+      "karbonhidrat": 15.0,
+      "yag": 17.8,
+      "lif": 5.5,
+      "birimler": {},
+      "usda": 174289
     },
     "fistik-ezmesi": {
       "ad": "Fıstık ezmesi (şekersiz)",
       "tur": "yag",
-      "kalori": 588,
-      "protein": 25.0,
-      "karbonhidrat": 20.0,
-      "yag": 50.0,
-      "lif": 6.0,
-      "birimler": {}
+      "kalori": 598,
+      "protein": 22.2,
+      "karbonhidrat": 22.3,
+      "yag": 51.4,
+      "lif": 5.0,
+      "birimler": {},
+      "usda": 172470
     },
     "kakao": {
       "ad": "Kakao (şekersiz)",
@@ -843,17 +922,19 @@
       "karbonhidrat": 57.9,
       "yag": 13.7,
       "lif": 37.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169593
     },
     "hindistan-cevizi": {
       "ad": "Hindistan cevizi rendesi",
       "tur": "yag",
       "kalori": 660,
       "protein": 6.9,
-      "karbonhidrat": 23.7,
+      "karbonhidrat": 23.6,
       "yag": 64.5,
       "lif": 16.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170170
     },
     "tam-bugday-unu": {
       "ad": "Tam buğday unu",
@@ -863,17 +944,19 @@
       "karbonhidrat": 72.0,
       "yag": 2.5,
       "lif": 10.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168893
     },
     "sut": {
       "ad": "Süt (yarım yağlı)",
       "tur": "sut",
       "kalori": 50,
-      "protein": 3.4,
-      "karbonhidrat": 4.9,
-      "yag": 1.8,
+      "protein": 3.3,
+      "karbonhidrat": 4.8,
+      "yag": 2.0,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 171267
     },
     "chia": {
       "ad": "Chia tohumu",
@@ -883,37 +966,41 @@
       "karbonhidrat": 42.1,
       "yag": 30.7,
       "lif": 34.4,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170554
     },
     "kakao-cekirdegi": {
       "ad": "Kakao çekirdeği parçaları",
       "tur": "yag",
-      "kalori": 560,
-      "protein": 14.0,
-      "karbonhidrat": 34.0,
-      "yag": 46.0,
-      "lif": 30.0,
-      "birimler": {}
+      "kalori": 633,
+      "protein": 13.3,
+      "karbonhidrat": 36.7,
+      "yag": 50.0,
+      "lif": 26.7,
+      "birimler": {},
+      "usda": 2607422
     },
     "hellim": {
       "ad": "Hellim (ızgara)",
       "tur": "sut",
       "kalori": 321,
-      "protein": 21.0,
-      "karbonhidrat": 2.2,
+      "protein": 21.4,
+      "karbonhidrat": 3.6,
       "yag": 25.0,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 2472184
     },
     "uskumru": {
       "ad": "Uskumru (ızgara)",
       "tur": "protein",
       "kalori": 262,
-      "protein": 23.9,
+      "protein": 23.8,
       "karbonhidrat": 0,
       "yag": 17.8,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 175120
     },
     "tahin": {
       "ad": "Tahin",
@@ -925,7 +1012,8 @@
       "lif": 9.3,
       "birimler": {
         "tk": 5
-      }
+      },
+      "usda": 170189
     },
     "nar": {
       "ad": "Nar taneleri",
@@ -935,17 +1023,19 @@
       "karbonhidrat": 18.7,
       "yag": 1.2,
       "lif": 4.0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169134
     },
     "karnabahar": {
       "ad": "Fırın karnabahar",
       "tur": "sebze",
-      "kalori": 28,
-      "protein": 2.1,
-      "karbonhidrat": 5.3,
-      "yag": 0.3,
+      "kalori": 23,
+      "protein": 1.8,
+      "karbonhidrat": 4.1,
+      "yag": 0.5,
       "lif": 2.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170397
     },
     "kuru-incir": {
       "ad": "Kuru incir",
@@ -957,27 +1047,30 @@
       "lif": 9.8,
       "birimler": {
         "adet": 15
-      }
+      },
+      "usda": 174665
     },
     "kuru-uzum": {
       "ad": "Kuru üzüm",
       "tur": "meyve",
       "kalori": 299,
-      "protein": 3.1,
-      "karbonhidrat": 79.2,
-      "yag": 0.5,
-      "lif": 3.7,
-      "birimler": {}
+      "protein": 3.3,
+      "karbonhidrat": 79.3,
+      "yag": 0.2,
+      "lif": 4.5,
+      "birimler": {},
+      "usda": 168165
     },
     "dolmalik-biber": {
       "ad": "Dolmalık biber (pişmiş)",
       "tur": "sebze",
-      "kalori": 22,
+      "kalori": 28,
       "protein": 0.9,
-      "karbonhidrat": 5.0,
+      "karbonhidrat": 6.7,
       "yag": 0.2,
-      "lif": 1.5,
-      "birimler": {}
+      "lif": 1.2,
+      "birimler": {},
+      "usda": 170428
     },
     "findik": {
       "ad": "Fındık",
@@ -987,19 +1080,21 @@
       "karbonhidrat": 16.7,
       "yag": 60.8,
       "lif": 9.7,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170581
     },
     "cavdar-kraker": {
       "ad": "Çavdar kraker",
       "tur": "karb",
-      "kalori": 350,
-      "protein": 9.5,
-      "karbonhidrat": 66.0,
-      "yag": 2.0,
-      "lif": 15.0,
+      "kalori": 366,
+      "protein": 7.9,
+      "karbonhidrat": 82.2,
+      "yag": 1.3,
+      "lif": 16.5,
       "birimler": {
         "adet": 10
-      }
+      },
+      "usda": 172739
     },
     "ayva": {
       "ad": "Fırın ayva",
@@ -1009,7 +1104,8 @@
       "karbonhidrat": 15.3,
       "yag": 0.1,
       "lif": 1.9,
-      "birimler": {}
+      "birimler": {},
+      "usda": 168163
     },
     "kuru-kayisi": {
       "ad": "Kuru kayısı",
@@ -1021,56 +1117,60 @@
       "lif": 7.3,
       "birimler": {
         "adet": 8
-      }
+      },
+      "usda": 173941
     },
     "antep-fistigi": {
       "ad": "Antep fıstığı",
       "tur": "yag",
       "kalori": 560,
-      "protein": 20.0,
-      "karbonhidrat": 27.5,
-      "yag": 45.0,
+      "protein": 20.2,
+      "karbonhidrat": 27.2,
+      "yag": 45.3,
       "lif": 10.6,
-      "birimler": {}
+      "birimler": {},
+      "usda": 170184
     },
     "tereyagi": {
       "ad": "Tereyağı",
       "tur": "yag",
       "kalori": 717,
-      "protein": 0.9,
+      "protein": 0.8,
       "karbonhidrat": 0.1,
-      "yag": 81.0,
+      "yag": 81.1,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 173430
     },
     "biber-ezmesi": {
       "ad": "Cevizli biber ezmesi",
       "tur": "yag",
-      "kalori": 230,
-      "protein": 4.5,
-      "karbonhidrat": 15.0,
-      "yag": 17.0,
-      "lif": 4.0,
+      "kalori": 194,
+      "protein": 3.8,
+      "karbonhidrat": 7.2,
+      "yag": 18.3,
+      "lif": 2.9,
       "birimler": {}
     },
     "labne": {
       "ad": "Labne",
       "tur": "sut",
-      "kalori": 175,
-      "protein": 7.5,
-      "karbonhidrat": 4.0,
-      "yag": 14.0,
+      "kalori": 179,
+      "protein": 3.6,
+      "karbonhidrat": 3.6,
+      "yag": 17.9,
       "lif": 0,
-      "birimler": {}
+      "birimler": {},
+      "usda": 2676102
     },
     "havuclu-kek": {
       "ad": "Havuçlu cevizli yulaf keki",
       "tur": "karb",
-      "kalori": 290,
-      "protein": 6.5,
-      "karbonhidrat": 38.0,
-      "yag": 12.0,
-      "lif": 3.5,
+      "kalori": 281,
+      "protein": 9.0,
+      "karbonhidrat": 37.7,
+      "yag": 11.6,
+      "lif": 5.0,
       "birimler": {
         "dilim": 60
       }
@@ -1078,12 +1178,13 @@
     "pirinc": {
       "ad": "Pirinç (çiğ)",
       "tur": "karb",
-      "kalori": 360,
-      "protein": 6.7,
-      "karbonhidrat": 79.0,
-      "yag": 0.6,
+      "kalori": 365,
+      "protein": 7.1,
+      "karbonhidrat": 80.0,
+      "yag": 0.7,
       "lif": 1.3,
-      "birimler": {}
+      "birimler": {},
+      "usda": 169756
     },
     "mandalina": {
       "ad": "Mandalina",
@@ -1095,7 +1196,8 @@
       "lif": 1.8,
       "birimler": {
         "adet": 70
-      }
+      },
+      "usda": 169105
     }
   },
   "tarifler": [
@@ -5174,7 +5276,7 @@
       "ekstra": "Kimyon, pul biber, birkaç damla nar ekşisi",
       "adimlar": [
         "Közlenmiş biberlerin kabuğunu soyup çekirdeklerini ayıkla.",
-        "Biberi ceviz, kimyon, pul biber ve nar ekşisiyle rondoda iri dokulu çek.",
+        "Bir porsiyon için yaklaşık 40 g közlenmiş biberi 10 g ceviz, yarım tatlı kaşığı zeytinyağı, kimyon, pul biber ve birkaç damla nar ekşisiyle rondoda iri dokulu çek.",
         "Salatalık ve havucu parmak boyunda çubuklar hâlinde kes.",
         "Ezmeyi tabağa al, sebzeler ve krakerle birlikte servis et."
       ],
@@ -5889,7 +5991,7 @@
       "ekstra": "Tarçın",
       "adimlar": [
         "Fırını 175 °C'ye ısıt; havucu ince rendele.",
-        "Yulaf unu, yumurta, az bal, tarçın, kabartma tozu ve havucu karıştır; kırılmış cevizi ekle.",
+        "150 g yulaf unu, 2 yumurta, 60 g bal, 150 g rendelenmiş havuç, tarçın ve kabartma tozunu karıştır; 50 g kırılmış cevizi ekle.",
         "Kek kalıbına dök, 35-40 dakika kürdan kuru çıkana kadar pişir.",
         "Soğuyunca bir dilim kes, yanına süzme yoğurt koyup tarçın serp."
       ],
