@@ -1,7 +1,7 @@
 # Tabakla
 
-**Canlı site:** https://tabakla.ummugulsumdiler.com
-**GitHub deposu:** https://github.com/umglsmdlr/tabakla
+- **Canlı site:** https://tabakla.ummugulsumdiler.com
+- **GitHub deposu:** https://github.com/umglsmdlr/tabakla
 
 CEN303 Web Mobil Programlama final projesi · Ümmügülsüm Diler · 231401027
 
