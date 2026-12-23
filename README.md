@@ -48,7 +48,7 @@ img/                 logo ve tabak fotoğrafları
 | Gereksinim | Satır |
 |---|---|
 | CSS değişkenleri (`:root`) | 20 |
-| Flexbox | 261 (`.site-header`) |
+| Flexbox | 261 (`.header-inner`) |
 | Grid | 1104 (`.card-grid`) |
 | Medya sorguları (telefon → tablet → masaüstü) | 2721 (640px), 2774 (960px) |
 | Mobilde açılıp kapanan menü | 291 (`.site-nav`), 304 (`.site-nav.is-open`) |
